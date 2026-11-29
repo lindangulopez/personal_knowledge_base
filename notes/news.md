@@ -7,8 +7,8 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 ## Latest Finds
 
 - [[Decolonial_Ecology]]: Morgan Ndlovu on why Africa's universities, even the Pan-African University, risk "repetition without change" while knowledge stays colonial.
-- [[Conservation]]: Rewilding Portugal raised €30,000 to prepare three Douro streams for the beaver's return, and the Wild Côa Network won a national tourism award.
-- [[Safe_and_Just]]: Global Artivism's "Languages for Justice" dispatch features my Côa Valley field illustrations next to connectivity maps.
+- [[Conservation]]: a free PR Stats course introduces generalised linear models in R for ecologists, from presence-absence to count data.
+- [[Cartography]]: a free course on thematic maps in R with tmap, taught by the package's author.
 
 ## CV
 
