@@ -1,16 +1,17 @@
 # Publications
 
 **Summary**: Linda's published outputs on Zenodo, and a status tracker for planned outputs from the Rewilding Portugal / Côa Valley project (conference presentations, blog posts), toward her goal of writing articles, publishing natural-history illustrations and writing blog posts.
-**Last updated**: 2026-11-29 (SER 2027 poster v0.3, *Who comes back to the Côa?*, deposited as a new record); 2026-11-15 (new section, earlier articles and story maps: two LinkedIn articles and a 2020 StoryMap); 2026-11-07 (Draft papers, StoryMap chapters and illustration plates sections dropped; new Zenodo records section, records checked on the Zenodo API; SER 2027 poster now at v0.2); 2026-10-25 (new Conference presentations section: SER 2027 poster deposited, abstracts open 3 Dec 2026); 2026-09-27 (companion synthesis posted as a second Zenodo preprint); 2026-09-26 (paper #1 posted as a Zenodo preprint)
+**Last updated**: 2026-11-29 (later: the Wild Coast seafloor and protected areas layers, a dataset on Zenodo); 2026-11-29 (SER 2027 poster v0.3, *Who comes back to the Côa?*, deposited as a new record); 2026-11-15 (new section, earlier articles and story maps: two LinkedIn articles and a 2020 StoryMap); 2026-11-07 (Draft papers, StoryMap chapters and illustration plates sections dropped; new Zenodo records section, records checked on the Zenodo API; SER 2027 poster now at v0.2); 2026-10-25 (new Conference presentations section: SER 2027 poster deposited, abstracts open 3 Dec 2026); 2026-09-27 (companion synthesis posted as a second Zenodo preprint); 2026-09-26 (paper #1 posted as a Zenodo preprint)
 
 ---
 
 ## Zenodo records
 
-Every record listing Linda Angulo Lopez as an author (eight deposits, the SER 2027 poster in three versions across two records), checked on the Zenodo API on 7 Nov 2026 and, for v0.3, on 29 Nov 2026, newest first. All are CC BY 4.0. Where a record has versions, the "all versions" DOI always resolves to the latest.
+Every record listing Linda Angulo Lopez as an author (nine deposits, the SER 2027 poster in three versions across two records), checked on the Zenodo API on 7 Nov 2026 and, for v0.3 and the Wild Coast dataset, on 29 Nov 2026, newest first. All are CC BY 4.0. Where a record has versions, the "all versions" DOI always resolves to the latest.
 
 | Date | Type | Title | Authors | DOI |
 |---|---|---|---|---|
+| 29 Nov 2026 | Dataset (v0.1) | *Wild Coast seafloor and protected areas: derived layers, Eastern Cape, South Africa (ODP Academy 2026)*: five GeoJSON layers (my Lab 2 place, 23 protected-area zones, seamount, canyons and shelf) | Linda Angulo Lopez | [10.5281/zenodo.24659418](https://doi.org/10.5281/zenodo.24659418) (all versions: [10.5281/zenodo.24659417](https://doi.org/10.5281/zenodo.24659417)) |
 | 29 Nov 2026 | Poster (v0.3) | *Who comes back to the Côa? Rabbits, wildcats and beavers: an open connectivity screen for rewilding in northern Portugal*, SER 2027, Lands in Motion | Linda Angulo Lopez | [10.5281/zenodo.24651379](https://doi.org/10.5281/zenodo.24651379) (all versions from v0.3: [10.5281/zenodo.24651378](https://doi.org/10.5281/zenodo.24651378)) |
 | 6 Nov 2026 | Poster (v0.2) | *Rabbits and wildcats in the Greater Côa Valley: an open connectivity screen for trophic rewilding in northern Portugal*, SER 2027, Lands in Motion | Linda Angulo Lopez, Russell Vance | [10.5281/zenodo.24013744](https://doi.org/10.5281/zenodo.24013744) (all versions: [10.5281/zenodo.23638437](https://doi.org/10.5281/zenodo.23638437)) |
 | 25 Oct 2026 | Poster (v0.1) | *Rabbits, wildcats, pond turtles and a free-flowing river: one open connectivity screen for trophic and hydrological rewilding in the Greater Côa Valley, Portugal* | Linda Angulo Lopez | [10.5281/zenodo.23638438](https://doi.org/10.5281/zenodo.23638438) |
