@@ -1,16 +1,17 @@
 # Publications
 
 **Summary**: Linda's published outputs on Zenodo, and a status tracker for planned outputs from the Rewilding Portugal / Côa Valley project (conference presentations, blog posts), toward her goal of writing articles, publishing natural-history illustrations and writing blog posts.
-**Last updated**: 2026-11-15 (new section, earlier articles and story maps: two LinkedIn articles and a 2020 StoryMap); 2026-11-07 (Draft papers, StoryMap chapters and illustration plates sections dropped; new Zenodo records section, records checked on the Zenodo API; SER 2027 poster now at v0.2); 2026-10-25 (new Conference presentations section: SER 2027 poster deposited, abstracts open 3 Dec 2026); 2026-09-27 (companion synthesis posted as a second Zenodo preprint); 2026-09-26 (paper #1 posted as a Zenodo preprint)
+**Last updated**: 2026-11-29 (SER 2027 poster v0.3, *Who comes back to the Côa?*, deposited as a new record); 2026-11-15 (new section, earlier articles and story maps: two LinkedIn articles and a 2020 StoryMap); 2026-11-07 (Draft papers, StoryMap chapters and illustration plates sections dropped; new Zenodo records section, records checked on the Zenodo API; SER 2027 poster now at v0.2); 2026-10-25 (new Conference presentations section: SER 2027 poster deposited, abstracts open 3 Dec 2026); 2026-09-27 (companion synthesis posted as a second Zenodo preprint); 2026-09-26 (paper #1 posted as a Zenodo preprint)
 
 ---
 
 ## Zenodo records
 
-Every record listing Linda Angulo Lopez as an author (seven deposits, the SER 2027 poster in two versions), checked on the Zenodo API on 7 Nov 2026, newest first. All are CC BY 4.0. Where a record has versions, the "all versions" DOI always resolves to the latest.
+Every record listing Linda Angulo Lopez as an author (eight deposits, the SER 2027 poster in three versions across two records), checked on the Zenodo API on 7 Nov 2026 and, for v0.3, on 29 Nov 2026, newest first. All are CC BY 4.0. Where a record has versions, the "all versions" DOI always resolves to the latest.
 
 | Date | Type | Title | Authors | DOI |
 |---|---|---|---|---|
+| 29 Nov 2026 | Poster (v0.3) | *Who comes back to the Côa? Rabbits, wildcats and beavers: an open connectivity screen for rewilding in northern Portugal*, SER 2027, Lands in Motion | Linda Angulo Lopez | [10.5281/zenodo.24651379](https://doi.org/10.5281/zenodo.24651379) (all versions from v0.3: [10.5281/zenodo.24651378](https://doi.org/10.5281/zenodo.24651378)) |
 | 6 Nov 2026 | Poster (v0.2) | *Rabbits and wildcats in the Greater Côa Valley: an open connectivity screen for trophic rewilding in northern Portugal*, SER 2027, Lands in Motion | Linda Angulo Lopez, Russell Vance | [10.5281/zenodo.24013744](https://doi.org/10.5281/zenodo.24013744) (all versions: [10.5281/zenodo.23638437](https://doi.org/10.5281/zenodo.23638437)) |
 | 25 Oct 2026 | Poster (v0.1) | *Rabbits, wildcats, pond turtles and a free-flowing river: one open connectivity screen for trophic and hydrological rewilding in the Greater Côa Valley, Portugal* | Linda Angulo Lopez | [10.5281/zenodo.23638438](https://doi.org/10.5281/zenodo.23638438) |
 | 27 Sept 2026 | Preprint | *Rabbits, wildcats, pond turtles and a river that stayed: a synthesis and research agenda for trophic and hydrological rewilding in the Greater Côa Valley, Portugal* | Linda Angulo Lopez | [10.5281/zenodo.22997241](https://doi.org/10.5281/zenodo.22997241) |
@@ -20,7 +21,7 @@ Every record listing Linda Angulo Lopez as an author (seven deposits, the SER 20
 | 4 Sept 2026 | Presentation | *Making Research Software FAIR with CodeMeta [Part I]*, RSECon26, Sheffield | Esteban Gonzalez, Linda Angulo Lopez, Anas El Hounsri, Aida Jafarbigloo, Daniel Garijo | [10.5281/zenodo.22298094](https://doi.org/10.5281/zenodo.22298094) |
 | 25 Mar 2026 | Report | *OSPO-RADAR Metadata Workshop: Summary Report* | Emilie Nguyen Van Yen, Morane Gruenpeter, Renaud Boyer, Linda Angulo Lopez | [10.5281/zenodo.19219619](https://doi.org/10.5281/zenodo.19219619) |
 
-The two posters are versions of one deposit. The Côa Valley outputs are described below and on [[Conservation]]; the Software Heritage talks on [[Reproducible_Science]] and [[Professional_Background]]. Keywords: Zenodo, DOI, preprints, posters, presentations, CodeMeta.
+v0.1 and v0.2 of the poster are versions of one deposit; v0.3 is a new record that links back to them ("is new version of"). The Côa Valley outputs are described below and on [[Conservation]]; the Software Heritage talks on [[Reproducible_Science]] and [[Professional_Background]]. Keywords: Zenodo, DOI, preprints, posters, presentations, CodeMeta.
 
 ## Preprints in detail
 
@@ -30,7 +31,7 @@ The two posters are versions of one deposit. The Côa Valley outputs are describ
 
 ## Conference presentations
 
-- **SER 2027, 12th World Conference on Ecological Restoration** (Lisbon, 30 Aug to 3 Sep 2027). Poster deposited: v0.1 on 25 Oct ([doi:10.5281/zenodo.23638438](https://doi.org/10.5281/zenodo.23638438)), **v0.2 on 6 Nov 2026** with Russell Vance as co-author, retitled *Rabbits and wildcats in the Greater Côa Valley* ([doi:10.5281/zenodo.24013744](https://doi.org/10.5281/zenodo.24013744); all versions [10.5281/zenodo.23638437](https://doi.org/10.5281/zenodo.23638437)), source in [coa-connectivity-lab/ser2027](https://github.com/coa-connectivity-lab/ser2027). The proposals call (symposia and training courses) closed in October 2026; the route for a poster is the **Call for Abstracts, which opens 3 December 2026** on the [same page](https://ser2027.org/call-for-proposals/), for oral presentations, lightning talks and posters. Target series: **Lands in Motion**. All presentations are in person in Lisbon, with no virtual option. Full thematic-series detail and the committee's evaluation criteria are on [[Conservation]].
+- **SER 2027, 12th World Conference on Ecological Restoration** (Lisbon, 30 Aug to 3 Sep 2027). Poster deposited: v0.1 on 25 Oct ([doi:10.5281/zenodo.23638438](https://doi.org/10.5281/zenodo.23638438)), **v0.2 on 6 Nov 2026** with Russell Vance as co-author, retitled *Rabbits and wildcats in the Greater Côa Valley* ([doi:10.5281/zenodo.24013744](https://doi.org/10.5281/zenodo.24013744); all versions [10.5281/zenodo.23638437](https://doi.org/10.5281/zenodo.23638437)), and **v0.3 on 29 Nov 2026** as a new record, retitled *Who comes back to the Côa? Rabbits, wildcats and beavers*, with map 3 now a stream-reach screen for the European beaver ([doi:10.5281/zenodo.24651379](https://doi.org/10.5281/zenodo.24651379)), source in [coa-connectivity-lab/ser2027](https://github.com/coa-connectivity-lab/ser2027). The proposals call (symposia and training courses) closed in October 2026; the route for a poster is the **Call for Abstracts, which opens 3 December 2026** on the [same page](https://ser2027.org/call-for-proposals/), for oral presentations, lightning talks and posters. Target series: **Lands in Motion**. All presentations are in person in Lisbon, with no virtual option. Full thematic-series detail and the committee's evaluation criteria are on [[Conservation]].
 
 ## Earlier articles and story maps
 
