@@ -6,9 +6,9 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
-- [[Reproducible_Science]]: CORTRE is building a reporting guideline for replications and other reproducibility efforts, and recruits a Delphi panel (interest by 23 Dec).
-- [[Data]]: a Café SIST on GDPR compliance for CNRS labs: the CNIL's resources, the developer's GDPR guide and declarations through RevCil.
-- [[Conservation]]: after the 2026 forest fires, a five-minute photo survey asks which forest landscapes you find beautiful, for PEPR FORESTT.
+- [[Decolonial_Ecology]]: Morgan Ndlovu on why Africa's universities, even the Pan-African University, risk "repetition without change" while knowledge stays colonial.
+- [[Conservation]]: Rewilding Portugal raised €30,000 to prepare three Douro streams for the beaver's return, and the Wild Côa Network won a national tourism award.
+- [[Safe_and_Just]]: Global Artivism's "Languages for Justice" dispatch features my Côa Valley field illustrations next to connectivity maps.
 
 ## CV
 
