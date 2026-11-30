@@ -6,7 +6,7 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
-- [[Conservation]]: my Wild Coast seafloor layers are now a dataset on Zenodo, and OBIS holds 4,172 species records inside the Port St Johns canyons, most of them close inshore.
+- [[Conservation]]: how well is a protected area managed, not only designated? An IMET assessment of Mohéli National Park, Comoros, feeds its 2027-2031 management plan.
 - [[Agentic_Coding]]: the ODP Academy's helper file for AI assistants, and a Claude Code notebook that brings OBIS records into the Ocean Data Platform with full metadata.
 - [[Data]]: ODP Academy Module 3 done: reading and writing ocean data from code, in Python and R.
 
