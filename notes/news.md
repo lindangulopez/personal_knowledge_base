@@ -8,7 +8,7 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 - [[Political_Ecology]]: when science itself becomes contested: the FRB's next *Biodiversité !* volume, on science, nature and power, due early 2027.
 - [[Climate_Change]]: IHE Delft has a new rector, Fulco Ludwig, and dates for 2027: a citizen science for water conference and online water strategy courses.
-- [[Conservation]]: December in the Fontainebleau forest: a beech walk with the AFF's remarkable-trees group and weekly pokeweed work parties.
+- [[Data]]: my ODP Academy notebook that opens a Small Workspace, signs in with no API key and reaches my Wild Coast dataset from code.
 
 ## CV
 
