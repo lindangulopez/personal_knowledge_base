@@ -6,9 +6,9 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
-- [[Conservation]]: how well is a protected area managed, not only designated? An IMET assessment of Mohéli National Park, Comoros, feeds its 2027-2031 management plan.
-- [[Agentic_Coding]]: the ODP Academy's helper file for AI assistants, and a Claude Code notebook that brings OBIS records into the Ocean Data Platform with full metadata.
-- [[Data]]: ODP Academy Module 3 done: reading and writing ocean data from code, in Python and R.
+- [[Political_Ecology]]: when science itself becomes contested: the FRB's next *Biodiversité !* volume, on science, nature and power, due early 2027.
+- [[Climate_Change]]: IHE Delft has a new rector, Fulco Ludwig, and dates for 2027: a citizen science for water conference and online water strategy courses.
+- [[Conservation]]: December in the Fontainebleau forest: a beech walk with the AFF's remarkable-trees group and weekly pokeweed work parties.
 
 ## CV
 
