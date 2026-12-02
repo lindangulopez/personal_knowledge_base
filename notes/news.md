@@ -6,9 +6,9 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
+- [[Political_Ecology]]: the Council of Europe names habitability a cardinal value, so the health of ecosystems comes before the protection of human rights (Objectif Terre 77, winter newsletter).
 - [[Conservation]]: 3D-printed reef structures keep outplanted staghorn coral alive but do not make it grow; and what restoring India's Aravalli Hills needs.
 - [[Cartography]]: last week to propose a workshop or talk for the Rencontres QGIS-fr 2027 in Lille (call closes 11 December).
-- [[Data]]: my ODP Academy notebook that opens a Small Workspace, signs in with no API key and reaches my Wild Coast dataset from code.
 
 ## CV
 
