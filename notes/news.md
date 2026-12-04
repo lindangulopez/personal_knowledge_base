@@ -6,9 +6,9 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
-- [[Political_Ecology]]: the Council of Europe names habitability a cardinal value, so the health of ecosystems comes before the protection of human rights (Objectif Terre 77, winter newsletter).
-- [[Reproducible_Science]]: the European Commission's DG RTD presents the new ERA Act, from scientific freedom to open science, in a one-hour webinar on 9 December.
-- [[Cartography]]: last week to propose a workshop or talk for the Rencontres QGIS-fr 2027 in Lille (call closes 11 December).
+- [[Climate_Change]]: COP31 in Antalya ends with no deal after nearly 100 countries refused a text silent on fossil fuels; the Global Commons Alliance reads it as multilateralism changing shape.
+- [[Conservation]]: SER-Europe publishes MERGES, open-access guidelines for restoring Europe's seas, as Member States write their National Restoration Plans.
+- [[Machine_Learning]]: the Africa-Europe Innovation Platform opens its Thematic Challenge on AI in Science, expressions of interest until 15 January 2027.
 
 ## CV
 
