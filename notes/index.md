@@ -99,11 +99,13 @@ Version 4.0 was released on 29 September 2026, coordinated by the SciCodes CodeM
 <figcaption>Africa at its true size, on an equal-area map centred on Africa.</figcaption>
 </figure>
 
-This is a topic I would like to work on, and I am looking for collaborators. Archives, metadata standards and persistent identifiers, CodeMeta included, are mostly designed in the North. Who decides which technology, data and code are kept, described and cited, and from where? I see three places to start:
+**🌍⚖️ Decolonising technology: build with us. 💻🤝**
 
-- **Knowledge infrastructures**: whose ways of knowing they make visible, and whose they leave out.
-- **Dependence**: from cloud platforms to the standards African universities are asked to adopt.
-- **Practice**: how universities archive, describe and share their own software and data.
+This is a topic I would like to work on, and I am looking for collaborators. Land, oceans, climate, data and code are all part of the global commons, and the technologies we use to know them, from satellites and maps to software and the cloud, shape whose knowledge counts. Who decides what is kept, and from where? I see three places to start:
+
+- **Knowledge**: whose ways of knowing our technologies make visible, and whose they leave out.
+- **Dependence**: who owns the tools, the data and the infrastructure the rest of the world relies on.
+- **Practice**: how communities and institutions keep, share and govern their own environmental and digital knowledge.
 
 I would like to become a decolonial scholar; for now I am a practitioner, working on the global commons, both environmental and digital. If you work on this, or would like to, let's talk.
 
