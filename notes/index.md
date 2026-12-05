@@ -99,17 +99,9 @@ Version 4.0 was released on 29 September 2026, coordinated by the SciCodes CodeM
 <figcaption>Africa at its true size, on an equal-area map centred on Africa.</figcaption>
 </figure>
 
-**🐒🌺 The Global Commons, Environmental & Digital 🌍⚖️**
+**The global commons, environmental and digital. Decolonising technology, build with us.**
 
-**🌍⚖️ Decolonising technology, build with us.**
-
-Land, oceans, climate, data and code are all part of the global commons, and the technologies we use to know them, from satellites and maps to software and the cloud, shape whose knowledge counts.
-
-- **Knowledge**: whose ways of knowing our technologies make visible, and whose they leave out.
-- **Dependence**: who owns the tools, the data and the infrastructure the rest of the world relies on.
-- **Practice**: how communities and institutions keep, share and govern global environmental and digital knowledge.
-
-These are topics I would like to work on, and I am looking for collaborators, let's talk.
+Land, oceans, climate, data and code are all part of the global commons, and the technologies we use to know them, from satellites and maps to software and the cloud, shape whose knowledge counts. I would like to work on three questions: knowledge, whose ways of knowing our technologies make visible and whose they leave out; dependence, who owns the tools, the data and the infrastructure the rest of the world relies on; and practice, how communities and institutions keep, share and govern global environmental and digital knowledge. I am looking for collaborators, let's talk.
 
 [Work with me on this](https://www.linkedin.com/in/lindangulopez/){ .md-button .md-button--primary }
 [My reading notes](Decolonial_Ecology.md){ .md-button }
