@@ -92,6 +92,24 @@ Version 4.0 was released on 29 September 2026, coordinated by the SciCodes CodeM
 [See the release](https://github.com/codemeta/codemeta/releases/tag/4.0){ .md-button .md-button--primary }
 [Read the 4.0 terms](https://w3id.org/codemeta/4){ .md-button }
 
+### Next: decolonising technology
+
+<figure class="featured" markdown style="max-width: 460px; margin-left: auto; margin-right: auto;">
+<a href="Decolonial_Ecology/"><img src="assets/img/africa-true-size.png" alt="Africa at its true size: a world map on the Equal Earth equal-area projection, centred on Africa, with Africa in gold. Decolonising technology. Whose knowledge do our digital infrastructures keep?" loading="lazy"></a>
+<figcaption>Africa at its true size, on an equal-area map centred on Africa.</figcaption>
+</figure>
+
+This is a topic I would like to work on, and I am looking for collaborators. Archives, metadata standards and persistent identifiers, CodeMeta included, are mostly designed in the North. Who decides which technology, data and code are kept, described and cited, and from where? I see three places to start:
+
+- **Knowledge infrastructures**: whose ways of knowing they make visible, and whose they leave out.
+- **Dependence**: from cloud platforms to the standards African universities are asked to adopt.
+- **Practice**: how universities archive, describe and share their own software and data.
+
+I would like to become a decolonial scholar; for now I am a practitioner, working on the global commons, both environmental and digital. If you work on this, or would like to, let's talk.
+
+[Work with me on this](https://www.linkedin.com/in/lindangulopez/){ .md-button .md-button--primary }
+[My reading notes](Decolonial_Ecology.md){ .md-button }
+
 ### More recent work
 
 <div class="gallery" markdown>
