@@ -6,9 +6,9 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
+- [[Decolonial_Ecology]]: Morgan Ndlovu on why indigenous knowledges matter in the 21st century: not a body of knowledge frozen in time, but the voice of the oppressed, for a pluriversal world.
 - [[Climate_Change]]: COP31 in Antalya ends with no deal after nearly 100 countries refused a text silent on fossil fuels; the Global Commons Alliance reads it as multilateralism changing shape.
 - [[Conservation]]: course completed, and a SeaSketch project of my own on the sardine run coast: an ecologically significant area covers the canyons the Pondoland MPA leaves out.
-- [[Machine_Learning]]: the Africa-Europe Innovation Platform opens its Thematic Challenge on AI in Science, expressions of interest until 15 January 2027.
 
 ## CV
 
