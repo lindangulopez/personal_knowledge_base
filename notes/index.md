@@ -112,6 +112,7 @@ In a Decolonial Voice session of the World Decolonization Forum, Prof. Farish A.
 
 [Work with me on this](https://www.linkedin.com/in/lindangulopez/){ .md-button .md-button--primary }
 [My reading notes](Decolonial_Ecology.md){ .md-button }
+[Watch the session](https://youtu.be/d0coJJZovz0){ .md-button }
 
 ### More recent work
 
