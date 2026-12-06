@@ -94,21 +94,33 @@ Version 4.0 was released on 29 September 2026, coordinated by the SciCodes CodeM
 
 ### Next: decolonising technology
 
-<figure class="featured" markdown style="max-width: 460px; margin-left: auto; margin-right: auto;">
+<div class="sidecar" markdown>
+<figure>
 <a href="Decolonial_Ecology/"><img src="assets/img/africa-true-size.png" alt="Africa at its true size: a world map on the Equal Earth equal-area projection, centred on Africa, with Africa in gold. Decolonising technology. Whose knowledge do our digital infrastructures keep?" loading="lazy"></a>
-<figcaption>Africa at its true size, on an equal-area map centred on Africa.</figcaption>
 </figure>
+<div class="sidecar-text" markdown>
 
 **The global commons, environmental and digital. Decolonising technology, build with us.**
 
 Land, oceans, climate, data and code are all part of the global commons, and the technologies we use to know them, from satellites and maps to software and the cloud, shape whose knowledge counts. I would like to work on three questions: knowledge, whose ways of knowing our technologies make visible and whose they leave out; dependence, who owns the tools, the data and the infrastructure the rest of the world relies on; and practice, how communities and institutions keep, share and govern global environmental and digital knowledge. I am looking for collaborators, let's talk.
 
-<figure class="featured" markdown style="max-width: 460px; margin-left: auto; margin-right: auto;">
+</div>
+</div>
+
+<div class="sidecar reverse" markdown>
+<figure>
 <a href="Decolonial_Ecology/"><img src="assets/img/afterlives-colonial-knowledge.png" alt="The afterlives of colonial knowledge: a world map on the Equal Earth equal-area projection, with Africa in gold and Southeast Asia in terracotta, joined by a dashed arc. Decolonising technology. Whose map of the world do we still read by? Recovering the knowledge pushed aside." loading="lazy"></a>
-<figcaption>Africa and Southeast Asia at their true size, after Farish A. Noor's talk on the afterlives of colonial knowledge.</figcaption>
 </figure>
+<div class="sidecar-text" markdown>
+
+**The afterlives of colonial knowledge**
 
 In a Decolonial Voice session of the World Decolonization Forum, Prof. Farish A. Noor described decolonisation as a critical process rather than a separate discipline: recovering the knowledge that colonial systems pushed aside. Universities increasingly teach skills for the market rather than critical thinking, and many institutions in the Global South still copy Western academic models, so colonial legacies live on in how knowledge is produced as well as in political structures. His answer, that institutions in the Global South set their own intellectual priorities and produce knowledge that serves their own societies, holds for the global commons too, from climate data to the digital infrastructures that keep it.
+
+[Watch Farish A. Noor's session](https://youtu.be/d0coJJZovz0)
+
+</div>
+</div>
 
 <div class="sidecar" markdown>
 <figure>
@@ -129,7 +141,6 @@ For technology, the same holds: infrastructures with many centres rather than on
 
 [Work with me on this](https://www.linkedin.com/in/lindangulopez/){ .md-button .md-button--primary }
 [My reading notes](Decolonial_Ecology.md){ .md-button }
-[Watch the session](https://youtu.be/d0coJJZovz0){ .md-button }
 
 ### More recent work
 

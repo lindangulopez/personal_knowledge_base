@@ -269,6 +269,10 @@
   padding-left: 1rem;
 }
 .sidecar-text p:first-child { margin-top: 0; }
+.sidecar.reverse figure { order: 2; }
+.sidecar.reverse .sidecar-text { order: 1; }
 @media (max-width: 44.9375em) {
   .sidecar { grid-template-columns: 1fr; }
+  .sidecar.reverse figure { order: 0; }
+  .sidecar.reverse .sidecar-text { order: 1; }
 }
