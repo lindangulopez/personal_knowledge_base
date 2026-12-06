@@ -39,7 +39,7 @@ HOME_BUTTON = f'[:material-home: Back to Home]({HOME_URL}){{ .md-button .md-butt
 
 
 def on_page_markdown(markdown, page, config, files):
-    """Add a visible Home button at the top and bottom of every page except the home page."""
+    """Add a visible Home button at the bottom of every page except the home page."""
     if page.file.src_uri == "index.md":
         return markdown
-    return f"{HOME_BUTTON}\n\n{markdown}\n\n{HOME_BUTTON}\n"
+    return f"{markdown}\n\n{HOME_BUTTON}\n"
