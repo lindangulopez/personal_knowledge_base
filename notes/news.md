@@ -6,7 +6,7 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
-- [[Decolonial_Ecology]]: a reading list on decolonising technology, now with the environmental cost of AI (energy, water, e-waste, cobalt and coltan) and Ubuntu as an ethic for AI and a road to the universal.
+- [[Decolonial_Ecology]]: a reading list on decolonising technology, now with the environmental cost of AI (energy, water, e-waste, cobalt and coltan) Ubuntu as an ethic for AI, Africa's seat at the multilateral table, and African presence in STEM.
 - [[Climate_Change]]: COP31 in Antalya ends with no deal after nearly 100 countries refused a text silent on fossil fuels; the Global Commons Alliance reads it as multilateralism changing shape.
 - [[Conservation]]: course completed, and a SeaSketch project of my own on the sardine run coast: an ecologically significant area covers the canyons the Pondoland MPA leaves out.
 
