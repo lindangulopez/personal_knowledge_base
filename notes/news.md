@@ -6,9 +6,9 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
-- [[Decolonial_Ecology]]: a reading list on decolonising technology, now with the environmental cost of AI (energy, water, e-waste, cobalt and coltan) Ubuntu as an ethic for AI, Africa's seat at the multilateral table, and African presence in STEM.
+- [[Decolonial_Ecology]]: a reading list on decolonising technology: the whole Decolonial Voice series on a decolonial consensus, Morgan Ndlovu on the Africa Decolonial Research Network, the environmental cost of AI, Ubuntu as an ethic for AI, Africa's seat at the multilateral table, and African presence in STEM.
+- [[Open_Source]]: Djangonaut Space Session 7 is over, with a certificate of achievement for eight weeks of contributing to Django.
 - [[Climate_Change]]: COP31 in Antalya ends with no deal after nearly 100 countries refused a text silent on fossil fuels; the Global Commons Alliance reads it as multilateralism changing shape.
-- [[Conservation]]: course completed, and a SeaSketch project of my own on the sardine run coast: an ecologically significant area covers the canyons the Pondoland MPA leaves out.
 
 ## CV
 
