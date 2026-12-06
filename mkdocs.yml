@@ -10,7 +10,6 @@ docs_dir: notes
 
 theme:
   name: material
-  custom_dir: overrides
   font:
     text: Source Sans 3
     code: JetBrains Mono
