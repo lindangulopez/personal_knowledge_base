@@ -110,6 +110,23 @@ Land, oceans, climate, data and code are all part of the global commons, and the
 
 In a Decolonial Voice session of the World Decolonization Forum, Prof. Farish A. Noor described decolonisation as a critical process rather than a separate discipline: recovering the knowledge that colonial systems pushed aside. Universities increasingly teach skills for the market rather than critical thinking, and many institutions in the Global South still copy Western academic models, so colonial legacies live on in how knowledge is produced as well as in political structures. His answer, that institutions in the Global South set their own intellectual priorities and produce knowledge that serves their own societies, holds for the global commons too, from climate data to the digital infrastructures that keep it.
 
+<div class="sidecar" markdown>
+<figure>
+<a href="https://decolonizationforum.org/perspective/voice-series/decolonizing-political-theory-pluralism-democracy-and-global-knowledge"><img src="assets/img/many-centres-of-knowledge.png" alt="Many centres of knowledge: a world map on the Equal Earth projection with a web of links between eleven historic centres of learning, Athens, Alexandria, Baghdad, Córdoba, Fez, Timbuktu, Great Zimbabwe, Nalanda, Chang'an, Tenochtitlan and Cusco. Decolonising technology. Expand the canon, don't replace it: a network, not a hub. Pluralism, democracy and global knowledge." loading="lazy"></a>
+</figure>
+<div class="sidecar-text" markdown>
+
+**Many centres of knowledge**
+
+In another Decolonial Voice session, Prof. Anne Norton argues that decolonising political theory means expanding the canon rather than rejecting it. Medieval Muslim philosophers preserved and developed Greek philosophy, and African, Islamic and other traditions can be made accessible through translation and teaching. She moves away from a single decolonial framework towards plurality, where democratic, Indigenous and other traditions coexist and question dominant ideas of property and law.
+
+For technology, the same holds: infrastructures with many centres rather than one hub, standards that can hold more than one way of knowing, translation treated as infrastructure, and archives that keep the manuscripts of Timbuktu as carefully as the texts of Athens. Whose traditions does our network hold?
+
+[Watch Anne Norton's session](https://decolonizationforum.org/perspective/voice-series/decolonizing-political-theory-pluralism-democracy-and-global-knowledge)
+
+</div>
+</div>
+
 [Work with me on this](https://www.linkedin.com/in/lindangulopez/){ .md-button .md-button--primary }
 [My reading notes](Decolonial_Ecology.md){ .md-button }
 [Watch the session](https://youtu.be/d0coJJZovz0){ .md-button }

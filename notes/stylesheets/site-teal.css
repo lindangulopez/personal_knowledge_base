@@ -253,3 +253,22 @@
 .md-typeset figure.featured { margin: 1rem 0 1.2rem; max-width: none; }
 .md-typeset figure.featured img { width: 100%; border-radius: 12px; border: 1px solid var(--la-line); background: #FFFBEA; }
 .md-typeset figure.featured figcaption { font-size: .7rem; color: var(--la-muted); max-width: none; text-align: left; }
+
+/* Sidecar: image beside a short text panel (home page, decolonising technology) */
+.sidecar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: center;
+  margin: 1.5rem 0;
+}
+.sidecar figure { margin: 0; }
+.sidecar img { width: 100%; height: auto; border-radius: 6px; display: block; }
+.sidecar-text {
+  border-left: 3px solid #e9b648;
+  padding-left: 1rem;
+}
+.sidecar-text p:first-child { margin-top: 0; }
+@media (max-width: 44.9375em) {
+  .sidecar { grid-template-columns: 1fr; }
+}
