@@ -6,7 +6,7 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
-- [[Decolonial_Ecology]]: Mary Njeri Kinyanjui's Utu-buntu business model, how Nairobi's women traders built an economy of pooling, sharing and reciprocity, and Kavengi Kitonga on decolonial AI.
+- [[Decolonial_Ecology]]: a reading list on decolonising technology, from Farish A. Noor's talk on the afterlives of colonial knowledge to decolonial AI and data, the transnational environment, and state power and ideology for political change.
 - [[Climate_Change]]: COP31 in Antalya ends with no deal after nearly 100 countries refused a text silent on fossil fuels; the Global Commons Alliance reads it as multilateralism changing shape.
 - [[Conservation]]: course completed, and a SeaSketch project of my own on the sardine run coast: an ecologically significant area covers the canyons the Pondoland MPA leaves out.
 
