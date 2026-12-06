@@ -35,7 +35,7 @@ def on_config(config):
 
 
 HOME_URL = "https://lindangulopez.github.io/personal_knowledge_base/"
-HOME_BUTTON = f'[:material-home: Home]({HOME_URL}){{ .md-button .home-button title="Back to the home page" }}'
+HOME_BUTTON = f'[:material-home: Back to Home]({HOME_URL}){{ .md-button .md-button--primary .home-button title="Back to the home page" }}'
 
 
 def on_page_markdown(markdown, page, config, files):
