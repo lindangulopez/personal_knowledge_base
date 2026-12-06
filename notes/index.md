@@ -139,6 +139,23 @@ For technology, the same holds: infrastructures with many centres rather than on
 </div>
 </div>
 
+<div class="sidecar reverse" markdown>
+<figure>
+<a href="Decolonial_Ecology/#the-plural-roots-of-computing"><img src="assets/img/plural-roots-of-computing.png" alt="The plural roots of computing: a world map on the Equal Earth projection linking nine places in the history of computing, Ishango in Congo, India, Baghdad, Béjaïa, West Africa, China, Cork, MIT and Saint-Louis in Senegal, with dashed gold lines from the mines of Katanga and Kivu in the Congo, cobalt, copper, uranium, coltan and tin, to MIT. Decolonising technology. Ideas from many places, metals from Africa: every chip carries both." loading="lazy"></a>
+</figure>
+<div class="sidecar-text" markdown>
+
+**The plural roots of computing**
+
+Computing is usually told as a story from Cork to MIT: George Boole's algebra of logic (1854), then Claude Shannon putting it into circuits (1937). The longer story has many places. Counting marks on the Ishango bone in Congo, about 20,000 years old. Brahmagupta's rules for zero in India (628). Al-Khwarizmi in Baghdad, whose name gave us the word algorithm. The Hindu-Arabic numerals, which Fibonacci learned in Béjaïa, Algeria, before he published them in Europe (1202). Binary-like signs in Ifá divination in West Africa and in the hexagrams of the I Ching, which Leibniz read as binary in 1703. And Saint-Louis, Senegal, where the philosopher Souleymane Bachir Diagne was born; he wrote his thesis on Boole and translated him into French.
+
+The machines carry Africa twice: in their ideas, and in their matter. The Democratic Republic of the Congo mines about three quarters of the world's cobalt for batteries, half of its tantalum (coltan) for capacitors, and is the second producer of copper for cables; the uranium of Shinkolobwe, in Katanga, fuelled the first nuclear age. If the knowledge and the matter come from many places, why should the ownership sit in so few?
+
+[Read the sources](Decolonial_Ecology.md#the-plural-roots-of-computing)
+
+</div>
+</div>
+
 [Work with me on this](https://www.linkedin.com/in/lindangulopez/){ .md-button .md-button--primary }
 [My reading notes](Decolonial_Ecology.md){ .md-button }
 
