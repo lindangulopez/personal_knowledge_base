@@ -32,3 +32,14 @@ def on_config(config):
 
     config['nav'] = update_nav(config['nav'])
     return config
+
+
+HOME_URL = "https://lindangulopez.github.io/personal_knowledge_base/"
+HOME_BUTTON = f'[:material-home: Home]({HOME_URL}){{ .md-button .home-button title="Back to the home page" }}'
+
+
+def on_page_markdown(markdown, page, config, files):
+    """Add a visible Home button at the top and bottom of every page except the home page."""
+    if page.file.src_uri == "index.md":
+        return markdown
+    return f"{HOME_BUTTON}\n\n{markdown}\n\n{HOME_BUTTON}\n"

@@ -276,3 +276,14 @@
   .sidecar.reverse figure { order: 0; }
   .sidecar.reverse .sidecar-text { order: 1; }
 }
+
+/* Home button, added by hooks.py on every page except the home page */
+.md-typeset .md-button.home-button {
+  font-size: 0.75rem;
+  padding: 0.35em 1.1em;
+  margin: 0 0 1rem 0;
+  border-radius: 999px;
+}
+.md-typeset .md-button.home-button:hover {
+  color: var(--md-primary-bg-color);
+}
