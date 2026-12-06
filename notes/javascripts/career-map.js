@@ -14,9 +14,9 @@
       text: "Landscape-connectivity research: resistance-surface modelling and multispecies corridor design. Field illustration after the valley's Iron Age engravings." },
 
     // ---- Volunteering and mentoring ----
-    { id: "niger", type: "volunteer", lat: 13.51, lng: 2.11, when: "Sep to Dec 2025",
+    { id: "nigeria", type: "volunteer", lat: 9.06, lng: 7.49, when: "Sep to Dec 2025",
       title: "Satellite-data mentor", org: "Innovate with EU Space Data (remote)",
-      text: "Consultations on satellite data and GIS with entrepreneurs in Niger." },
+      text: "Consultations on satellite data and GIS with entrepreneurs in Nigeria." },
     { id: "jamaica", type: "volunteer", lat: 18.0, lng: -76.79, when: "Sep to Dec 2025",
       title: "Satellite-data mentor", org: "Innovate with EU Space Data (remote)",
       text: "Consultations on satellite data and GIS with entrepreneurs in Jamaica." },

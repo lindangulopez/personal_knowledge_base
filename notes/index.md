@@ -180,7 +180,7 @@ Fontainebleau is home. I have led nature walks in the forest to find mushrooms a
 
 ## Volunteering and mentoring: Africa and the Caribbean
 
-From September to December 2025 I was a satellite-data mentor for Innovate with EU Space Data, advising entrepreneurs in Niger and Jamaica on how to bring Earth observation and GIS into their projects. In 2026 I trained the Local Network Leads of the African Reproducibility Network, a volunteer-run programme, in Levels 1 and 2.
+From September to December 2025 I was a satellite-data mentor for Innovate with EU Space Data, advising entrepreneurs in Nigeria and Jamaica on how to bring Earth observation and GIS into their projects. In 2026 I trained the Local Network Leads of the African Reproducibility Network, a volunteer-run programme, in Levels 1 and 2.
 
 ## Where I started: South Africa
 

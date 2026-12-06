@@ -41,7 +41,7 @@ Where these places are: see the [map on the home page](index.md#where-i-have-wor
 
 <div class="timeline vol">
 <div class="entry"><div class="when">2026 · Remote</div><div class="role">Trainer, Local Network Leads programme</div><div class="org">African Reproducibility Network</div><a class="maplink" href="../#career-map" data-place="aren">Show on map</a></div>
-<div class="entry"><div class="when">Sep to Dec 2025 · Remote</div><div class="role">Satellite-data mentor, Niger and Jamaica</div><div class="org">Innovate with EU Space Data</div><a class="maplink" href="../#career-map" data-place="jamaica">Show on map</a></div>
+<div class="entry"><div class="when">Sep to Dec 2025 · Remote</div><div class="role">Satellite-data mentor, Nigeria and Jamaica</div><div class="org">Innovate with EU Space Data</div><a class="maplink" href="../#career-map" data-place="jamaica">Show on map</a></div>
 </div>
 
 ### Education
