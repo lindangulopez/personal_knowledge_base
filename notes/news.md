@@ -6,9 +6,9 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
+- [[Safe_and_Just]]: The Global Artivism Virtual Convening opens, 7-9 December, online across six regions with live interpretation: "Embracing Cultural Activism for a Safe and Just World".
+- [[Machine_Learning]]: Steven L. Brunton (University of Washington) on AI for scientific discovery and engineering design, a hybrid SCAI AI4Science seminar at Sorbonne Université, Tue 8 Dec.
 - [[Decolonial_Ecology]]: African minerals and decolonising technology: the Katanga copper railway rebuilt as the Lobito Corridor, the Congo's colonial geological archives in Tervuren and the AI firm that wants to read them, export bans and quotas from Zimbabwe to the DRC, and the AU Green Minerals Strategy.
-- [[Open_Source]]: Djangonaut Space Session 7 is over, with a certificate of achievement for eight weeks of contributing to Django.
-- [[Climate_Change]]: COP31 in Antalya ends with no deal after nearly 100 countries refused a text silent on fossil fuels; the Global Commons Alliance reads it as multilateralism changing shape.
 
 ## CV
 
