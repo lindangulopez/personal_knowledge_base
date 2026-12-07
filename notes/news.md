@@ -6,7 +6,7 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
-- [[Decolonial_Ecology]]: a reading list on decolonising technology: the whole Decolonial Voice series on a decolonial consensus, Morgan Ndlovu on the Africa Decolonial Research Network, the environmental cost of AI, Ubuntu as an ethic for AI, Africa's seat at the multilateral table, and African presence in STEM.
+- [[Decolonial_Ecology]]: African minerals and decolonising technology: the Katanga copper railway rebuilt as the Lobito Corridor, the Congo's colonial geological archives in Tervuren and the AI firm that wants to read them, export bans and quotas from Zimbabwe to the DRC, and the AU Green Minerals Strategy.
 - [[Open_Source]]: Djangonaut Space Session 7 is over, with a certificate of achievement for eight weeks of contributing to Django.
 - [[Climate_Change]]: COP31 in Antalya ends with no deal after nearly 100 countries refused a text silent on fossil fuels; the Global Commons Alliance reads it as multilateralism changing shape.
 
