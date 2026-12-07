@@ -173,6 +173,24 @@ Archives, metadata standards and identifiers name our data and code too. Whose v
 </div>
 </div>
 
+<div class="sidecar reverse" markdown>
+<figure>
+<a href="Decolonial_Ecology/#knowing-the-ground-the-colonial-geological-archives"><img src="assets/img/who-reads-the-ground.png" alt="Who reads the ground first? A world map on the Equal Earth projection, with Africa in gold. A thick gold line runs from Kolwezi in Katanga to the port of Lobito, the railway built from 1903 and rebuilt as the Lobito Corridor; a white line joins Tervuren, near Brussels, where the Congo's colonial geological archive is kept, to Kinshasa, home of the Congo's geological service; a dashed terracotta line runs from California, home of KoBold Metals, which reads geological data with AI, to Tervuren; dotted gold lines join Kinshasa, Cape Town and Addis Ababa for shared compute and one continental position. Decolonising technology. The map of the ground is the new deposit: who reads it first?" loading="lazy"></a>
+</figure>
+<div class="sidecar-text" markdown>
+
+**Who reads the ground first?**
+
+The copper and cobalt of Katanga left for the Atlantic on the Benguela Railway, built from 1903 to the port of Lobito. The Lobito Corridor, backed by the United States and the European Union, now rebuilds the same line for the same metals. The knowledge of where those metals lie took another road: the Congo's geological surveys, maps and drill logs from 1885 to 1960 are kept at the AfricaMuseum in Tervuren, near Brussels. KoBold Metals, a Californian company that finds deposits with AI, offered to digitise them; the museum said no to exclusive access for a private firm, and in July 2026 pledged to make the archive public within five years. KoBold went to the University of Lubumbashi instead, and had digitised about 170,000 pages by July.
+
+My claim: the map of the ground is the new deposit, and the first reader holds the new concession. Independence nationalised the mines, not the market, the refining or the knowledge. A November 2026 comment in *Nature Computational Science*, by 21 authors from African and international institutions, calls for "distributed sovereignty" over AI: shared infrastructure, and terms "written once and adopted across a bloc" that turn "a continent of small buyers into a single large one". Geological data needs the same: kept by national surveys, released to everyone on the same day, read on shared African compute, with no first reader. Who should hold the key to Africa's ground: those who mapped it, those who read it fastest, or those who live on it?
+
+[Read the comment](https://doi.org/10.1038/s43588-026-01084-9)
+[Read the sources](Decolonial_Ecology.md#knowing-the-ground-the-colonial-geological-archives)
+
+</div>
+</div>
+
 [Work with me on this](https://www.linkedin.com/in/lindangulopez/){ .md-button .md-button--primary }
 [My reading notes](Decolonial_Ecology.md){ .md-button }
 
