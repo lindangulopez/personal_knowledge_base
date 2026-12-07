@@ -156,6 +156,23 @@ The machines carry Africa twice: in their ideas, and in their matter. The Democr
 </div>
 </div>
 
+<div class="sidecar" markdown>
+<figure>
+<a href="https://youtu.be/EOgZHg5s_Y8"><img src="assets/img/epistemic-dependence.png" alt="Epistemic dependence: a world map on the Equal Earth projection, with Africa in gold. Solid lines run from Brussels, home of the EU AI Act, to Nairobi and Addis Ababa, for Kenya's AI bills and the African Union's AI strategy; dashed gold lines run from Silicon Valley to Nairobi, Cape Town and Lagos, for Silicon Savannah, Silicon Cape and Yabacon Valley. Decolonising technology. Rules from Brussels, names from California: whose base do we launch from?" loading="lazy"></a>
+</figure>
+<div class="sidecar-text" markdown>
+
+**Epistemic dependence**
+
+How do you know you don't like milk? You taste it; you don't wait for someone in the Global North to tell you. The Decolonial AI Development in Africa series on the tafakari channel starts there, then shows how much of what Africa knows about itself still comes from the West, and how AI repeats it. Rules: Kenya's AI bills and the African Union's AI strategy borrow from the EU AI Act, and critics say they do not fit the context. Names: Silicon Savannah and Silicon Cape copy Silicon Valley, and for Ngũgĩ wa Thiong'o naming is never innocent, it plants memory. Epistemic dependence is dismemberment: the loss of the base from which people launch themselves into the world.
+
+Archives, metadata standards and identifiers name our data and code too. Whose vocabulary do they keep?
+
+[Watch the episode](https://youtu.be/EOgZHg5s_Y8)
+
+</div>
+</div>
+
 [Work with me on this](https://www.linkedin.com/in/lindangulopez/){ .md-button .md-button--primary }
 [My reading notes](Decolonial_Ecology.md){ .md-button }
 
