@@ -191,6 +191,23 @@ My claim: the map of the ground is the new deposit, and the first reader holds t
 </div>
 </div>
 
+<div class="sidecar" markdown>
+<figure>
+<a href="https://doi.org/10.1038/s43588-026-01084-9"><img src="assets/img/distributed-sovereignty.png" alt="Distributed sovereignty: a map on the Equal Earth projection centred on Africa, in gold. White squares mark the established data centre clusters in Egypt, Kenya, Nigeria and South Africa; gold diamonds mark new investments in the DRC, Angola, Cabo Verde and Côte d'Ivoire. Dotted gold lines run from Cape Town, home of the African Compute Initiative, to AI4D labs in Addis Ababa, Ouagadougou, Kumasi, Kampala, Dakar, Lagos and Pretoria. Dashed terracotta lines show foreign reach: from Shenzhen to Senegal's Diamniadio data centre, built by Huawei on a Chinese loan, and from Washington, whose CLOUD Act reaches data wherever it is stored, to Johannesburg and Nairobi. A marker at Olkaria, Kenya, for a geothermal data centre suspended in 2026. Decolonising technology. Where the data cannot move, the software can." loading="lazy"></a>
+</figure>
+<div class="sidecar-text" markdown>
+
+**Distributed sovereignty**
+
+African governments are told they must choose: build costly national data centres, or depend on foreign cloud providers. In a November 2026 comment in *Nature Computational Science*, 21 authors, most of them based in Africa, reject the choice. A data centre on national soil is not sovereignty when foreign vendors build and service it: Senegal's Diamniadio data centre was built by Huawei on a Chinese loan, and under the US CLOUD Act a company subject to US law can be made to hand over data wherever it is stored. Bigger is not always better either: small open models such as InkubaLM, trained on five African languages, outperform far larger systems on relevant tasks.
+
+Their alternative is distributed sovereignty: a few continental facilities for research, regional hubs for groups of countries, national infrastructure only where jurisdiction and sensitivity require it, and procurement terms written once and adopted across a bloc. The African Compute Initiative, hosted at the University of Cape Town, is the first test: shared GPUs for research labs across the continent. Exercised alone, sovereignty is thin; exercised together, it gains leverage. Who will write the terms for the rest of us?
+
+[Read the comment](https://doi.org/10.1038/s43588-026-01084-9)
+
+</div>
+</div>
+
 [Work with me on this](https://www.linkedin.com/in/lindangulopez/){ .md-button .md-button--primary }
 [My reading notes](Decolonial_Ecology.md){ .md-button }
 
