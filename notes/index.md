@@ -208,6 +208,24 @@ Their alternative is distributed sovereignty: a few continental facilities for r
 </div>
 </div>
 
+<div class="sidecar reverse" markdown>
+<figure>
+<a href="https://hdl.handle.net/20.500.12143/9467"><img src="assets/img/reading-the-living-ground.png" alt="Reading the living ground: a map of South Africa on the Equal Earth projection, in gold. Terracotta dots mark mining pressure named in the National Biodiversity Assessment 2025: the Richtersveld, the Namaqualand coast and the interior Highveld. White triangles mark two court cases: Mabola, a coal mine approved in a protected area, and Xolobeni on the Wild Coast, where the court ruled that no mining right can be granted without the community's consent. Gold diamonds mark Palabora and the Bushveld, where I oversaw mine restoration from 1997 to 2002. Dotted gold lines run from Pretoria, home of SANBI and the open NBA 2025, to every site. Decolonising technology. The map of the living ground is public. Who reads it before the mine?" loading="lazy"></a>
+</figure>
+<div class="sidecar-text" markdown>
+
+**Reading the living ground**
+
+On 8 and 9 December 2026, the South African National Biodiversity Institute (SANBI) brought the biodiversity and mining sectors together to explore how the National Biodiversity Assessment (NBA) 2025 can inform mining practices, planning and decision-making. Dr Luthando Dziba, Executive Secretary of IPBES, addressed the workshop by video. The NBA 2025, written with nearly 500 experts from 110 institutions, names mining as one of the main drivers of rising extinction risk for reptiles, mammals, amphibians and plants. The worst hit region is northern Namaqualand: at least 55 plant species endemic to the Richtersveld have been uplisted to highly threatened categories since 2018, through drought and rapidly expanding mining. On the West Coast, mining threatens beach species such as the granulated calloused beach pillbug, now Endangered. Over half of South Africa's river and wetland ecosystem types are threatened, the wetlands of the interior Highveld most of all, and acid mine drainage is among the pollutants named.
+
+This is the other side of "who reads the ground first?". South Africa already publishes a map of its living ground, open to everyone at the same time, with its data and scripts. Since 2013, a Mining and Biodiversity Guideline has said where mining is barred and where the risk is highest. The courts have had to make the map count. At Mabola, a coal mine approved inside a protected environment was sent back in 2018 because the ministers had treated the process as a box-ticking exercise. At Xolobeni, on the Wild Coast, the High Court ruled the same year that no mining right can be granted without the community's consent. From 1997 to 2002, at the Department of Minerals and Energy, I oversaw mine restoration at Palabora and in the Bushveld. Is the map read before the licence is signed, and by whom?
+
+[Read the NBA 2025 findings](https://hdl.handle.net/20.500.12143/9467)
+[Read the sources](Decolonial_Ecology.md#reading-the-living-ground-biodiversity-and-mining-in-south-africa)
+
+</div>
+</div>
+
 [Work with me on this](https://www.linkedin.com/in/lindangulopez/){ .md-button .md-button--primary }
 [My reading notes](Decolonial_Ecology.md){ .md-button }
 
