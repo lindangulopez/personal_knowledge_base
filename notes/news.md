@@ -8,7 +8,7 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 - [[Safe_and_Just]]: The Global Artivism Virtual Convening opens, 7-9 December, online across six regions with live interpretation: "Embracing Cultural Activism for a Safe and Just World".
 - [[Machine_Learning]]: Steven L. Brunton (University of Washington) on AI for scientific discovery and engineering design, a hybrid SCAI AI4Science seminar at Sorbonne Université, Tue 8 Dec.
-- [[Decolonial_Ecology]]: African minerals and decolonising technology: the Katanga copper railway rebuilt as the Lobito Corridor, the Congo's colonial geological archives in Tervuren and the AI firm that wants to read them, export bans and quotas from Zimbabwe to the DRC, and the AU Green Minerals Strategy.
+- [[Decolonial_Ecology]]: Reading the living ground: SANBI's NBA 2025 names mining as a main driver of rising extinction risk, worst in Namaqualand, and the 2013 Mining and Biodiversity Guideline sorts the country by risk for mining, asks for local and indigenous knowledge, but never mentions consent.
 
 ## CV
 
