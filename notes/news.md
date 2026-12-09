@@ -6,9 +6,9 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
+- [[Conservation]]: RCMRD's "Beyond the Map", the RCoE-ESA 2026 year in 12 stories: a biodiversity outlook for 24 countries, a CBD support centre in Nairobi, and open tools such as the WDPCA Validator and a 30×30 Tracker.
 - [[Open_Source]]: Dawn Foster, "Strategy before metrics": choose open source metrics from your organisation's goals, because what you measure changes what people do.
 - [[SQL]]: pgDay Paris 2027, Thursday 18 March 2027; the call for papers is open until 10 January.
-- [[Decolonial_Ecology]]: Reading the living ground: SANBI's NBA 2025 names mining as a main driver of rising extinction risk, worst in Namaqualand, and the 2013 Mining and Biodiversity Guideline sorts the country by risk for mining, asks for local and indigenous knowledge, but never mentions consent.
 
 ## CV
 
