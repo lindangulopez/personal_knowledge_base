@@ -6,13 +6,13 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
+- [[Decolonial_Ecology]]: AI reads the ground, and digs it: Southern African ministers committed in 2022 to "decolonize the design" of AI, and in 2026 the UN Human Rights Council named "the extraction of critical minerals" among AI's harms. A new map on the [Decolonising technology](Decolonising_Technology.md) page.
 - [[Conservation]]: RCMRD's "Beyond the Map", the RCoE-ESA 2026 year in 12 stories: a biodiversity outlook for 24 countries, a CBD support centre in Nairobi, and open tools such as the WDPCA Validator and a 30×30 Tracker.
 - [[Open_Source]]: Dawn Foster, "Strategy before metrics": choose open source metrics from your organisation's goals, because what you measure changes what people do.
-- [[SQL]]: pgDay Paris 2027, Thursday 18 March 2027; the call for papers is open until 10 January.
 
 ## CV
 
-Where these places are: see the [map on the home page](index.md#where-i-have-worked).
+Where these places are: see the [map on the home page](../#where-i-have-worked).
 
 ### Experience
 
@@ -69,6 +69,7 @@ Where these places are: see the [map on the home page](index.md#where-i-have-wor
 - [[Urban_Planning]] — Cities, urban form, and the environmental and social dynamics that shape them.
 - [[Safe_and_Just]] — The "safe and just" framing (planetary boundaries + social foundations) applied to conservation and rewilding decisions.
 - [[Decolonial_Ecology]] — Colonial and post-colonial environmental legacies, and how empire shaped land, water, and ecological policy.
+- [[Decolonising_Technology]] — Map cards on decolonising technology, from whose knowledge our infrastructures keep to who reads Africa's ground first; the series starts on the home page.
 - [[Political_Ecology]] — The politics of land, water, and wildlife: legal rights over nature, resistance, and tenure.
 - [[Careers_and_Leadership]] — Career paths and leadership stories, especially of African women, across countries and sectors.
 - [[Critical_Raw_Materials]] — The EU Critical Raw Materials Act in practice: benchmarks, Strategic Projects, and duties on permitting, site restoration, biodiversity and open geodata.

@@ -96,7 +96,7 @@ Version 4.0 was released on 29 September 2026, coordinated by the SciCodes CodeM
 
 <div class="sidecar" markdown>
 <figure>
-<a href="Decolonial_Ecology/"><img src="assets/img/africa-true-size.png" alt="Africa at its true size: a world map on the Equal Earth equal-area projection, centred on Africa, with Africa in gold. Decolonising technology. Whose knowledge do our digital infrastructures keep?" loading="lazy"></a>
+<a href="Decolonising_Technology/"><img src="assets/img/africa-true-size.png" alt="Africa at its true size: a world map on the Equal Earth equal-area projection, centred on Africa, with Africa in gold. Decolonising technology. Whose knowledge do our digital infrastructures keep?" loading="lazy"></a>
 </figure>
 <div class="sidecar-text" markdown>
 
@@ -107,125 +107,7 @@ Land, oceans, climate, data and code are all part of the global commons, and the
 </div>
 </div>
 
-<div class="sidecar reverse" markdown>
-<figure>
-<a href="Decolonial_Ecology/"><img src="assets/img/afterlives-colonial-knowledge.png" alt="The afterlives of colonial knowledge: a world map on the Equal Earth equal-area projection, with Africa in gold and Southeast Asia in terracotta, joined by a dashed arc. Decolonising technology. Whose map of the world do we still read by? Recovering the knowledge pushed aside." loading="lazy"></a>
-</figure>
-<div class="sidecar-text" markdown>
-
-**The afterlives of colonial knowledge**
-
-In a Decolonial Voice session of the World Decolonization Forum, Prof. Farish A. Noor described decolonisation as a critical process rather than a separate discipline: recovering the knowledge that colonial systems pushed aside. Universities increasingly teach skills for the market rather than critical thinking, and many institutions in the Global South still copy Western academic models, so colonial legacies live on in how knowledge is produced as well as in political structures. His answer, that institutions in the Global South set their own intellectual priorities and produce knowledge that serves their own societies, holds for the global commons too, from climate data to the digital infrastructures that keep it.
-
-[Watch Farish A. Noor's session](https://youtu.be/d0coJJZovz0)
-
-</div>
-</div>
-
-<div class="sidecar" markdown>
-<figure>
-<a href="https://decolonizationforum.org/perspective/voice-series/decolonizing-political-theory-pluralism-democracy-and-global-knowledge"><img src="assets/img/many-centres-of-knowledge.png" alt="Many centres of knowledge: a world map on the Equal Earth projection with a web of links between eleven historic centres of learning, Athens, Alexandria, Baghdad, Córdoba, Fez, Timbuktu, Great Zimbabwe, Nalanda, Chang'an, Tenochtitlan and Cusco. Decolonising technology. Expand the canon, don't replace it: a network, not a hub. Pluralism, democracy and global knowledge." loading="lazy"></a>
-</figure>
-<div class="sidecar-text" markdown>
-
-**Many centres of knowledge**
-
-In another Decolonial Voice session, Prof. Anne Norton argues that decolonising political theory means expanding the canon rather than rejecting it. Medieval Muslim philosophers preserved and developed Greek philosophy, and African, Islamic and other traditions can be made accessible through translation and teaching. She moves away from a single decolonial framework towards plurality, where democratic, Indigenous and other traditions coexist and question dominant ideas of property and law.
-
-For technology, the same holds: infrastructures with many centres rather than one hub, standards that can hold more than one way of knowing, translation treated as infrastructure, and archives that keep the manuscripts of Timbuktu as carefully as the texts of Athens. Whose traditions does our network hold?
-
-[Watch Anne Norton's session](https://decolonizationforum.org/perspective/voice-series/decolonizing-political-theory-pluralism-democracy-and-global-knowledge)
-
-</div>
-</div>
-
-<div class="sidecar reverse" markdown>
-<figure>
-<a href="Decolonial_Ecology/#the-plural-roots-of-computing"><img src="assets/img/plural-roots-of-computing.png" alt="The plural roots of computing: a world map on the Equal Earth projection linking nine places in the history of computing, Ishango in Congo, India, Baghdad, Béjaïa, West Africa, China, Cork, MIT and Saint-Louis in Senegal, with dashed gold lines from the mines of Katanga and Kivu in the Congo, cobalt, copper, uranium, coltan and tin, to MIT. Decolonising technology. Ideas from many places, metals from Africa: every chip carries both." loading="lazy"></a>
-</figure>
-<div class="sidecar-text" markdown>
-
-**The plural roots of computing**
-
-Computing is usually told as a story from Cork to MIT: George Boole's algebra of logic (1854), then Claude Shannon putting it into circuits (1937). The longer story has many places. Counting marks on the Ishango bone in Congo, about 20,000 years old. Brahmagupta's rules for zero in India (628). Al-Khwarizmi in Baghdad, whose name gave us the word algorithm. The Hindu-Arabic numerals, which Fibonacci learned in Béjaïa, Algeria, before he published them in Europe (1202). Binary-like signs in Ifá divination in West Africa and in the hexagrams of the I Ching, which Leibniz read as binary in 1703. And Saint-Louis, Senegal, where the philosopher Souleymane Bachir Diagne was born; he wrote his thesis on Boole and translated him into French.
-
-The machines carry Africa twice: in their ideas, and in their matter. The Democratic Republic of the Congo mines about three quarters of the world's cobalt for batteries, half of its tantalum (coltan) for capacitors, and is the second producer of copper for cables; the uranium of Shinkolobwe, in Katanga, fuelled the first nuclear age. If the knowledge and the matter come from many places, why should the ownership sit in so few?
-
-[Read the sources](Decolonial_Ecology.md#the-plural-roots-of-computing)
-
-</div>
-</div>
-
-<div class="sidecar" markdown>
-<figure>
-<a href="https://youtu.be/EOgZHg5s_Y8"><img src="assets/img/epistemic-dependence.png" alt="Epistemic dependence: a world map on the Equal Earth projection, with Africa in gold. Solid lines run from Brussels, home of the EU AI Act, to Nairobi and Addis Ababa, for Kenya's AI bills and the African Union's AI strategy; dashed gold lines run from Silicon Valley to Nairobi, Cape Town and Lagos, for Silicon Savannah, Silicon Cape and Yabacon Valley. Decolonising technology. Rules from Brussels, names from California: whose base do we launch from?" loading="lazy"></a>
-</figure>
-<div class="sidecar-text" markdown>
-
-**Epistemic dependence**
-
-How do you know you don't like milk? You taste it; you don't wait for someone in the Global North to tell you. The Decolonial AI Development in Africa series on the tafakari channel starts there, then shows how much of what Africa knows about itself still comes from the West, and how AI repeats it. Rules: Kenya's AI bills and the African Union's AI strategy borrow from the EU AI Act, and critics say they do not fit the context. Names: Silicon Savannah and Silicon Cape copy Silicon Valley, and for Ngũgĩ wa Thiong'o naming is never innocent, it plants memory. Epistemic dependence is dismemberment: the loss of the base from which people launch themselves into the world.
-
-Archives, metadata standards and identifiers name our data and code too. Whose vocabulary do they keep?
-
-[Watch the episode](https://youtu.be/EOgZHg5s_Y8)
-
-</div>
-</div>
-
-<div class="sidecar reverse" markdown>
-<figure>
-<a href="Decolonial_Ecology/#knowing-the-ground-the-colonial-geological-archives"><img src="assets/img/who-reads-the-ground.png" alt="Who reads the ground first? A world map on the Equal Earth projection, with Africa in gold. A thick gold line runs from Kolwezi in Katanga to the port of Lobito, the railway built from 1903 and rebuilt as the Lobito Corridor; a white line joins Tervuren, near Brussels, where the Congo's colonial geological archive is kept, to Kinshasa, home of the Congo's geological service; a dashed terracotta line runs from California, home of KoBold Metals, which reads geological data with AI, to Tervuren; dotted gold lines join Kinshasa, Cape Town and Addis Ababa for shared compute and one continental position. Decolonising technology. The map of the ground is the new deposit: who reads it first?" loading="lazy"></a>
-</figure>
-<div class="sidecar-text" markdown>
-
-**Who reads the ground first?**
-
-The copper and cobalt of Katanga left for the Atlantic on the Benguela Railway, built from 1903 to the port of Lobito. The Lobito Corridor, backed by the United States and the European Union, now rebuilds the same line for the same metals. The knowledge of where those metals lie took another road: the Congo's geological surveys, maps and drill logs from 1885 to 1960 are kept at the AfricaMuseum in Tervuren, near Brussels. KoBold Metals, a Californian company that finds deposits with AI, offered to digitise them; the museum said no to exclusive access for a private firm, and in July 2026 pledged to make the archive public within five years. KoBold went to the University of Lubumbashi instead, and had digitised about 170,000 pages by July.
-
-My claim: the map of the ground is the new deposit, and the first reader holds the new concession. Independence nationalised the mines, not the market, the refining or the knowledge. A November 2026 comment in *Nature Computational Science*, by 21 authors from African and international institutions, calls for "distributed sovereignty" over AI: shared infrastructure, and terms "written once and adopted across a bloc" that turn "a continent of small buyers into a single large one". Geological data needs the same: kept by national surveys, released to everyone on the same day, read on shared African compute, with no first reader. Who should hold the key to Africa's ground: those who mapped it, those who read it fastest, or those who live on it?
-
-[Read the comment](https://doi.org/10.1038/s43588-026-01084-9)
-[Read the sources](Decolonial_Ecology.md#knowing-the-ground-the-colonial-geological-archives)
-
-</div>
-</div>
-
-<div class="sidecar" markdown>
-<figure>
-<a href="https://doi.org/10.1038/s43588-026-01084-9"><img src="assets/img/distributed-sovereignty.png" alt="Distributed sovereignty: a map on the Equal Earth projection centred on Africa, in gold. White squares mark the established data centre clusters in Egypt, Kenya, Nigeria and South Africa; gold diamonds mark new investments in the DRC, Angola, Cabo Verde and Côte d'Ivoire. Dotted gold lines run from Cape Town, home of the African Compute Initiative, to AI4D labs in Addis Ababa, Ouagadougou, Kumasi, Kampala, Dakar, Lagos and Pretoria. Dashed terracotta lines show foreign reach: from Shenzhen to Senegal's Diamniadio data centre, built by Huawei on a Chinese loan, and from Washington, whose CLOUD Act reaches data wherever it is stored, to Johannesburg and Nairobi. A marker at Olkaria, Kenya, for a geothermal data centre suspended in 2026. Decolonising technology. Where the data cannot move, the software can." loading="lazy"></a>
-</figure>
-<div class="sidecar-text" markdown>
-
-**Distributed sovereignty**
-
-African governments are told they must choose: build costly national data centres, or depend on foreign cloud providers. In a November 2026 comment in *Nature Computational Science*, 21 authors, most of them based in Africa, reject the choice. A data centre on national soil is not sovereignty when foreign vendors build and service it: Senegal's Diamniadio data centre was built by Huawei on a Chinese loan, and under the US CLOUD Act a company subject to US law can be made to hand over data wherever it is stored. Bigger is not always better either: small open models such as InkubaLM, trained on five African languages, outperform far larger systems on relevant tasks.
-
-Their alternative is distributed sovereignty: a few continental facilities for research, regional hubs for groups of countries, national infrastructure only where jurisdiction and sensitivity require it, and procurement terms written once and adopted across a bloc. The African Compute Initiative, hosted at the University of Cape Town, is the first test: shared GPUs for research labs across the continent. Exercised alone, sovereignty is thin; exercised together, it gains leverage. Who will write the terms for the rest of us?
-
-[Read the comment](https://doi.org/10.1038/s43588-026-01084-9)
-
-</div>
-</div>
-
-<div class="sidecar reverse" markdown>
-<figure>
-<a href="https://opus.sanbi.org/sanbiserver/api/core/bitstreams/9c2d4def-f1d4-43fa-9c9a-8422dbc283b6/content"><img src="assets/img/reading-the-living-ground.png" alt="Reading the living ground: a map of South Africa on the Equal Earth projection, in gold. Terracotta dots mark mining pressure named in the National Biodiversity Assessment 2025: the Richtersveld, the Namaqualand coast and the interior Highveld. White triangles mark two court cases: Mabola, a coal mine approved in a protected area, and Xolobeni on the Wild Coast, where the court ruled that no mining right can be granted without the community's consent. Gold diamonds mark Palabora and the Bushveld, where I oversaw mine restoration from 1997 to 2002. Dotted gold lines run from Pretoria, home of SANBI and the open NBA 2025, to every site. Decolonising technology. The map of the living ground is public. Who reads it before the mine?" loading="lazy"></a>
-</figure>
-<div class="sidecar-text" markdown>
-
-**Reading the living ground**
-
-On 8 and 9 December 2026, the South African National Biodiversity Institute (SANBI) brought the biodiversity and mining sectors together to explore how the National Biodiversity Assessment (NBA) 2025 can inform mining practices, planning and decision-making. Dr Luthando Dziba, Executive Secretary of IPBES, addressed the workshop by video. The NBA 2025, written with nearly 500 experts from 110 institutions, names mining as one of the main drivers of rising extinction risk for reptiles, mammals, amphibians and plants. The worst hit region is northern Namaqualand: at least 55 plant species endemic to the Richtersveld have been uplisted to highly threatened categories since 2018, through drought and rapidly expanding mining. On the West Coast, mining threatens beach species such as the granulated calloused beach pillbug, now Endangered. Over half of South Africa's river and wetland ecosystem types are threatened, the wetlands of the interior Highveld most of all, and acid mine drainage is among the pollutants named.
-
-This is the other side of "who reads the ground first?". South Africa already publishes a map of its living ground, open to everyone at the same time, with its data and scripts. Since 2013, the Mining and Biodiversity Guideline, written by government, the Chamber of Mines and SANBI, has used SANBI's biodiversity maps to sort the country by risk for mining: where mining is prohibited, and where the chance of a "fatal flaw" for a new mine is "very high". It also leaves a door open: mining "may be allowed in Protected Environments if both the Minister of Mineral Resources and Minister of Environmental Affairs approve it". At Mabola, both ministers did, for a coal mine, and in 2018 the High Court sent it back because they had treated the process as a box-ticking exercise. The guideline asks mines to "gather local traditional/indigenous knowledge", yet the word "consent" never appears in it. The same year, at Xolobeni on the Wild Coast, the High Court ruled that no mining right can be granted without the community's consent. From 1997 to 2002, at the Department of Minerals and Energy, I oversaw mine restoration at Palabora and in the Bushveld. Is the map read before the licence is signed, and by whom?
-
-[Read the NBA 2025 findings](https://hdl.handle.net/20.500.12143/9467)
-[Read the guideline](https://opus.sanbi.org/sanbiserver/api/core/bitstreams/9c2d4def-f1d4-43fa-9c9a-8422dbc283b6/content)
-[Read the sources](Decolonial_Ecology.md#reading-the-living-ground-biodiversity-and-mining-in-south-africa)
-
-</div>
-</div>
+[Explore the eight maps](Decolonising_Technology.md){ .md-button }
 
 [Work with me on this](https://www.linkedin.com/in/lindangulopez/){ .md-button .md-button--primary }
 [My reading notes](Decolonial_Ecology.md){ .md-button }
