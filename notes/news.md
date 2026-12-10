@@ -6,9 +6,9 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
+- [[Reproducible_Science]]: Zenodo now speaks GitLab: connect a GitLab.com project and Zenodo archives it, with a new DOI, at each release.
 - [[Decolonial_Ecology]]: AI reads the ground, and digs it: Southern African ministers committed in 2022 to "decolonize the design" of AI, and in 2026 the UN Human Rights Council named "the extraction of critical minerals" among AI's harms. A new map on the [Decolonising technology](Decolonising_Technology.md) page.
 - [[Conservation]]: RCMRD's "Beyond the Map", the RCoE-ESA 2026 year in 12 stories: a biodiversity outlook for 24 countries, a CBD support centre in Nairobi, and open tools such as the WDPCA Validator and a 30×30 Tracker.
-- [[Open_Source]]: Dawn Foster, "Strategy before metrics": choose open source metrics from your organisation's goals, because what you measure changes what people do.
 
 ## CV
 
