@@ -21,3 +21,6 @@ __pycache__/
 
 # Local Obsidian vault workspace state
 .obsidian/
+
+# Local Python environment for mkdocs
+.venv/
