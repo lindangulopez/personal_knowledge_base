@@ -6,9 +6,9 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
+- [[Decolonial_Ecology]]: South Africa's Constitution of 1996 counts "equitable access to all South Africa's natural resources" as a public interest, next to land reform, and gives everyone a right to an environment not harmful to their health.
+- [[Data]]: HUB Ocean's webinar "Ocean Data Platform: Working with AI-agents", shared at the ODP Academy closing webinar; ODP stays free to use after the course.
 - [[Reproducible_Science]]: Zenodo now speaks GitLab: connect a GitLab.com project and Zenodo archives it, with a new DOI, at each release.
-- [[Decolonial_Ecology]]: AI reads the ground, and digs it: Southern African ministers committed in 2022 to "decolonize the design" of AI, and in 2026 the UN Human Rights Council named "the extraction of critical minerals" among AI's harms. A new map on the [Decolonising technology](Decolonising_Technology.md) page.
-- [[Conservation]]: RCMRD's "Beyond the Map", the RCoE-ESA 2026 year in 12 stories: a biodiversity outlook for 24 countries, a CBD support centre in Nairobi, and open tools such as the WDPCA Validator and a 30×30 Tracker.
 
 ## CV
 
