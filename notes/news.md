@@ -6,9 +6,9 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
-- [[Decolonial_Ecology]]: South Africa's Constitution of 1996 counts "equitable access to all South Africa's natural resources" as a public interest, next to land reform, and gives everyone a right to an environment not harmful to their health.
-- [[Data]]: HUB Ocean's webinar "Ocean Data Platform: Working with AI-agents", shared at the ODP Academy closing webinar; ODP stays free to use after the course.
-- [[Reproducible_Science]]: Zenodo now speaks GitLab: connect a GitLab.com project and Zenodo archives it, with a new DOI, at each release.
+- [[Climate_Change]]: water security in the week of the UN Water Conference: water supports about 60% of global GDP, and 44% of operating data centres sit in areas of high water stress.
+- [[Decolonial_Ecology]]: Prof. Nhemachena, in Kavengi Kitonga's newsletter: dispossession is the foundation of coloniality, and African institutions cannot deliver their mandates without resources.
+- [[Data]]: Inist's free webinars for January and February 2027: Istex, TDM Factory text mining, BibCnrs and data management plans.
 
 ## CV
 
