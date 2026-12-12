@@ -392,3 +392,4 @@ Append-only record of all operations.
 - 2026-12-12 (later, "be clear"): **Decolonising_Technology.md**, map 8 note: the claim stated plainly (AI is a public good only if its terms say so: owner, licence, place of deposit).
 - 2026-12-12 (later): correction: the UN Human Rights Council adopted its AI resolution in October 2026 (A/HRC/RES/63/15), not September (the date of the draft). **Decolonising_Technology.md** (map 6) and **Decolonial_Ecology.md** updated.
 - 2026-12-12 (later): Windhoek Statement (UNESCO original, 6 pages) and draft resolution A/HRC/63/L.25 (6 pages) read in full, screened for prompt injection, none found; quotes confirmed. **Decolonising_Technology.md** (map 6): "recommended", not "committed", and the line on Pan-African data sets as public assets. **Decolonial_Ecology.md**: both entries completed.
+- 2026-12-12 (later): **Decolonising_Technology.md**, link added to the LinkedIn article "Decolonising technology in four questions".

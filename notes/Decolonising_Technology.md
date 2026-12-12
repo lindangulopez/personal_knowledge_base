@@ -7,7 +7,7 @@
 
 ---
 
-Technology is made of knowledge, metals and rules. These maps follow all three, from the archives to the mine to the machine. Open "Read more" under a map for the detail.
+Technology is made of knowledge, metals and rules. These maps follow all three, from the archives to the mine to the machine. Open "Read more" under a map for the detail. For a shorter version, read my article: [Decolonising technology in four questions](https://www.linkedin.com/pulse/decolonising-technology-four-questions-linda-angulo-lopez-xs0ae) (LinkedIn, 12 December 2026).
 
 ## 1. Whose knowledge do we keep?
 
