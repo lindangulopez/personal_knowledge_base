@@ -206,7 +206,9 @@ From 30 November to 4 December 2026, teams from Malawi, Rwanda, South Africa, To
 
 Japan also supports a second kind of reading in the region. Since 2008 its state metals agency, JOGMEC, has worked with Botswana's geological survey in a remote sensing centre, where by 2016 over 600 geologists from 13 countries had taken part in joint satellite image analysis and field surveys. The skills are shared, and the purpose is stated: to "identify the prospect area to form joint venture projects" and, in the 2022 agreement with South Africa, "to ensure stable supply of resources to Japan".
 
-Nothing I have read links the two programmes. They raise the same question. The agency's releases do not say who keeps the analysis or who sees it first, and the pages I could read on the AI programme do not say who will own the models, the data and the code. The University of Johannesburg received GPU equipment worth US$224,492.54: that settles where the machines are, not who owns what they make. If the teams build for the public good, will the public own what they build?
+Nothing I have read links the two programmes, but both leave the same thing unsaid: who owns the result. The agency's releases do not say who keeps the analysis or who sees it first. The pages I could read on the AI programme do not say who will own the models, the data and the code.
+
+My claim: AI is a public good only if its terms say so. Without an open licence, nobody else has the right to reuse the code, whoever paid for it. Three lines would settle it: who owns the models and the data, under which licence they are shared, and where they are kept. Will the 16 solutions be published with those three lines?
 
 [Read about the workshop](https://techreviewafrica.com/news/8620/african-unipods-convene-in-south-africa-to-advance-ai-for-public-good-and-sovereignty)
 [Read the sources](Decolonial_Ecology.md#ai-for-whose-public-good)
