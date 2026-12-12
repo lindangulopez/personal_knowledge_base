@@ -269,6 +269,10 @@
   padding-left: 1rem;
 }
 .sidecar-text p:first-child { margin-top: 0; }
+.md-typeset .sidecar-text details.more { border: 0; box-shadow: none; background: none; margin: .4rem 0 0; padding: 0; font-size: inherit; }
+.md-typeset .sidecar-text details.more > summary { background: none; border: 0; padding: .2rem 0 .2rem 1.4rem; margin: 0; font-weight: 700; }
+.md-typeset .sidecar-text details.more > summary::before { display: none; }
+.md-typeset .sidecar-text details.more > summary::after { left: 0; right: auto; top: .25rem; }
 .sidecar.reverse figure { order: 2; }
 .sidecar.reverse .sidecar-text { order: 1; }
 @media (max-width: 44.9375em) {

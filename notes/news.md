@@ -6,9 +6,9 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
+- [[Decolonial_Ecology]]: AI for whose public good? Five African countries build AI for public services with Japanese support, and a new [map](Decolonising_Technology.md) asks who will own it.
 - [[Cartography]]: three recorded courses on maps and spatial analysis, including advanced static cartography with the author of tmap.
 - [[Open_Source]]: the Dutch government's handbook on Open Source Program Offices: an OSPO is a function that connects existing responsibilities, not necessarily a new unit.
-- [[Climate_Change]]: water security in the week of the UN Water Conference: water supports about 60% of global GDP, and 44% of operating data centres sit in areas of high water stress.
 
 ## CV
 
@@ -69,7 +69,7 @@ Where these places are: see the [map on the home page](../#where-i-have-worked).
 - [[Urban_Planning]] — Cities, urban form, and the environmental and social dynamics that shape them.
 - [[Safe_and_Just]] — The "safe and just" framing (planetary boundaries + social foundations) applied to conservation and rewilding decisions.
 - [[Decolonial_Ecology]] — Colonial and post-colonial environmental legacies, and how empire shaped land, water, and ecological policy.
-- [[Decolonising_Technology]] — Map cards on decolonising technology, from whose knowledge our infrastructures keep to who reads Africa's ground first; the series starts on the home page.
+- [[Decolonising_Technology]] — A story in nine maps: whose knowledge do we keep, who reads Africa's ground, who sets the terms, and what could we build instead?
 - [[Political_Ecology]] — The politics of land, water, and wildlife: legal rights over nature, resistance, and tenure.
 - [[Careers_and_Leadership]] — Career paths and leadership stories, especially of African women, across countries and sectors.
 - [[Critical_Raw_Materials]] — The EU Critical Raw Materials Act in practice: benchmarks, Strategic Projects, and duties on permitting, site restoration, biodiversity and open geodata.
