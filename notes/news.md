@@ -6,9 +6,9 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
+- [[Open_Source]]: the Dutch government's handbook on Open Source Program Offices: an OSPO is a function that connects existing responsibilities, not necessarily a new unit.
 - [[Climate_Change]]: water security in the week of the UN Water Conference: water supports about 60% of global GDP, and 44% of operating data centres sit in areas of high water stress.
 - [[Decolonial_Ecology]]: Prof. Nhemachena, in Kavengi Kitonga's newsletter: dispossession is the foundation of coloniality, and African institutions cannot deliver their mandates without resources.
-- [[Data]]: Inist's free webinars for January and February 2027: Istex, TDM Factory text mining, BibCnrs and data management plans.
 
 ## CV
 
