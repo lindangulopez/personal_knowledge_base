@@ -146,12 +146,12 @@ Since 2013, the Mining and Biodiversity Guideline, written by government, the Ch
 
 **Map 6. AI reads the ground, and digs it**
 
-African governments have already asked for AI to be decolonised. In the Windhoek Statement, adopted at a UNESCO forum in Namibia in September 2022, the ministers of Southern Africa warned against "AI systems mainly produced outside our region, that often rely on low quality and nonrepresentative data", and committed to "promote the decolonization of the design and application of AI technologies", taking into account "heritage and indigenous knowledge systems".
+African governments have already asked for AI to be decolonised. In the Windhoek Statement, adopted at a UNESCO forum in Namibia in September 2022, ministers from seven Southern African countries warned against "AI systems mainly produced outside our region, that often rely on low quality and nonrepresentative data", and recommended to "promote the decolonization of the design and application of AI technologies", taking into account "heritage and indigenous knowledge systems".
 
 <details class="more" markdown>
 <summary>Read more</summary>
 
-The African Union's AI strategy (2024) and its Green Minerals Strategy (2025) carry the same aim to the continent.
+They also asked for "Pan-African data sets as public assets", protected "from exploitation by third parties". The African Union's AI strategy (2024) and its Green Minerals Strategy (2025) carry the same aim to the continent.
 
 In October 2026, the UN Human Rights Council closed the loop from the other side. Its resolution on AI and human rights recognises that AI systems can harm the environment across their whole life cycle, "including in relation to energy and water consumption, greenhouse gas emissions, the extraction of critical minerals, land use and electronic waste", and that these harms may fall hardest on communities already facing scarcity and environmental degradation. AI is the tool that reads the ground, and one of the reasons it is dug: the copper and cobalt of Katanga still leave by rail for Lobito. Decolonising the design of AI is half the task. Who decolonises the mine?
 
