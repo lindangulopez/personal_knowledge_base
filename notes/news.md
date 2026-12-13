@@ -75,7 +75,7 @@ Where these places are: see the [map on the home page](../#where-i-have-worked).
 - [[Critical_Raw_Materials]] — The EU Critical Raw Materials Act in practice: benchmarks, Strategic Projects, and duties on permitting, site restoration, biodiversity and open geodata.
 - [[Environmental_Justice]] — Who bears environmental harm: the right to a healthy environment, future generations, and fair access to remedies.
 - [[Cartography]] — Maps, story maps, and the visual/narrative design of geographic storytelling.
-- [[Publications]] — Status tracker for planned papers, StoryMap chapters, illustration plates, and blog posts from the Côa Valley project.
+- [[Publications]] — Link to Linda's Zenodo profile, and earlier data visualisation pieces and story maps.
 - [[Professional_Background]] — Linda's own career history in environmental governance, ecological restoration, GIS/database work, and open science.
 - [[codeMeta_meeting]] — Working notes from CodeMeta community calls and recent CodeMeta project / research-software-metadata news.
 - [[Open_Source]] — Open-source project contribution workflows, governance, and community tooling.
