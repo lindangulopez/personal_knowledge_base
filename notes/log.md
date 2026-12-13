@@ -401,3 +401,4 @@ Append-only record of all operations.
 - 2026-12-13 (night, "show only v3 poster"): **Publications.md**, Zenodo records table: poster v0.1 and v0.2 and the two Côa preprints (27 and 26 Sept) removed, v0.3 kept; intro and SER entry now name v0.3 only.
 - 2026-12-13 (night, "I don't have many publications, remove it from the home page"): **index.md**, Publications button removed; the talks paragraph now links to Publications.md#zenodo-records. The Publications page and its nav tab stay.
 - 2026-12-13 (night): **mkdocs.yml**, Publications tab removed from the top menu; the page stays, reached from the home page's Zenodo link and from news.md.
+- 2026-12-13 (night, later): **mkdocs.yml**, Publications added to the Notes section of the menu, after Professional Background.
