@@ -1,7 +1,7 @@
 # Decolonising technology
 
 **Summary**: A story in ten maps and four questions: whose knowledge do we keep, who reads Africa's ground, who sets the terms, and what could we build instead?
-**Last updated**: 2026-12-13 (new map, "Borderless, on whose rails?"); 2026-12-12 (maps reordered as a story; new map, "AI for whose public good?")
+**Last updated**: 2026-12-13 (later: map 10, Ghana's seven geological regulations and district mineral maps, from the ministry); 2026-12-13 (new map, "Borderless, on whose rails?"); 2026-12-12 (maps reordered as a story; new map, "AI for whose public good?")
 
 [← Back to the home page](../)
 
@@ -261,7 +261,7 @@ From 13 to 15 January 2027, the Africa Prosperity Dialogues in Accra ask for "Th
 
 Part of the rails already exist. The Pan-African Payment and Settlement System, built by Afreximbank and the AfCFTA Secretariat, was launched in Accra in January 2022 to settle trade in African currencies. In February 2025 the African Union adopted the annexes to the AfCFTA Digital Trade Protocol, among them cross-border data transfers and cross-border payments. Some of the code is open: the Mojaloop payment platform runs in 13 African countries and under Rwanda's national payment system, eKash, and Kenya has set up Africa's first national Open Source Programme Office. At APD 2027, Amanda Brock of OpenUK will lead a discussion on open source in Africa's digital and AI future, with Benjamin Kwasi Addom of the Commonwealth Secretariat, whose work helps countries, Ghana among them, build national infrastructure for agricultural data.
 
-The ground is the test. Ghana's Lands Minister, Emmanuel Armah-Kofi Buah, plans to end raw mineral exports by 2028: "The era of exporting our minerals in raw form must give way to one in which we refine, process and manufacture our minerals at home." In August 2026, regulations on geological information and licensing agreements came into force for the Ghana Geological Survey Authority. In June, the survey had signed a one-year agreement with Seequent, part of the US firm Bentley Systems, for about US$300,000 of software licences and training to model the ground. The announcement does not say who keeps the models. Licences end; open code and open formats stay. If people, money and data are to move freely, who writes the code a borderless Africa runs on, and who reads its ground?
+The ground is the test. Ghana's Lands Minister, Emmanuel Armah-Kofi Buah, plans to end raw mineral exports by 2028: "The era of exporting our minerals in raw form must give way to one in which we refine, process and manufacture our minerals at home." In August 2026, seven regulations came into force for the Ghana Geological Survey Authority (L.I. 2526 to 2532), one of them on geological information and licensing agreements (L.I. 2528). The survey has also mapped mineral occurrences in all 48 targeted districts, for local authorities and investors. In June, it signed a one-year agreement with Seequent, part of the US firm Bentley Systems, for software licences and training to model the ground, which the ministry calls a US$250,000 donation. The announcements do not say who keeps the models. Licences end; open code and open formats stay. If people, money and data are to move freely, who writes the code a borderless Africa runs on, and who reads its ground?
 
 [Read about APD 2027](https://www.myjoyonline.com/africa-prosperity-dialogues-2027-rescheduled-to-january-13-15/)
 [Read the Open Source Africa Report](https://openuk.uk/report/africa26/)
