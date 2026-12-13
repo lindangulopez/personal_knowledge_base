@@ -95,7 +95,6 @@ nav:
   - News: news.md
   - Blog:
     - blog/index.md
-  - Publications: Publications.md
   - Notes:
     - Agentic Coding: Agentic_Coding.md
     - Remote Sensing: Remote_Sensing.md
