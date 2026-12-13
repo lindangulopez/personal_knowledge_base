@@ -6,7 +6,7 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
-- [[Decolonial_Ecology]]: Borderless, on whose rails? APD 2027 in Accra asks for free movement and seamless payments; a new [map](Decolonising_Technology.md) asks who writes the code, and who reads the ground.
+- [[Decolonial_Ecology]]: The founders' map, 1963. The AU Echo reprints the speeches of the first OAU summit; Nkrumah: "we can investigate the resources of our continent". A new [map](Decolonising_Technology.md).
 - [[Cartography]]: three recorded courses on maps and spatial analysis, including advanced static cartography with the author of tmap.
 - [[Open_Source]]: the Dutch government's handbook on Open Source Program Offices: an OSPO is a function that connects existing responsibilities, not necessarily a new unit.
 
@@ -69,7 +69,7 @@ Where these places are: see the [map on the home page](../#where-i-have-worked).
 - [[Urban_Planning]] — Cities, urban form, and the environmental and social dynamics that shape them.
 - [[Safe_and_Just]] — The "safe and just" framing (planetary boundaries + social foundations) applied to conservation and rewilding decisions.
 - [[Decolonial_Ecology]] — Colonial and post-colonial environmental legacies, and how empire shaped land, water, and ecological policy.
-- [[Decolonising_Technology]] — A story in ten maps: whose knowledge do we keep, who reads Africa's ground, who sets the terms, and what could we build instead?
+- [[Decolonising_Technology]] — A story in eleven maps: whose knowledge do we keep, who reads Africa's ground, who sets the terms, and what could we build instead?
 - [[Political_Ecology]] — The politics of land, water, and wildlife: legal rights over nature, resistance, and tenure.
 - [[Careers_and_Leadership]] — Career paths and leadership stories, especially of African women, across countries and sectors.
 - [[Critical_Raw_Materials]] — The EU Critical Raw Materials Act in practice: benchmarks, Strategic Projects, and duties on permitting, site restoration, biodiversity and open geodata.

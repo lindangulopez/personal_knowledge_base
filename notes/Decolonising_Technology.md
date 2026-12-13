@@ -1,7 +1,7 @@
 # Decolonising technology
 
-**Summary**: A story in ten maps and four questions: whose knowledge do we keep, who reads Africa's ground, who sets the terms, and what could we build instead?
-**Last updated**: 2026-12-13 (later: map 10, Ghana's seven geological regulations and district mineral maps, from the ministry); 2026-12-13 (new map, "Borderless, on whose rails?"); 2026-12-12 (maps reordered as a story; new map, "AI for whose public good?")
+**Summary**: A story in eleven maps and four questions: whose knowledge do we keep, who reads Africa's ground, who sets the terms, and what could we build instead?
+**Last updated**: 2026-12-13 (evening: map 11, the founders' map, 1963, from the AU Echo special edition of the 1963 OAU speeches); 2026-12-13 (later: map 10, Ghana's seven geological regulations and district mineral maps, from the ministry); 2026-12-13 (new map, "Borderless, on whose rails?"); 2026-12-12 (maps reordered as a story; new map, "AI for whose public good?")
 
 [← Back to the home page](../)
 
@@ -220,7 +220,7 @@ My claim: AI is a public good only if its terms say so. Without an open licence,
 
 ## 4. What could we build instead?
 
-The last two maps are ways out: share the machines, write the terms together, and build the rails in the open.
+The next two maps are ways out: share the machines, write the terms together, and build the rails in the open. The last map goes back to 1963, when Africa's founders first asked these questions.
 
 <div class="sidecar reverse" markdown>
 <figure>
@@ -266,6 +266,35 @@ The ground is the test. Ghana's Lands Minister, Emmanuel Armah-Kofi Buah, plans 
 [Read about APD 2027](https://www.myjoyonline.com/africa-prosperity-dialogues-2027-rescheduled-to-january-13-15/)
 [Read the Open Source Africa Report](https://openuk.uk/report/africa26/)
 [Read the sources](Decolonial_Ecology.md#borderless-on-whose-rails)
+
+</details>
+
+</div>
+</div>
+
+<div class="sidecar" markdown>
+<figure>
+<a href="https://oau60.au.int/en/documents/2023-05-04/au-echo-2023-special-edition"><img src="../assets/img/founders-map-1963.png" alt="The founders' map, 1963: a world map on the Equal Earth projection, with Africa in gold. Solid gold lines run to Addis Ababa, where the Organisation of African Unity was founded on 25 May 1963, from Accra, for Kwame Nkrumah, Conakry, for Sékou Touré, Fort-Lamy, now N'Djamena, for François Tombalbaye, and Cairo, for Gamal Abdel Nasser. A dashed terracotta line runs from Johannesburg to Fort Knox in the United States, for Nkrumah's claim that 52 per cent of the gold kept there came from Africa. Decolonising technology. In 1963 they asked who reads Africa's ground. We still ask." loading="lazy"></a>
+</figure>
+<div class="sidecar-text" markdown>
+
+**Map 11. The founders' map, 1963**
+
+On 25 May 1963, in Addis Ababa, the heads of 32 independent African states founded the Organisation of African Unity. Sixty years later, the African Union reprinted their speeches in a special edition of the *AU Echo*. Read today, they already ask the questions on this page. Kwame Nkrumah of Ghana: "we can investigate the resources of our continent. We can begin to ascertain whether in reality we are the richest, and not, as we have been taught to believe, the poorest among the continents."
+
+<details class="more" markdown>
+<summary>Read more</summary>
+
+Nkrumah named the metals before the machines: "A great deal of the uranium for nuclear power, of copper for electronics, of titanium for supersonic projectiles, of iron and steel for heavy industries, of other minerals and raw materials for lighter industries – the basic economic might of the foreign Powers – come from our continent." He added that "Fifty-two per cent of the gold in Fort Knox at this moment, where the U.S.A. stores its bullion, is believed to have originated from our shores", and asked: "What need is there for us to remain hewers of wood and drawers of water for the industrialized areas of the world?" His plan included a common market, an African currency and central bank, and "A Continental Communications System": the rails of map 10, sixty years early.
+
+Gamal Abdel Nasser of Egypt saw the same pattern in science: "that insistence on making of the continent a mere warehouse for raw materials at prices which fail to satisfy the hunger of its people while the total benefit goes to the importing countries which try to make of their industrial and scientific progress a quasi-colonialism of a new form, that of unjust exploitation of the wealth of others without a fair share."
+
+Knowledge came next. Emperor Haile Selassie proposed "an African University, sponsored by all African States". Sékou Touré of Guinea backed "the establishment of African universities, whose chief mission would be to collect, develop and disseminate the authentic elements of African culture." And François Tombalbaye of Chad warned: "Although our countries have gained their political independence, mental decolonization remains to be won."
+
+The African Union's own objectives still include "promoting research in all fields, in particular in science and technology". The questions are sixty years old. Who reads the ground, who keeps the knowledge, who writes the code: which of them have we answered?
+
+[Read the AU Echo, 2023 special edition](https://oau60.au.int/en/documents/2023-05-04/au-echo-2023-special-edition)
+[Read the sources](Decolonial_Ecology.md#the-founders-map-1963)
 
 </details>
 
