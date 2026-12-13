@@ -15,7 +15,6 @@ I grew up in Port Shepstone, South Africa, and I live in Fontainebleau. I work a
 <span class="readtime">4 min read</span>
 
 [Read the blog](blog/index.md){ .md-button .md-button--primary }
-[Publications](Publications.md){ .md-button }
 [CV](news.md#cv){ .md-button }
 [News](news.md){ .md-button }
 
@@ -125,7 +124,7 @@ Land, oceans, climate, data and code are all part of the global commons, and the
 
 Since September 2025 I have been Partnerships Specialist and OSPO-RADAR Assistance at [Software Heritage](https://www.softwareheritage.org/), the universal archive of source code, hosted by Inria in Paris. I follow partnerships from the first contact to production: the agreement, the metadata quality checks, and the day the code is archived. I also work on the OSPO-RADAR project, and contribute to [CodeMeta](https://codemeta.github.io/), the metadata standard that lets research software be found and cited.
 
-A large part of the job is teaching. In 2026 I gave talks on citing and preserving research code with SWHID and CodeMeta at RSECon26 in Sheffield, at ECCB 2026, at the AI4OMICS day at the Jardin des Plantes, and in a CNRS SIST training webinar. The slides are on [Zenodo](Publications.md).
+A large part of the job is teaching. In 2026 I gave talks on citing and preserving research code with SWHID and CodeMeta at RSECon26 in Sheffield, at ECCB 2026, at the AI4OMICS day at the Jardin des Plantes, and in a CNRS SIST training webinar. The slides are on [Zenodo](Publications.md#zenodo-records).
 
 ## Home: Fontainebleau
 
