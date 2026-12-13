@@ -1,7 +1,7 @@
 # Decolonising technology
 
-**Summary**: A story in nine maps and four questions: whose knowledge do we keep, who reads Africa's ground, who sets the terms, and what could we build instead?
-**Last updated**: 2026-12-12 (maps reordered as a story; new map, "AI for whose public good?")
+**Summary**: A story in ten maps and four questions: whose knowledge do we keep, who reads Africa's ground, who sets the terms, and what could we build instead?
+**Last updated**: 2026-12-13 (new map, "Borderless, on whose rails?"); 2026-12-12 (maps reordered as a story; new map, "AI for whose public good?")
 
 [← Back to the home page](../)
 
@@ -220,7 +220,7 @@ My claim: AI is a public good only if its terms say so. Without an open licence,
 
 ## 4. What could we build instead?
 
-The last map is a way out: share the machines, and write the terms together.
+The last two maps are ways out: share the machines, write the terms together, and build the rails in the open.
 
 <div class="sidecar reverse" markdown>
 <figure>
@@ -240,6 +240,32 @@ A data centre on national soil is not sovereignty when foreign vendors build and
 Their alternative is distributed sovereignty: a few continental facilities for research, regional hubs for groups of countries, national infrastructure only where jurisdiction and sensitivity require it, and procurement terms written once and adopted across a bloc. The African Compute Initiative, hosted at the University of Cape Town, is the first test: shared GPUs for research labs across the continent. Exercised alone, sovereignty is thin; exercised together, it gains leverage. Who will write the terms for the rest of us?
 
 [Read the comment](https://doi.org/10.1038/s43588-026-01084-9)
+
+</details>
+
+</div>
+</div>
+
+<div class="sidecar" markdown>
+<figure>
+<a href="../Decolonial_Ecology/#borderless-on-whose-rails"><img src="../assets/img/borderless-whose-rails.png" alt="Borderless, on whose rails? A world map on the Equal Earth projection, with Africa in gold. A solid gold line runs from Accra, where the Africa Prosperity Dialogues meet on 13-15 January 2027, to Addis Ababa, home of the African Union summit and of the rules adopted in 2025 for data across borders; dotted gold lines run from Accra to Kigali and Nairobi, for open source payments and Africa's first national open source programme office. A dashed terracotta line runs from Exton, in the United States, home of the software firm that licensed tools to model Ghana's ground for one year, to Accra; a white line joins London, home of the Commonwealth Secretariat, to Accra. Decolonising technology. Borderless for people and payments. And for the map of the ground?" loading="lazy"></a>
+</figure>
+<div class="sidecar-text" markdown>
+
+**Map 10. Borderless, on whose rails?**
+
+From 13 to 15 January 2027, the Africa Prosperity Dialogues in Accra ask for "The Borderless Africa We Want: Move Freely. Pay Seamlessly. Trade More." President John Dramani Mahama of Ghana gives the keynote. Ghana is expected to chair the African Union in 2027, the year it marks 70 years of independence.
+
+<details class="more" markdown>
+<summary>Read more</summary>
+
+Part of the rails already exist. The Pan-African Payment and Settlement System, built by Afreximbank and the AfCFTA Secretariat, was launched in Accra in January 2022 to settle trade in African currencies. In February 2025 the African Union adopted the annexes to the AfCFTA Digital Trade Protocol, among them cross-border data transfers and cross-border payments. Some of the code is open: the Mojaloop payment platform runs in 13 African countries and under Rwanda's national payment system, eKash, and Kenya has set up Africa's first national Open Source Programme Office. At APD 2027, Amanda Brock of OpenUK will lead a discussion on open source in Africa's digital and AI future, with Benjamin Kwasi Addom of the Commonwealth Secretariat, whose work helps countries, Ghana among them, build national infrastructure for agricultural data.
+
+The ground is the test. Ghana's Lands Minister, Emmanuel Armah-Kofi Buah, plans to end raw mineral exports by 2028: "The era of exporting our minerals in raw form must give way to one in which we refine, process and manufacture our minerals at home." In August 2026, regulations on geological information and licensing agreements came into force for the Ghana Geological Survey Authority. In June, the survey had signed a one-year agreement with Seequent, part of the US firm Bentley Systems, for about US$300,000 of software licences and training to model the ground. The announcement does not say who keeps the models. Licences end; open code and open formats stay. If people, money and data are to move freely, who writes the code a borderless Africa runs on, and who reads its ground?
+
+[Read about APD 2027](https://www.myjoyonline.com/africa-prosperity-dialogues-2027-rescheduled-to-january-13-15/)
+[Read the Open Source Africa Report](https://openuk.uk/report/africa26/)
+[Read the sources](Decolonial_Ecology.md#borderless-on-whose-rails)
 
 </details>
 
