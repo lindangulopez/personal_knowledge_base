@@ -1,7 +1,7 @@
 # Decolonising technology
 
-**Summary**: A story in eleven maps and four questions: whose knowledge do we keep, who reads Africa's ground, who sets the terms, and what could we build instead?
-**Last updated**: 2026-12-13 (evening: map 11, the founders' map, 1963, from the AU Echo special edition of the 1963 OAU speeches); 2026-12-13 (later: map 10, Ghana's seven geological regulations and district mineral maps, from the ministry); 2026-12-13 (new map, "Borderless, on whose rails?"); 2026-12-12 (maps reordered as a story; new map, "AI for whose public good?")
+**Summary**: A story in twelve maps and four questions: whose knowledge do we keep, who reads Africa's ground, who sets the terms, and what could we build instead?
+**Last updated**: 2026-12-13 (night: Africa at its true size as map 1 and the founders' map as map 2, the others renumbered 3-12); 2026-12-13 (evening: the founders' map, 1963, from the AU Echo special edition of the 1963 OAU speeches); 2026-12-13 (later: map 10, Ghana's seven geological regulations and district mineral maps, from the ministry); 2026-12-13 (new map, "Borderless, on whose rails?"); 2026-12-12 (maps reordered as a story; new map, "AI for whose public good?")
 
 [← Back to the home page](../)
 
@@ -11,7 +11,49 @@ Technology is made of knowledge, metals and rules. These maps follow all three, 
 
 ## 1. Whose knowledge do we keep?
 
-The story starts with memory. Colonial systems pushed knowledge aside, yet there were always many centres, and computing itself grew from several of them.
+The story starts with memory: in 1963, Africa's founders were already asking these questions. Colonial systems pushed knowledge aside, yet there were always many centres, and computing itself grew from several of them.
+
+<div class="sidecar reverse" markdown>
+<figure>
+<img src="../assets/img/africa-true-size.png" alt="Africa at its true size: a world map on the Equal Earth equal-area projection, centred on Africa, with Africa in gold. Decolonising technology. Whose knowledge do our digital infrastructures keep?" loading="lazy">
+</figure>
+<div class="sidecar-text" markdown>
+
+**Map 1. Africa at its true size**
+
+Every map in this story uses the Equal Earth projection, which draws each country at its true area. On it, Africa takes the space it really has. Whose knowledge do our digital infrastructures keep?
+
+</div>
+</div>
+
+<div class="sidecar" markdown>
+<figure>
+<a href="https://oau60.au.int/en/documents/2023-05-04/au-echo-2023-special-edition"><img src="../assets/img/founders-map-1963.png" alt="The founders' map, 1963: a world map on the Equal Earth projection, with Africa in gold. Solid gold lines run to Addis Ababa, where the Organisation of African Unity was founded on 25 May 1963, from Accra, for Kwame Nkrumah, Conakry, for Sékou Touré, Fort-Lamy, now N'Djamena, for François Tombalbaye, and Cairo, for Gamal Abdel Nasser. A dashed terracotta line runs from Johannesburg to Fort Knox in the United States, for Nkrumah's claim that 52 per cent of the gold kept there came from Africa. Decolonising technology. In 1963 they asked who reads Africa's ground. We still ask." loading="lazy"></a>
+</figure>
+<div class="sidecar-text" markdown>
+
+**Map 2. The founders' map, 1963**
+
+On 25 May 1963, in Addis Ababa, the heads of 32 independent African states founded the Organisation of African Unity. Sixty years later, the African Union reprinted their speeches in a special edition of the *AU Echo*. Read today, they already ask the questions on this page. Kwame Nkrumah of Ghana: "we can investigate the resources of our continent. We can begin to ascertain whether in reality we are the richest, and not, as we have been taught to believe, the poorest among the continents."
+
+<details class="more" markdown>
+<summary>Read more</summary>
+
+Nkrumah named the metals before the machines: "A great deal of the uranium for nuclear power, of copper for electronics, of titanium for supersonic projectiles, of iron and steel for heavy industries, of other minerals and raw materials for lighter industries – the basic economic might of the foreign Powers – come from our continent." He added that "Fifty-two per cent of the gold in Fort Knox at this moment, where the U.S.A. stores its bullion, is believed to have originated from our shores", and asked: "What need is there for us to remain hewers of wood and drawers of water for the industrialized areas of the world?" His plan included a common market, an African currency and central bank, and "A Continental Communications System": the rails of map 12, sixty years early.
+
+Gamal Abdel Nasser of Egypt saw the same pattern in science: "that insistence on making of the continent a mere warehouse for raw materials at prices which fail to satisfy the hunger of its people while the total benefit goes to the importing countries which try to make of their industrial and scientific progress a quasi-colonialism of a new form, that of unjust exploitation of the wealth of others without a fair share."
+
+Knowledge came next. Emperor Haile Selassie proposed "an African University, sponsored by all African States". Sékou Touré of Guinea backed "the establishment of African universities, whose chief mission would be to collect, develop and disseminate the authentic elements of African culture." And François Tombalbaye of Chad warned: "Although our countries have gained their political independence, mental decolonization remains to be won."
+
+The African Union's own objectives still include "promoting research in all fields, in particular in science and technology". The questions are sixty years old. Who reads the ground, who keeps the knowledge, who writes the code: which of them have we answered?
+
+[Read the AU Echo, 2023 special edition](https://oau60.au.int/en/documents/2023-05-04/au-echo-2023-special-edition)
+[Read the sources](Decolonial_Ecology.md#the-founders-map-1963)
+
+</details>
+
+</div>
+</div>
 
 <div class="sidecar reverse" markdown>
 <figure>
@@ -19,7 +61,7 @@ The story starts with memory. Colonial systems pushed knowledge aside, yet there
 </figure>
 <div class="sidecar-text" markdown>
 
-**Map 1. The afterlives of colonial knowledge**
+**Map 3. The afterlives of colonial knowledge**
 
 In a Decolonial Voice session of the World Decolonization Forum, Prof. Farish A. Noor described decolonisation as a critical process rather than a separate discipline: recovering the knowledge that colonial systems pushed aside.
 
@@ -41,7 +83,7 @@ Universities increasingly teach skills for the market rather than critical think
 </figure>
 <div class="sidecar-text" markdown>
 
-**Map 2. Many centres of knowledge**
+**Map 4. Many centres of knowledge**
 
 In another Decolonial Voice session, Prof. Anne Norton argues that decolonising political theory means expanding the canon rather than rejecting it.
 
@@ -65,7 +107,7 @@ For technology, the same holds: infrastructures with many centres rather than on
 </figure>
 <div class="sidecar-text" markdown>
 
-**Map 3. The plural roots of computing**
+**Map 5. The plural roots of computing**
 
 Computing is usually told as a story from Cork to MIT: George Boole's algebra of logic (1854), then Claude Shannon putting it into circuits (1937). The longer story has many places.
 
@@ -87,13 +129,13 @@ The machines carry Africa twice: in their ideas, and in their matter. The Democr
 
 Computers also carry Africa's metals. To dig them, someone first has to know where they lie, so the map of the ground becomes as valuable as the ore.
 
-<div class="sidecar" markdown>
+<div class="sidecar reverse" markdown>
 <figure>
 <a href="../Decolonial_Ecology/#knowing-the-ground-the-colonial-geological-archives"><img src="../assets/img/who-reads-the-ground.png" alt="Who reads the ground first? A world map on the Equal Earth projection, with Africa in gold. A thick gold line runs from Kolwezi in Katanga to the port of Lobito, the railway built from 1903 and rebuilt as the Lobito Corridor; a white line joins Tervuren, near Brussels, where the Congo's colonial geological archive is kept, to Kinshasa, home of the Congo's geological service; a dashed terracotta line runs from California, home of KoBold Metals, which reads geological data with AI, to Tervuren; dotted gold lines join Kinshasa, Cape Town and Addis Ababa for shared compute and one continental position. Decolonising technology. The map of the ground is the new deposit: who reads it first?" loading="lazy"></a>
 </figure>
 <div class="sidecar-text" markdown>
 
-**Map 4. Who reads the ground first?**
+**Map 6. Who reads the ground first?**
 
 The copper and cobalt of Katanga left for the Atlantic on the Benguela Railway, built from 1903 to the port of Lobito. The Lobito Corridor, backed by the United States and the European Union, now rebuilds the same line for the same metals. The knowledge of where those metals lie took another road: the Congo's geological surveys, maps and drill logs from 1885 to 1960 are kept at the AfricaMuseum in Tervuren, near Brussels.
 
@@ -112,13 +154,13 @@ My claim: the map of the ground is the new deposit, and the first reader holds t
 </div>
 </div>
 
-<div class="sidecar reverse" markdown>
+<div class="sidecar" markdown>
 <figure>
 <a href="https://opus.sanbi.org/sanbiserver/api/core/bitstreams/9c2d4def-f1d4-43fa-9c9a-8422dbc283b6/content"><img src="../assets/img/reading-the-living-ground.png" alt="Reading the living ground: a map of South Africa on the Equal Earth projection, in gold. Terracotta dots mark mining pressure named in the National Biodiversity Assessment 2025: the Richtersveld, the Namaqualand coast and the interior Highveld. White triangles mark two court cases: Mabola, a coal mine approved in a protected area, and Xolobeni on the Wild Coast, where the court ruled that no mining right can be granted without the community's consent. Gold diamonds mark Palabora and the Bushveld, where I oversaw mine restoration from 1997 to 2002. Dotted gold lines run from Pretoria, home of SANBI and the open NBA 2025, to every site. Decolonising technology. The map of the living ground is public. Who reads it before the mine?" loading="lazy"></a>
 </figure>
 <div class="sidecar-text" markdown>
 
-**Map 5. Reading the living ground**
+**Map 7. Reading the living ground**
 
 This is the other side of "who reads the ground first?". South Africa already publishes a map of its living ground, open to everyone at the same time, with its data and scripts.
 
@@ -138,13 +180,13 @@ Since 2013, the Mining and Biodiversity Guideline, written by government, the Ch
 </div>
 </div>
 
-<div class="sidecar" markdown>
+<div class="sidecar reverse" markdown>
 <figure>
 <a href="https://unesdoc.unesco.org/ark:/48223/pf0000383197"><img src="../assets/img/ai-reads-the-ground.png" alt="AI reads the ground, and digs it: a world map on the Equal Earth projection, with Africa in gold. A white line runs from Windhoek, where Southern African ministers adopted the Windhoek Statement on AI in 2022, to Addis Ababa, home of the African Union's AI and green minerals strategies; a dotted gold line joins Windhoek to Johannesburg, for the University of Johannesburg's Africa Innovation by Bus, named in the statement. A dashed terracotta line runs from Geneva, where the UN Human Rights Council named the extraction of critical minerals among AI's harms in 2026, to Kolwezi in Katanga; a thick gold line runs from Kolwezi to the port of Lobito. Decolonising technology. Decolonise the design, and the mine." loading="lazy"></a>
 </figure>
 <div class="sidecar-text" markdown>
 
-**Map 6. AI reads the ground, and digs it**
+**Map 8. AI reads the ground, and digs it**
 
 African governments have already asked for AI to be decolonised. In the Windhoek Statement, adopted at a UNESCO forum in Namibia in September 2022, ministers from seven Southern African countries warned against "AI systems mainly produced outside our region, that often rely on low quality and nonrepresentative data", and recommended to "promote the decolonization of the design and application of AI technologies", taking into account "heritage and indigenous knowledge systems".
 
@@ -173,7 +215,7 @@ Owning the ground is not enough when the rules, the names and the money for AI c
 </figure>
 <div class="sidecar-text" markdown>
 
-**Map 7. Epistemic dependence**
+**Map 9. Epistemic dependence**
 
 How do you know you don't like milk? You taste it; you don't wait for someone in the Global North to tell you. The Decolonial AI Development in Africa series on the tafakari channel starts there, then shows how much of what Africa knows about itself still comes from the West, and how AI repeats it.
 
@@ -197,7 +239,7 @@ Archives, metadata standards and identifiers name our data and code too. Whose v
 </figure>
 <div class="sidecar-text" markdown>
 
-**Map 8. AI for whose public good?**
+**Map 10. AI for whose public good?**
 
 From 30 November to 4 December 2026, teams from Malawi, Rwanda, South Africa, Togo and Zambia met at the University of Johannesburg and presented 16 AI solutions for public services. The programme is delivered by timbuktoo, the innovation initiative of the UN Development Programme, with support from Japan's Ministry of Economy, Trade and Industry. The aim is the right one: African teams building for African needs, and learning from each other.
 
@@ -220,7 +262,7 @@ My claim: AI is a public good only if its terms say so. Without an open licence,
 
 ## 4. What could we build instead?
 
-The next two maps are ways out: share the machines, write the terms together, and build the rails in the open. The last map goes back to 1963, when Africa's founders first asked these questions.
+The last two maps are ways out: share the machines, write the terms together, and build the rails in the open.
 
 <div class="sidecar reverse" markdown>
 <figure>
@@ -228,7 +270,7 @@ The next two maps are ways out: share the machines, write the terms together, an
 </figure>
 <div class="sidecar-text" markdown>
 
-**Map 9. Distributed sovereignty**
+**Map 11. Distributed sovereignty**
 
 African governments are told they must choose: build costly national data centres, or depend on foreign cloud providers. In a November 2026 comment in *Nature Computational Science*, 21 authors, most of them based in Africa, reject the choice.
 
@@ -252,7 +294,7 @@ Their alternative is distributed sovereignty: a few continental facilities for r
 </figure>
 <div class="sidecar-text" markdown>
 
-**Map 10. Borderless, on whose rails?**
+**Map 12. Borderless, on whose rails?**
 
 From 13 to 15 January 2027, the Africa Prosperity Dialogues in Accra ask for "The Borderless Africa We Want: Move Freely. Pay Seamlessly. Trade More." President John Dramani Mahama of Ghana gives the keynote. Ghana is expected to chair the African Union in 2027, the year it marks 70 years of independence.
 
@@ -266,35 +308,6 @@ The ground is the test. Ghana's Lands Minister, Emmanuel Armah-Kofi Buah, plans 
 [Read about APD 2027](https://www.myjoyonline.com/africa-prosperity-dialogues-2027-rescheduled-to-january-13-15/)
 [Read the Open Source Africa Report](https://openuk.uk/report/africa26/)
 [Read the sources](Decolonial_Ecology.md#borderless-on-whose-rails)
-
-</details>
-
-</div>
-</div>
-
-<div class="sidecar" markdown>
-<figure>
-<a href="https://oau60.au.int/en/documents/2023-05-04/au-echo-2023-special-edition"><img src="../assets/img/founders-map-1963.png" alt="The founders' map, 1963: a world map on the Equal Earth projection, with Africa in gold. Solid gold lines run to Addis Ababa, where the Organisation of African Unity was founded on 25 May 1963, from Accra, for Kwame Nkrumah, Conakry, for Sékou Touré, Fort-Lamy, now N'Djamena, for François Tombalbaye, and Cairo, for Gamal Abdel Nasser. A dashed terracotta line runs from Johannesburg to Fort Knox in the United States, for Nkrumah's claim that 52 per cent of the gold kept there came from Africa. Decolonising technology. In 1963 they asked who reads Africa's ground. We still ask." loading="lazy"></a>
-</figure>
-<div class="sidecar-text" markdown>
-
-**Map 11. The founders' map, 1963**
-
-On 25 May 1963, in Addis Ababa, the heads of 32 independent African states founded the Organisation of African Unity. Sixty years later, the African Union reprinted their speeches in a special edition of the *AU Echo*. Read today, they already ask the questions on this page. Kwame Nkrumah of Ghana: "we can investigate the resources of our continent. We can begin to ascertain whether in reality we are the richest, and not, as we have been taught to believe, the poorest among the continents."
-
-<details class="more" markdown>
-<summary>Read more</summary>
-
-Nkrumah named the metals before the machines: "A great deal of the uranium for nuclear power, of copper for electronics, of titanium for supersonic projectiles, of iron and steel for heavy industries, of other minerals and raw materials for lighter industries – the basic economic might of the foreign Powers – come from our continent." He added that "Fifty-two per cent of the gold in Fort Knox at this moment, where the U.S.A. stores its bullion, is believed to have originated from our shores", and asked: "What need is there for us to remain hewers of wood and drawers of water for the industrialized areas of the world?" His plan included a common market, an African currency and central bank, and "A Continental Communications System": the rails of map 10, sixty years early.
-
-Gamal Abdel Nasser of Egypt saw the same pattern in science: "that insistence on making of the continent a mere warehouse for raw materials at prices which fail to satisfy the hunger of its people while the total benefit goes to the importing countries which try to make of their industrial and scientific progress a quasi-colonialism of a new form, that of unjust exploitation of the wealth of others without a fair share."
-
-Knowledge came next. Emperor Haile Selassie proposed "an African University, sponsored by all African States". Sékou Touré of Guinea backed "the establishment of African universities, whose chief mission would be to collect, develop and disseminate the authentic elements of African culture." And François Tombalbaye of Chad warned: "Although our countries have gained their political independence, mental decolonization remains to be won."
-
-The African Union's own objectives still include "promoting research in all fields, in particular in science and technology". The questions are sixty years old. Who reads the ground, who keeps the knowledge, who writes the code: which of them have we answered?
-
-[Read the AU Echo, 2023 special edition](https://oau60.au.int/en/documents/2023-05-04/au-echo-2023-special-edition)
-[Read the sources](Decolonial_Ecology.md#the-founders-map-1963)
 
 </details>
 
