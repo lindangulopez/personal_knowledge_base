@@ -6,9 +6,9 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
-- [[Decolonial_Ecology]]: The founders' map, 1963. The AU Echo reprints the speeches of the first OAU summit; Nkrumah: "we can investigate the resources of our continent". A new [map](Decolonising_Technology.md).
-- [[Cartography]]: three recorded courses on maps and spatial analysis, including advanced static cartography with the author of tmap.
-- [[Open_Source]]: the Dutch government's handbook on Open Source Program Offices: an OSPO is a function that connects existing responsibilities, not necessarily a new unit.
+- [[Safe_and_Just]]: *A Time of Great Consequence*, the UNESCO-MOST BRIDGES manifesto: no single knowledge system can meet today's crises alone, so scientific, Indigenous and lived knowledge must work together. With a reply from Guidimakha, Mauritania.
+- [[Climate_Change]]: Hard Problems, a nonprofit that helps designers and tech people move to full-time work on climate change and public health.
+- [[Cartography]]: the programme of the Rencontres QGIS-fr 2027 in Lille is open to a public vote until 24 December.
 
 ## CV
 
