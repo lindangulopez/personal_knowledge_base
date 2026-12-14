@@ -6,9 +6,9 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
+- [[Data]]: OneWater Data, the Université de Montpellier's training resources for managing and sharing water research data, presented in a webinar on 16 December.
 - [[Safe_and_Just]]: *A Time of Great Consequence*, the UNESCO-MOST BRIDGES manifesto: no single knowledge system can meet today's crises alone, so scientific, Indigenous and lived knowledge must work together. With a reply from Guidimakha, Mauritania.
 - [[Climate_Change]]: Hard Problems, a nonprofit that helps designers and tech people move to full-time work on climate change and public health.
-- [[Cartography]]: the programme of the Rencontres QGIS-fr 2027 in Lille is open to a public vote until 24 December.
 
 ## CV
 
