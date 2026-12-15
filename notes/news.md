@@ -6,7 +6,7 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
-- [[Remote_Sensing]]: CDSE's December newsletter: analysis-ready federated datasets in openEO (WorldCereal, vegetation time series, land surface temperature) and the 2027 Sentinel-1 and Sentinel-2 acquisition plan.
+- [[Remote_Sensing]]: AESPP's Earth observation and business training for Africa-based learners: five-day online cycles (next one 22-26 February 2027) and in-person courses in Rabat and Kigali.
 - [[Agriculture]]: a Springer Nature call for papers on nutritional crop improvement, from varietal improvement to dietary and public health impacts.
 - [[Data]]: danah boyd at the Sciences Po médialab on 14 January 2027: data are made, not found, and what that means for AI, public statistics and democracy.
 
