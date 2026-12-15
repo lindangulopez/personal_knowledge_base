@@ -6,9 +6,9 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
+- [[Reproducible_Science]]: *How to include/use Software Heritage in University Education?*, a short guide from a Software Heritage ambassadors work session, with ideas for learning paths and a template for trainers.
 - [[Climate_Change]]: the Planetary Health Alliance's 2026 Impact Report: "the Earth crisis is already a health crisis", with a Declaration on Heat and Health for EU authorities and new curriculum guidelines.
 - [[Remote_Sensing]]: CDSE's December newsletter: analysis-ready federated datasets in openEO (WorldCereal, vegetation time series, land surface temperature) and the 2027 Sentinel-1 and Sentinel-2 acquisition plan.
-- [[Agriculture]]: a Springer Nature call for papers on nutritional crop improvement, from varietal improvement to dietary and public health impacts.
 
 ## CV
 
