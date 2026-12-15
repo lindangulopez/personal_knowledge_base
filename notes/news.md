@@ -6,9 +6,9 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
+- [[Conservation]]: *Suppression to Stewardship*, on moving from a century of wildfire suppression to good fire: prescribed burning, Indigenous cultural fire and the finance to sustain it.
 - [[Reproducible_Science]]: *How to include/use Software Heritage in University Education?*, a short guide from a Software Heritage ambassadors work session, with ideas for learning paths and a template for trainers.
 - [[Climate_Change]]: the Planetary Health Alliance's 2026 Impact Report: "the Earth crisis is already a health crisis", with a Declaration on Heat and Health for EU authorities and new curriculum guidelines.
-- [[Remote_Sensing]]: CDSE's December newsletter: analysis-ready federated datasets in openEO (WorldCereal, vegetation time series, land surface temperature) and the 2027 Sentinel-1 and Sentinel-2 acquisition plan.
 
 ## CV
 
