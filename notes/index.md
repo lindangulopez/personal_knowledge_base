@@ -106,7 +106,7 @@ Land, oceans, climate, data and code are all part of the global commons, and the
 </div>
 </div>
 
-[Follow the story in twelve maps](Decolonising_Technology.md){ .md-button }
+[Follow the story in thirteen maps](Decolonising_Technology.md){ .md-button }
 
 [Work with me on this](https://www.linkedin.com/in/lindangulopez/){ .md-button .md-button--primary }
 [My reading notes](Decolonial_Ecology.md){ .md-button }

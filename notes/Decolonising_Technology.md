@@ -1,7 +1,7 @@
 # Decolonising technology
 
-**Summary**: A story in twelve maps and four questions: whose knowledge do we keep, who reads Africa's ground, who sets the terms, and what could we build instead?
-**Last updated**: 2026-12-13 (night: Africa at its true size as map 1 and the founders' map as map 2, the others renumbered 3-12); 2026-12-13 (evening: the founders' map, 1963, from the AU Echo special edition of the 1963 OAU speeches); 2026-12-13 (later: map 10, Ghana's seven geological regulations and district mineral maps, from the ministry); 2026-12-13 (new map, "Borderless, on whose rails?"); 2026-12-12 (maps reordered as a story; new map, "AI for whose public good?")
+**Summary**: A story in thirteen maps and four questions: whose knowledge do we keep, who reads Africa's ground, who sets the terms, and what could we build instead?
+**Last updated**: 2026-12-16 (map 13, "Fair value chains", linked to Restoring land after mining); 2026-12-13 (night: Africa at its true size as map 1 and the founders' map as map 2, the others renumbered 3-12); 2026-12-13 (evening: the founders' map, 1963, from the AU Echo special edition of the 1963 OAU speeches); 2026-12-13 (later: map 10, Ghana's seven geological regulations and district mineral maps, from the ministry); 2026-12-13 (new map, "Borderless, on whose rails?"); 2026-12-12 (maps reordered as a story; new map, "AI for whose public good?")
 
 [← Back to the home page](../)
 
@@ -308,6 +308,29 @@ The ground is the test. Ghana's Lands Minister, Emmanuel Armah-Kofi Buah, plans 
 [Read about APD 2027](https://www.myjoyonline.com/africa-prosperity-dialogues-2027-rescheduled-to-january-13-15/)
 [Read the Open Source Africa Report](https://openuk.uk/report/africa26/)
 [Read the sources](Decolonial_Ecology.md#borderless-on-whose-rails)
+
+</details>
+
+</div>
+</div>
+
+<div class="sidecar" markdown>
+<figure>
+<a href="https://lindangulopez.github.io/what-nature-teaches/"><img src="../assets/img/fair-value-chains.png" alt="Fair value chains: a world map on the Equal Earth projection, centred on Africa, in gold. Solid amber lines run from Kolwezi in the DR Congo, copper and cobalt, and from Phalaborwa in South Africa, copper, on the edge of Kruger, to buyers and partners in Antwerp, Shanghai and São Paulo; dashed white lines run back from them, for investment, skills and research. Dotted lines join Kolwezi, Phalaborwa, Lobito, the Atlantic port for the Copperbelt, and Accra, home of the secretariat of the African Continental Free Trade Area, for trade across Africa. Both sides gain. Process part of it near the mine. Share it fairly. Trade with everyone." loading="lazy"></a>
+</figure>
+<div class="sidecar-text" markdown>
+
+**Map 13. Fair value chains**
+
+Copper and cobalt leave Kolwezi in the DR Congo, and copper leaves Phalaborwa, on the edge of Kruger, for buyers in Antwerp, Shanghai and São Paulo. A fair value chain runs both ways: metals and products out, investment, skills and research back, and trade across Africa, through the port of Lobito and the African Continental Free Trade Area, whose secretariat is in Accra.
+
+<details class="more" markdown>
+<summary>Read more</summary>
+
+From 1997 to 2002 I oversaw the environmental side of the Palabora copper mine, so I know what leaves with the ore and what stays behind: the pit, the tailings and the people who live beside them. Ghana plans to end raw mineral exports by 2028 (map 12). Processing part of the ore near the mine keeps work and skills there; sharing the gain fairly keeps the buyers too. I made this map for Ground Truth, a free game on restoring land after mining, where you decide whether the ore leaves raw or is processed at home. When a mine closes, who heals the land, and who decides?
+
+[Play Ground Truth](https://lindangulopez.github.io/what-nature-teaches/game/)
+[Restoring land after mining: talks, trainings and Environmental Management Plans](https://lindangulopez.github.io/what-nature-teaches/)
 
 </details>
 
