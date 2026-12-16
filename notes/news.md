@@ -6,9 +6,9 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
-- [[Conservation]]: *Suppression to Stewardship*, on moving from a century of wildfire suppression to good fire: prescribed burning, Indigenous cultural fire and the finance to sustain it.
+- [[Conservation]]: Olivier Gimenez's *Introduction to Bayesian Statistics with R*, a free online book (Chapman & Hall, 2027) teaching `brms` and `NIMBLE` with ecology examples; also new, *Statistical Models for Wildlife Survey Data* (Springer).
+- [[Data]]: the COMET newsletter: 32 million metadata enrichments across 10 million DOIs in DataCite, reusable enrichment assets, and a first community meeting on 16 Feb 2027.
 - [[Reproducible_Science]]: *How to include/use Software Heritage in University Education?*, a short guide from a Software Heritage ambassadors work session, with ideas for learning paths and a template for trainers.
-- [[Climate_Change]]: the Planetary Health Alliance's 2026 Impact Report: "the Earth crisis is already a health crisis", with a Declaration on Heat and Health for EU authorities and new curriculum guidelines.
 
 ## CV
 

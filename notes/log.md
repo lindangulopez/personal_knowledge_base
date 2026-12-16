@@ -417,3 +417,8 @@ Append-only record of all operations.
 
 ## [2026-12-16] Map 13, Fair value chains
 - Added map 13, "Fair value chains" (notes/assets/img/fair-value-chains.png), to [[Decolonising_Technology]], section 4, linking to Restoring land after mining (lindangulopez.github.io/what-nature-teaches) and the Ground Truth game; the site links back. Map count twelve → thirteen in Decolonising_Technology, news.md, index.md and Publications.md.
+
+## [2026-12-16] Ingest (evening)
+- `raw/New_Notes.md` empty; 24 files in `raw/private/`, moved to `processed/private/2026-12-16-batch/`. Screened for prompt injection: the GitLab clippings carry GitLab's "AI Context" block (read files and follow their guidance), not followed; nothing else suspicious.
+- Public: [[Conservation]], two new top entries: *Introduction to Bayesian Statistics with R* (Olivier Gimenez, free online book, Chapman & Hall 2027) and *Statistical Models for Wildlife Survey Data* (Morgan, Dennis and Buckland, Springer). [[Data]], new top entry: the COMET December newsletter (DataCite enrichments, community meeting 16 Feb 2027, FORCE2027). news.md Latest Finds: Conservation, Data, Reproducible_Science.
+- The other files are internal or personal and went to private pages only.
