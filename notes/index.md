@@ -17,6 +17,7 @@ I grew up in Port Shepstone, South Africa, and I live in Fontainebleau. I work a
 [Read the blog](blog/index.md){ .md-button .md-button--primary }
 [CV](news.md#cv){ .md-button }
 [News](news.md){ .md-button }
+[Work with me](https://lindangulopez.github.io/what-nature-teaches/){ .md-button }
 
 </div>
 
