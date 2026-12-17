@@ -6,7 +6,7 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
-- [[Decolonial_Ecology]]: Prof. Artwell Nhemachena on the coloniality of dispossession and why Africa needs strategic foresight to guard its resources, from AI to critical minerals (Kavengi Kitonga's *Decolonial AI development* newsletter).
+- [[Decolonial_Ecology]]: GBIF's task group on Indigenous data governance, piloting Local Contexts labels on open biodiversity data with three Indigenous communities, and the CARE Principles, first drafted at International Data Week in Gaborone, Botswana, in 2018.
 - [[Conservation]]: Olivier Gimenez's *Introduction to Bayesian Statistics with R*, a free online book (Chapman & Hall, 2027) teaching `brms` and `NIMBLE` with ecology examples; also new, *Statistical Models for Wildlife Survey Data* (Springer).
 - [[Data]]: the COMET newsletter: 32 million metadata enrichments across 10 million DOIs in DataCite, reusable enrichment assets, and a first community meeting on 16 Feb 2027.
 
