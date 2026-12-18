@@ -6,9 +6,9 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
+- [[Conservation]]: the SER2027 world conference on ecological restoration (Lisbon) opens its call for abstracts until 10 February 2027, and SER says restoration must not be used to justify damage elsewhere.
 - [[Reproducible_Science]]: the nine best practices for research software registries and repositories, the guide behind the SciCodes Consortium, and ten simple rules for using generative AI in science.
 - [[Machine_Learning]]: ERA, a Google system in *Nature* that writes and improves scientific software by itself, as long as the result can be scored.
-- [[Conservation]]: how African savannas work as a circular economy, from termite mounds to acacias, ants, geckos and grazers.
 
 ## CV
 
