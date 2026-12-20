@@ -96,23 +96,23 @@ Version 4.0 was released on 29 September 2026, coordinated by the SciCodes CodeM
 
 <div class="sidecar" markdown>
 <figure>
-<video controls preload="none" playsinline crossorigin="anonymous" poster="https://lindangulopez.github.io/what-nature-teaches/media/ask-first-poster.jpg" aria-label="Did anyone ask the villages? A 75-second video">
-<source src="https://lindangulopez.github.io/what-nature-teaches/media/ask-first.mp4" type="video/mp4">
-<track kind="captions" src="https://lindangulopez.github.io/what-nature-teaches/media/ask-first.en.vtt" srclang="en" label="English" default>
-<a href="https://youtube.com/shorts/h99b3pl_kjk">Watch the video on YouTube</a>
+<video controls preload="none" playsinline crossorigin="anonymous" poster="https://lindangulopez.github.io/what-nature-teaches/media/decolonising-technology-poster.jpg" aria-label="Whose knowledge do our digital infrastructures keep? A 90-second video">
+<source src="https://lindangulopez.github.io/what-nature-teaches/media/decolonising-technology.mp4" type="video/mp4">
+<track kind="captions" src="https://lindangulopez.github.io/what-nature-teaches/media/decolonising-technology.en.vtt" srclang="en" label="English" default>
+<a href="https://lindangulopez.github.io/what-nature-teaches/media/decolonising-technology.mp4">Download the video</a>
 </video>
-<figcaption>75 seconds. The tender is invented. Narration in my voice, partly generated with AI. Photo: South African Tourism, CC BY 2.0. <a href="https://youtube.com/shorts/h99b3pl_kjk">Watch or share it on YouTube</a></figcaption>
+<figcaption>90 seconds. The tender is invented. Narration in my voice, partly generated with AI. Maps by the author; data from Natural Earth.</figcaption>
 </figure>
 <div class="sidecar-text" markdown>
 
-**Did anyone ask the villages?**
+**Whose knowledge do our digital infrastructures keep?**
 
-A mine has closed. Plant without asking, and the grass grows while trust falls. Listen first, and trust grows with the grass. Our technologies raise the same question: who was asked, and whose knowledge counts?
+Who reads the ground first, whose archives hold the data, who is credited and who is left out? In a talk, a workshop or a reading group, your team maps its own infrastructure and finds one thing to change.
 
 **What I offer your team**
 
 - **Talk**, one hour: €120, free for community and student groups
-- **Workshop**, half a day: €480. Your team leaves with one written change to its own practice
+- **Workshop**, half a day: €480. Your team leaves with one written change
 - **Reading group**, four sessions: €240
 - **Ground Truth session**, 2.5 hours: €300. We play the game, then discuss the choices
 - **Tender check** for mine rehabilitation bids: €300
