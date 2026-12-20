@@ -1,11 +1,43 @@
 # Decolonising technology
 
 **Summary**: A story in thirteen maps and four questions: whose knowledge do we keep, who reads Africa's ground, who sets the terms, and what could we build instead?
-**Last updated**: 2026-12-16 (map 13, "Fair value chains", linked to Restoring land after mining); 2026-12-13 (night: Africa at its true size as map 1 and the founders' map as map 2, the others renumbered 3-12); 2026-12-13 (evening: the founders' map, 1963, from the AU Echo special edition of the 1963 OAU speeches); 2026-12-13 (later: map 10, Ghana's seven geological regulations and district mineral maps, from the ministry); 2026-12-13 (new map, "Borderless, on whose rails?"); 2026-12-12 (maps reordered as a story; new map, "AI for whose public good?")
+**Last updated**: 2026-12-20 (opens with the video "Did anyone ask the villages?" and the offer); 2026-12-16 (map 13, "Fair value chains", linked to Restoring land after mining); 2026-12-13 (night: Africa at its true size as map 1 and the founders' map as map 2, the others renumbered 3-12); 2026-12-13 (evening: the founders' map, 1963, from the AU Echo special edition of the 1963 OAU speeches); 2026-12-13 (later: map 10, Ghana's seven geological regulations and district mineral maps, from the ministry); 2026-12-13 (new map, "Borderless, on whose rails?"); 2026-12-12 (maps reordered as a story; new map, "AI for whose public good?")
 
 [← Back to the home page](../)
 
 ---
+
+<div class="sidecar" markdown>
+<figure>
+<video controls preload="none" playsinline crossorigin="anonymous" poster="https://lindangulopez.github.io/what-nature-teaches/media/ask-first-poster.jpg" aria-label="Did anyone ask the villages? A 75-second video">
+<source src="https://lindangulopez.github.io/what-nature-teaches/media/ask-first.mp4" type="video/mp4">
+<track kind="captions" src="https://lindangulopez.github.io/what-nature-teaches/media/ask-first.en.vtt" srclang="en" label="English" default>
+<a href="https://youtube.com/shorts/h99b3pl_kjk">Watch the video on YouTube</a>
+</video>
+<figcaption>75 seconds. The tender is invented. Narration in my voice, partly generated with AI. Photo: South African Tourism, CC BY 2.0. <a href="https://youtube.com/shorts/h99b3pl_kjk">Watch or share it on YouTube</a></figcaption>
+</figure>
+<div class="sidecar-text" markdown>
+
+**Did anyone ask the villages?**
+
+A mine has closed. Plant without asking, and the grass grows while trust falls. Listen first, and trust grows with the grass. Our technologies raise the same question: who was asked, and whose knowledge counts?
+
+**What I offer your team**
+
+- **Talk**, one hour: €120, free for community and student groups
+- **Workshop**, half a day: €480. Your team leaves with one written change to its own practice
+- **Reading group**, four sessions: €240
+- **Ground Truth session**, 2.5 hours: €300. We play the game, then discuss the choices
+- **Tender check** for mine rehabilitation bids: €300
+
+Not sure where to start? A one-hour scoping call is €50.
+
+</div>
+</div>
+
+[See the offer and book](https://lindangulopez.github.io/what-nature-teaches/decolonising-technology/){ .md-button .md-button--primary }
+[Play Ground Truth, free](https://lindangulopez.github.io/what-nature-teaches/game/){ .md-button }
+[All offers and fees](https://lindangulopez.github.io/what-nature-teaches/#book){ .md-button }
 
 Technology is made of knowledge, metals and rules. These maps follow all three, from the archives to the mine to the machine. Open "Read more" under a map for the detail. For a shorter version, read my article: [Decolonising technology in four questions](https://www.linkedin.com/pulse/decolonising-technology-four-questions-linda-angulo-lopez-xs0ae) (LinkedIn, 12 December 2026).
 

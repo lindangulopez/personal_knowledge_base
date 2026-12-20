@@ -96,6 +96,38 @@ Version 4.0 was released on 29 September 2026, coordinated by the SciCodes CodeM
 
 <div class="sidecar" markdown>
 <figure>
+<video controls preload="none" playsinline crossorigin="anonymous" poster="https://lindangulopez.github.io/what-nature-teaches/media/ask-first-poster.jpg" aria-label="Did anyone ask the villages? A 75-second video">
+<source src="https://lindangulopez.github.io/what-nature-teaches/media/ask-first.mp4" type="video/mp4">
+<track kind="captions" src="https://lindangulopez.github.io/what-nature-teaches/media/ask-first.en.vtt" srclang="en" label="English" default>
+<a href="https://youtube.com/shorts/h99b3pl_kjk">Watch the video on YouTube</a>
+</video>
+<figcaption>75 seconds. The tender is invented. Narration in my voice, partly generated with AI. Photo: South African Tourism, CC BY 2.0. <a href="https://youtube.com/shorts/h99b3pl_kjk">Watch or share it on YouTube</a></figcaption>
+</figure>
+<div class="sidecar-text" markdown>
+
+**Did anyone ask the villages?**
+
+A mine has closed. Plant without asking, and the grass grows while trust falls. Listen first, and trust grows with the grass. Our technologies raise the same question: who was asked, and whose knowledge counts?
+
+**What I offer your team**
+
+- **Talk**, one hour: €120, free for community and student groups
+- **Workshop**, half a day: €480. Your team leaves with one written change to its own practice
+- **Reading group**, four sessions: €240
+- **Ground Truth session**, 2.5 hours: €300. We play the game, then discuss the choices
+- **Tender check** for mine rehabilitation bids: €300
+
+Not sure where to start? A one-hour scoping call is €50.
+
+</div>
+</div>
+
+[See the offer and book](https://lindangulopez.github.io/what-nature-teaches/decolonising-technology/){ .md-button .md-button--primary }
+[Play Ground Truth, free](https://lindangulopez.github.io/what-nature-teaches/game/){ .md-button }
+[All offers and fees](https://lindangulopez.github.io/what-nature-teaches/#book){ .md-button }
+
+<div class="sidecar" markdown>
+<figure>
 <a href="Decolonising_Technology/"><img src="assets/img/africa-true-size.png" alt="Africa at its true size: a world map on the Equal Earth equal-area projection, centred on Africa, with Africa in gold. Decolonising technology. Whose knowledge do our digital infrastructures keep?" loading="lazy"></a>
 </figure>
 <div class="sidecar-text" markdown>

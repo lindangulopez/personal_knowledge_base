@@ -264,6 +264,9 @@
 }
 .sidecar figure { margin: 0; }
 .sidecar img { width: 100%; height: auto; border-radius: 6px; display: block; }
+.sidecar:has(video) { align-items: start; }
+.sidecar video { width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 6px; display: block; background: #000; }
+.md-typeset .sidecar figcaption { font-size: .7rem; color: var(--la-muted); max-width: none; text-align: left; margin: .4rem 0 0; }
 .sidecar-text {
   border-left: 3px solid #e9b648;
   padding-left: 1rem;
