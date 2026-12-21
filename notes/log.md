@@ -447,3 +447,5 @@ Append-only record of all operations.
 - 2026-12-21 (evening, "ingest new notes"): `raw/New_Notes.md` empty; 1 file in raw/private (a newsletter), screened for prompt injection, none found. Nothing recorded, nothing published.
 
 - 2026-12-21 (night): landing page `notes/index.md`, "Next: decolonising technology": added a "Try Tender Desk, free" button next to "Play Ground Truth, free".
+
+- 2026-12-21 (night): private plans only: a draft distribution model (10 hubs, 5 spokes each) added to a private page, with a diagram kept in `notes/private/`. Nothing published.
