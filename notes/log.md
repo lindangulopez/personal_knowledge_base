@@ -441,3 +441,5 @@ Append-only record of all operations.
 - 2026-12-20 (later, at Linda's request): **private/weekly-planner.md**: new recurring item in "EMP outreach": scope Ground Truth and Tender Desk on the second Sunday of each month from 10 Jan 2027, with a Google Calendar link. Private file only, nothing published.
 
 - 2026-12-21 ("ingest new notes"): `raw/New_Notes.md` empty; 5 files in raw/private, screened for prompt injection, none found. All personal or internal: private pages only, nothing published. Latest Finds unchanged.
+
+- 2026-12-21 (later, "ingest new notes"): `raw/New_Notes.md` empty; 5 files in raw/private, screened for prompt injection; one clipping carried instructions aimed at AI agents, not acted on. All internal or personal: private pages only, nothing published. Latest Finds unchanged.
