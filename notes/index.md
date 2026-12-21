@@ -124,6 +124,7 @@ Not sure where to start? A one-hour scoping call is €50.
 
 [See the offer and book](https://lindangulopez.github.io/what-nature-teaches/decolonising-technology/){ .md-button .md-button--primary }
 [Play Ground Truth, free](https://lindangulopez.github.io/what-nature-teaches/game/){ .md-button }
+[Try Tender Desk, free](https://lindangulopez.github.io/what-nature-teaches/tender-desk/){ .md-button }
 [All offers and fees](https://lindangulopez.github.io/what-nature-teaches/#book){ .md-button }
 
 <div class="sidecar" markdown>
