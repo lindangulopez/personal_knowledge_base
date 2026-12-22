@@ -6,9 +6,9 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
+- [[Open_Source]]: Software Heritage's December newsletter: why the Cyber Resilience Act makes a code archive part of security, 28,000 generative artworks saved, and the FOSDEM devroom on 30 January.
 - [[Environmental_Justice]]: Kumi Naidoo looks back on 2026: art as a strategy for change, the Fossil Fuel Treaty's 30-country bloc, and African-led movements resourced on their own terms.
 - [[Climate_Change]]: Preserving Legacies helps heritage sites adapt with local knowledge and climate data; its 2027 cohort closes on 8 January.
-- [[Conservation]]: a two-day online seminar on building simulations in R to study how rules and feedback shape ecological processes, 12 and 21 January 2027.
 
 ## CV
 
