@@ -537,3 +537,4 @@ Append-only record of all operations.
 
 - 2026-12-21 (night, "ingest new notes"): `raw/New_Notes.md` empty; 9 files in raw/private, screened for prompt injection, none found. All internal or personal: private pages only, nothing published. Latest Finds unchanged.
 - 2026-12-22 (what-nature-teaches, at Linda's request): **0c312e1**: Support page, all six languages (en, am, ar, pt, sw, zu): removed the "Whose support I don't take" section (mining companies and firms whose plans she might review; partners of her employer). Reason: she is open to working with all interested and affected parties, especially mines.
+- 2026-12-22 (what-nature-teaches, at Linda's request): **ed67481**: Support page Sponsors section, all six languages: new first point "Who can sponsor: anyone with a stake in the land or affected by what happens on it, mining companies included." Translations are AI drafts, covered by each page's existing AI-translation note.
