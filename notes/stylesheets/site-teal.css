@@ -307,3 +307,8 @@
   color: #0a2a2a;
 }
 .md-typeset .md-button.home-button .twemoji { vertical-align: -0.2em; }
+
+/* Heading links: the ¶ sits before the heading text, in the margin, shown on hover (as on what-nature-teaches) */
+.md-typeset h1, .md-typeset h2, .md-typeset h3, .md-typeset h4, .md-typeset h5, .md-typeset h6 { position: relative; }
+.md-typeset .headerlink { position: absolute; left: -0.9rem; width: 0.8rem; margin: 0; font-size: 0.8rem; text-align: center; }
+[dir="rtl"] .md-typeset .headerlink { left: auto; right: -0.9rem; }
