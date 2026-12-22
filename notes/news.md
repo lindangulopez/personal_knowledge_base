@@ -6,9 +6,9 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
-- [[Decolonial_Ecology]]: Joy Owango asks who identifies the community knowledge behind a scientific paper, and presents DOCiD™, an African-led identifier that links research outputs back to their origins.
-- [[Conservation]]: hierarchical GAMs in R, a way to compare trends across species and sites, with a free paper in *PeerJ* and a live course in February 2027.
-- [[Reproducible_Science]]: the nine best practices for research software registries and repositories, the guide behind the SciCodes Consortium, and ten simple rules for using generative AI in science.
+- [[Environmental_Justice]]: Kumi Naidoo looks back on 2026: art as a strategy for change, the Fossil Fuel Treaty's 30-country bloc, and African-led movements resourced on their own terms.
+- [[Climate_Change]]: Preserving Legacies helps heritage sites adapt with local knowledge and climate data; its 2027 cohort closes on 8 January.
+- [[Conservation]]: a two-day online seminar on building simulations in R to study how rules and feedback shape ecological processes, 12 and 21 January 2027.
 
 ## CV
 
