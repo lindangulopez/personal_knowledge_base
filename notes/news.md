@@ -6,9 +6,9 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
+- [[Agentic_Coding]]: Six Feet Up's ACCELERATE newsletter: can AI-generated code be trusted in production, and why software factories should produce less code.
 - [[Conservation]]: UNESCO's People and Nature report: wildlife held steady on average in UNESCO-designated sites, while it fell 73% worldwide since 1970.
 - [[Reproducible_Science]]: Instats in January: reproducible workflows with Quarto, renv and Zenodo, AI agents as research workers, and grant writing.
-- [[Open_Source]]: Software Heritage's December newsletter: why the Cyber Resilience Act makes a code archive part of security, 28,000 generative artworks saved, and the FOSDEM devroom on 30 January.
 
 ## CV
 
