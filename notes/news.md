@@ -6,9 +6,9 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
+- [[Conservation]]: UNESCO's People and Nature report: wildlife held steady on average in UNESCO-designated sites, while it fell 73% worldwide since 1970.
+- [[Reproducible_Science]]: Instats in January: reproducible workflows with Quarto, renv and Zenodo, AI agents as research workers, and grant writing.
 - [[Open_Source]]: Software Heritage's December newsletter: why the Cyber Resilience Act makes a code archive part of security, 28,000 generative artworks saved, and the FOSDEM devroom on 30 January.
-- [[Environmental_Justice]]: Kumi Naidoo looks back on 2026: art as a strategy for change, the Fossil Fuel Treaty's 30-country bloc, and African-led movements resourced on their own terms.
-- [[Climate_Change]]: Preserving Legacies helps heritage sites adapt with local knowledge and climate data; its 2027 cohort closes on 8 January.
 
 ## CV
 
