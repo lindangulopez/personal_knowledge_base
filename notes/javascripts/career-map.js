@@ -117,9 +117,9 @@
 
     PLACES.forEach(function (p) {
       var cls = p.type === "now" ? "home" : (p.type === "volunteer" ? "volunteer" : p.type);
-      var size = p.type === "hub" ? 22 : 16;
+      var size = p.type === "hub" ? 12 : 16;
       var icon = L.divIcon({ className: "", html: '<div class="career-pin ' + cls + '"></div>', iconSize: [size, size], iconAnchor: [size / 2, size / 2], popupAnchor: [0, -size / 2] });
-      var m = L.marker([p.lat, p.lng], { icon: icon, title: p.type === "hub" ? p.title + ", " + p.when : p.org, keyboard: true, zIndexOffset: p.type === "hub" ? -5000 : 0 }).bindPopup(popupHtml(p), { maxWidth: 280 });
+      var m = L.marker([p.lat, p.lng], { icon: icon, title: p.type === "hub" ? p.title + ", " + p.when : p.org, keyboard: true, zIndexOffset: p.type === "hub" ? 5000 : 0 }).bindPopup(popupHtml(p), { maxWidth: 280 });
       m.addTo(groups[p.type]);
       markers[p.id] = { marker: m, type: p.type };
     });

@@ -314,5 +314,5 @@
 [dir="rtl"] .md-typeset .headerlink { left: auto; right: -0.9rem; }
 
 /* Career map: planned hubs, gold diamonds */
-.career-pin.hub { width: 22px; height: 22px; border-radius: 0; border: 0; box-shadow: none; background: #d99a1c; clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); }
+.career-pin.hub { width: 12px; height: 12px; border-radius: 0; border: 0; box-shadow: none; background: #d99a1c; clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); }
 .map-controls .dot.diamond { border-radius: 0; transform: rotate(45deg) scale(.85); }
