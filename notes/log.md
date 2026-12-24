@@ -570,3 +570,4 @@ Append-only record of all operations.
 - 2026-12-24 (what-nature-teaches): **88bd7e1**: Support page, all seven languages: the hub map moved to the top of the page, after the introduction.
 - 2026-12-24 (what-nature-teaches): **ed3de5b**: home page, all seven languages: the clickable hub map added under the first paragraph of "Work with me" (also still at the top of the Support page).
 - 2026-12-24 (what-nature-teaches): **f6ac886**: home page, all seven languages: the 15-minute talk video and its caption moved from the top of the page to just below the hub map.
+- 2026-12-24 (what-nature-teaches): **2f2c138**: home page, all seven languages: the "Book a session" text, buttons and €50 line moved below the video; "See the offer and fees" now links to the fees table.
