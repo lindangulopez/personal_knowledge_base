@@ -85,7 +85,7 @@
       linkText: "Join this hub" });
   });
 
-  var LABELS = { now: "Now", experience: "Experience", education: "Education", volunteer: "Volunteering and mentoring", hub: "Where I want to work" };
+  var LABELS = { now: "Now", experience: "Experience", education: "Education", volunteer: "Volunteering and mentoring", hub: "Join the EMP hub" };
 
   function esc(s) {
     return String(s).replace(/[&<>"']/g, function (c) {

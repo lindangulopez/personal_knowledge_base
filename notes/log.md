@@ -555,3 +555,4 @@ Append-only record of all operations.
 - 2026-12-24: career map: hubs are now gold circles like the other points, and every point is at 60% opacity so overlaps show.
 - 2026-12-24: career map: hubs red, now and experience blue, education and volunteering green; overlapping points mix their colours. CV timeline dots in news.md use the same colours (site-teal.css).
 - 2026-12-24: career map: "Join this hub" opens the Survey123 form with "Collaborate" selected.
+- 2026-12-24: career map: filter button and hub popups now say "Join the EMP hub" instead of "Where I want to work".
