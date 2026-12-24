@@ -32,15 +32,15 @@ I grew up in Port Shepstone, South Africa, and I live in Fontainebleau. I work a
 
 ## Where I have worked, and where I want to work { #where-i-have-worked }
 
-Click a pin, or filter the map. The gold points are where I want to work next: 20 planned hubs across Africa for [restoring land after mining](https://lindangulopez.github.io/what-nature-teaches/support/#hubs-and-spokes-across-africa), two a year from 2027 to 2036.
+Click a pin, or filter the map. The red points are where I want to work next: 20 planned hubs across Africa for [restoring land after mining](https://lindangulopez.github.io/what-nature-teaches/support/#hubs-and-spokes-across-africa), two a year from 2027 to 2036.
 
 <div class="map-controls" role="group" aria-label="Filter the map">
 <button type="button" data-filter="all" aria-pressed="true">All</button>
-<button type="button" data-filter="now" aria-pressed="false"><span class="dot" style="background:#08393a"></span>Now</button>
-<button type="button" data-filter="experience" aria-pressed="false"><span class="dot" style="background:#0f6b6b"></span>Experience</button>
-<button type="button" data-filter="education" aria-pressed="false"><span class="dot" style="background:#4fb3ae"></span>Education</button>
-<button type="button" data-filter="volunteer" aria-pressed="false"><span class="dot" style="background:#2f6fb0"></span>Volunteering and mentoring</button>
-<button type="button" data-filter="hub" aria-pressed="false"><span class="dot" style="background:#d99a1c"></span>Where I want to work</button>
+<button type="button" data-filter="now" aria-pressed="false"><span class="dot" style="background:#12309a"></span>Now</button>
+<button type="button" data-filter="experience" aria-pressed="false"><span class="dot" style="background:#1f5bff"></span>Experience</button>
+<button type="button" data-filter="education" aria-pressed="false"><span class="dot" style="background:#00963f"></span>Education</button>
+<button type="button" data-filter="volunteer" aria-pressed="false"><span class="dot" style="background:#5fcf3a"></span>Volunteering and mentoring</button>
+<button type="button" data-filter="hub" aria-pressed="false"><span class="dot" style="background:#f0142f"></span>Where I want to work</button>
 </div>
 
 <div id="career-map" aria-label="Map of the places where Linda has studied and worked, and of the 20 planned hubs across Africa where she wants to work"></div>

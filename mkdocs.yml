@@ -58,7 +58,7 @@ markdown_extensions:
 
 extra_css:
   - https://unpkg.com/leaflet@1.9.4/dist/leaflet.css
-  - stylesheets/site-teal.css?v=20261224b
+  - stylesheets/site-teal.css?v=20261224c
 
 extra_javascript:
   - https://unpkg.com/leaflet@1.9.4/dist/leaflet.js

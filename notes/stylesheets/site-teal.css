@@ -9,9 +9,9 @@
   --la-card-bg: #ffffff;
   --la-muted: #55696a;
   --la-line: #d5e6e4;
-  --la-edu: #4fb3ae;
-  --la-exp: #0f6b6b;
-  --la-home: #08393a;
+  --la-edu: #00963f;
+  --la-exp: #1f5bff;
+  --la-home: #12309a;
 }
 
 [data-md-color-scheme="slate"] {
@@ -24,9 +24,9 @@
   --la-card-bg: #172424;
   --la-muted: #a2b8b6;
   --la-line: #283a3a;
-  --la-edu: #8fd8cf;
-  --la-exp: #5cc0b8;
-  --la-home: #c2e8e3;
+  --la-edu: #3fc878;
+  --la-exp: #7da0ff;
+  --la-home: #b3c4ff;
 }
 
 /* ---------- Home hero ---------- */
@@ -176,11 +176,11 @@
   border: 2px solid #fff;
   box-shadow: 0 1px 4px rgba(0, 0, 0, .45);
 }
-.career-pin.education { background: #4fb3ae; }
-.career-pin.experience { background: #0f6b6b; }
-.career-pin.home { background: #08393a; }
-.career-pin.volunteer { background: #2f6fb0; }
-.timeline.vol .entry::before { background: #2f6fb0; }
+.career-pin.education { background: #00963f; }
+.career-pin.experience { background: #1f5bff; }
+.career-pin.home { background: #12309a; }
+.career-pin.volunteer { background: #5fcf3a; }
+.timeline.vol .entry::before { background: #5fcf3a; }
 .readtime { font-size: .75rem; color: var(--la-muted); display: block; margin: .2rem 0 .6rem; }
 
 /* Photo strip */
@@ -313,6 +313,7 @@
 .md-typeset .headerlink { position: absolute; left: -0.9rem; width: 0.8rem; margin: 0; font-size: 0.8rem; text-align: center; }
 [dir="rtl"] .md-typeset .headerlink { left: auto; right: -0.9rem; }
 
-/* Career map: planned hubs in gold; every point at 60% opacity so overlaps show */
-.career-pin.hub { background: #d99a1c; }
-.career-pin { opacity: .6; }
+/* Career map: planned hubs in red. Points are 60% opaque and mix like light where they overlap
+   (red + green = gold, red + blue = pink, blue + green = cyan) */
+.career-pin.hub { background: #f0142f; }
+#career-map .leaflet-marker-icon { opacity: .6; mix-blend-mode: screen; }
