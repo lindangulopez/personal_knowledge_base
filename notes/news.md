@@ -6,9 +6,9 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
-- [[Agentic_Coding]]: Six Feet Up's ACCELERATE newsletter: can AI-generated code be trusted in production, and why software factories should produce less code.
-- [[Conservation]]: UNESCO's People and Nature report: wildlife held steady on average in UNESCO-designated sites, while it fell 73% worldwide since 1970.
-- [[Reproducible_Science]]: Instats in January: reproducible workflows with Quarto, renv and Zenodo, AI agents as research workers, and grant writing.
+- [[Conservation]]: IUCN on using AI to support restoration with communities, as a bridge between kinds of knowledge and only with consent.
+- [[Open_Source]]: The FOSDEM 2027 programme on archives, libraries and digital memory, 30 January in Brussels, with my lightning talk at 16:37.
+- [[Remote_Sensing]]: RCMRD's December newsletter: river gauges placed to give communities in Malawi time to act, and a conference in March 2027.
 
 ## CV
 
