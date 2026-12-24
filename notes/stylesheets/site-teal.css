@@ -312,3 +312,7 @@
 .md-typeset h1, .md-typeset h2, .md-typeset h3, .md-typeset h4, .md-typeset h5, .md-typeset h6 { position: relative; }
 .md-typeset .headerlink { position: absolute; left: -0.9rem; width: 0.8rem; margin: 0; font-size: 0.8rem; text-align: center; }
 [dir="rtl"] .md-typeset .headerlink { left: auto; right: -0.9rem; }
+
+/* Career map: planned hubs, gold diamonds */
+.career-pin.hub { width: 22px; height: 22px; border-radius: 0; border: 0; box-shadow: none; background: #d99a1c; clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); }
+.map-controls .dot.diamond { border-radius: 0; transform: rotate(45deg) scale(.85); }

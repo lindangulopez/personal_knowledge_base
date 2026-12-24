@@ -64,7 +64,28 @@
       text: "On the coast south of Durban." }
   ];
 
-  var LABELS = { now: "Now", experience: "Experience", education: "Education", volunteer: "Volunteering and mentoring" };
+  // ---- Where I want to work: the 20 planned hubs of What nature teaches ----
+  // Order and years: https://lindangulopez.github.io/what-nature-teaches/support/#the-20-hubs
+  [
+    ["Johannesburg", "South Africa", 2027, -26.204, 28.047], ["Accra", "Ghana", 2027, 5.604, -0.187],
+    ["Kinshasa", "Democratic Republic of the Congo", 2028, -4.325, 15.322], ["Nairobi", "Kenya", 2028, -1.286, 36.817],
+    ["Gaborone", "Botswana", 2029, -24.654, 25.909], ["Dakar", "Senegal", 2029, 14.693, -17.447],
+    ["Addis Ababa", "Ethiopia", 2030, 9.030, 38.740], ["Antananarivo", "Madagascar", 2030, -18.879, 47.508],
+    ["Abuja", "Nigeria", 2031, 9.058, 7.495], ["Lusaka", "Zambia", 2031, -15.387, 28.323],
+    ["Windhoek", "Namibia", 2032, -22.560, 17.066], ["Harare", "Zimbabwe", 2032, -17.825, 31.034],
+    ["Kigali", "Rwanda", 2033, -1.944, 30.062], ["Abidjan", "Côte d'Ivoire", 2033, 5.360, -4.008],
+    ["Conakry", "Guinea", 2034, 9.641, -13.578], ["Rabat", "Morocco", 2034, 34.021, -6.842],
+    ["Algiers", "Algeria", 2035, 36.754, 3.059], ["Cairo", "Egypt", 2035, 30.044, 31.236],
+    ["Maputo", "Mozambique", 2036, -25.969, 32.573], ["Luanda", "Angola", 2036, -8.839, 13.289]
+  ].forEach(function (h) {
+    PLACES.push({ id: "hub-" + h[0].toLowerCase().replace(/ /g, "-"), type: "hub", lat: h[3], lng: h[4],
+      when: "planned for " + h[2], title: h[0] + " hub", org: h[1],
+      text: "Restoring land after mining, with the people who live on it. Starts online, once its language has been checked.",
+      link: "https://lindangulopez.github.io/what-nature-teaches/support/#hubs-and-spokes-across-africa",
+      linkText: "Join this hub" });
+  });
+
+  var LABELS = { now: "Now", experience: "Experience", education: "Education", volunteer: "Volunteering and mentoring", hub: "Where I want to work" };
 
   function esc(s) {
     return String(s).replace(/[&<>"']/g, function (c) {
@@ -76,7 +97,8 @@
     return '<div class="pop-when">' + esc(LABELS[p.type]) + " · " + esc(p.when) + "</div>" +
       '<div class="pop-title">' + esc(p.title) + "</div>" +
       '<div class="pop-org">' + esc(p.org) + "</div>" +
-      "<p>" + esc(p.text) + "</p>";
+      "<p>" + esc(p.text) + "</p>" +
+      (p.link ? '<p><a href="' + esc(p.link) + '">' + esc(p.linkText) + "</a></p>" : "");
   }
 
   function init() {
@@ -91,12 +113,13 @@
     }).addTo(map);
 
     var markers = {};
-    var groups = { now: L.featureGroup(), experience: L.featureGroup(), education: L.featureGroup(), volunteer: L.featureGroup() };
+    var groups = { now: L.featureGroup(), experience: L.featureGroup(), education: L.featureGroup(), volunteer: L.featureGroup(), hub: L.featureGroup() };
 
     PLACES.forEach(function (p) {
       var cls = p.type === "now" ? "home" : (p.type === "volunteer" ? "volunteer" : p.type);
-      var icon = L.divIcon({ className: "", html: '<div class="career-pin ' + cls + '"></div>', iconSize: [16, 16], iconAnchor: [8, 8], popupAnchor: [0, -8] });
-      var m = L.marker([p.lat, p.lng], { icon: icon, title: p.org, keyboard: true }).bindPopup(popupHtml(p), { maxWidth: 280 });
+      var size = p.type === "hub" ? 22 : 16;
+      var icon = L.divIcon({ className: "", html: '<div class="career-pin ' + cls + '"></div>', iconSize: [size, size], iconAnchor: [size / 2, size / 2], popupAnchor: [0, -size / 2] });
+      var m = L.marker([p.lat, p.lng], { icon: icon, title: p.type === "hub" ? p.title + ", " + p.when : p.org, keyboard: true, zIndexOffset: p.type === "hub" ? -5000 : 0 }).bindPopup(popupHtml(p), { maxWidth: 280 });
       m.addTo(groups[p.type]);
       markers[p.id] = { marker: m, type: p.type };
     });

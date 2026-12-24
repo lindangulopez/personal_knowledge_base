@@ -30,9 +30,9 @@ I grew up in Port Shepstone, South Africa, and I live in Fontainebleau. I work a
 
 <p class="credits">Photos: Paris by <a href="https://commons.wikimedia.org/wiki/File:La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques,_Paris_ao%C3%BBt_2014_(2).jpg">Yann Caradec</a> (CC BY-SA 2.0) and the forest of Fontainebleau by <a href="https://commons.wikimedia.org/wiki/File:Rochers_en_for%C3%AAt_de_Fontainebleau11.JPG">Thesupermat</a> (CC BY-SA 3.0), via Wikidata; the Indian Ocean at Margate, on the South Coast near Port Shepstone, by <a href="https://www.flickr.com/photos/65695019@N07/54280264565">Bernard Dupont</a> (CC BY-SA 2.0); zebras in Pilanesberg National Park, inside the Bushveld complex, by <a href="https://www.flickr.com/photos/25779097@N08/6253262246">South African Tourism</a> (CC BY 2.0), via Flickr.</p>
 
-## Where I have worked
+## Where I have worked, and where I want to work { #where-i-have-worked }
 
-Click a pin, or filter the map.
+Click a pin, or filter the map. The gold diamonds are where I want to work next: 20 planned hubs across Africa for [restoring land after mining](https://lindangulopez.github.io/what-nature-teaches/support/#hubs-and-spokes-across-africa), two a year from 2027 to 2036.
 
 <div class="map-controls" role="group" aria-label="Filter the map">
 <button type="button" data-filter="all" aria-pressed="true">All</button>
@@ -40,9 +40,10 @@ Click a pin, or filter the map.
 <button type="button" data-filter="experience" aria-pressed="false"><span class="dot" style="background:#0f6b6b"></span>Experience</button>
 <button type="button" data-filter="education" aria-pressed="false"><span class="dot" style="background:#4fb3ae"></span>Education</button>
 <button type="button" data-filter="volunteer" aria-pressed="false"><span class="dot" style="background:#2f6fb0"></span>Volunteering and mentoring</button>
+<button type="button" data-filter="hub" aria-pressed="false"><span class="dot diamond" style="background:#d99a1c"></span>Where I want to work</button>
 </div>
 
-<div id="career-map" aria-label="Map of the places where Linda has studied and worked"></div>
+<div id="career-map" aria-label="Map of the places where Linda has studied and worked, and of the 20 planned hubs across Africa where she wants to work"></div>
 
 [Read my full CV: experience and education](news.md#cv){ .md-button }
 
