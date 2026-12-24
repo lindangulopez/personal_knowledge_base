@@ -58,11 +58,11 @@ markdown_extensions:
 
 extra_css:
   - https://unpkg.com/leaflet@1.9.4/dist/leaflet.css
-  - stylesheets/site-teal.css
+  - stylesheets/site-teal.css?v=20261224
 
 extra_javascript:
   - https://unpkg.com/leaflet@1.9.4/dist/leaflet.js
-  - javascripts/career-map.js
+  - javascripts/career-map.js?v=20261224
 
 extra:
   social:
