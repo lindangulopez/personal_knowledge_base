@@ -1,7 +1,7 @@
 # Decolonising technology
 
 **Summary**: A story in thirteen maps and four questions: whose knowledge do we keep, who reads Africa's ground, who sets the terms, and what could we build instead?
-**Last updated**: 2026-12-20 (opens with the video "Whose knowledge do our digital infrastructures keep?" and the offer); 2026-12-16 (map 13, "Fair value chains", linked to Restoring land after mining); 2026-12-13 (night: Africa at its true size as map 1 and the founders' map as map 2, the others renumbered 3-12); 2026-12-13 (evening: the founders' map, 1963, from the AU Echo special edition of the 1963 OAU speeches); 2026-12-13 (later: map 10, Ghana's seven geological regulations and district mineral maps, from the ministry); 2026-12-13 (new map, "Borderless, on whose rails?"); 2026-12-12 (maps reordered as a story; new map, "AI for whose public good?")
+**Last updated**: 2026-12-24 (map 6 shortened); 2026-12-20 (opens with the video "Whose knowledge do our digital infrastructures keep?" and the offer); 2026-12-16 (map 13, "Fair value chains", linked to Restoring land after mining); 2026-12-13 (night: Africa at its true size as map 1 and the founders' map as map 2, the others renumbered 3-12); 2026-12-13 (evening: the founders' map, 1963, from the AU Echo special edition of the 1963 OAU speeches); 2026-12-13 (later: map 10, Ghana's seven geological regulations and district mineral maps, from the ministry); 2026-12-13 (new map, "Borderless, on whose rails?"); 2026-12-12 (maps reordered as a story; new map, "AI for whose public good?")
 
 [← Back to the home page](../)
 
@@ -176,7 +176,7 @@ The copper and cobalt of Katanga left for the Atlantic on the Benguela Railway, 
 
 KoBold Metals, a Californian company that finds deposits with AI, offered to digitise them; the museum said no to exclusive access for a private firm, and in July 2026 pledged to make the archive public within five years. KoBold went to the University of Lubumbashi instead, and had digitised about 170,000 pages by July.
 
-My claim: the map of the ground is the new deposit, and the first reader holds the new concession. Independence nationalised the mines, not the market, the refining or the knowledge. A November 2026 comment in *Nature Computational Science*, by 21 authors from African and international institutions, calls for "distributed sovereignty" over AI: shared infrastructure, and terms "written once and adopted across a bloc" that turn "a continent of small buyers into a single large one". Geological data needs the same: kept by national surveys, released to everyone on the same day, read on shared African compute, with no first reader. Who should hold the key to Africa's ground: those who mapped it, those who read it fastest, or those who live on it?
+The map of the ground is worth as much as the ground itself. Independence brought the mines home, but not the market, the refining or the knowledge. Who should hold the key to Africa's ground: those who mapped it, those who read it fastest, or those who live on it? I am writing a short article on this question.
 
 [Read the comment](https://doi.org/10.1038/s43588-026-01084-9)
 [Read the sources](Decolonial_Ecology.md#knowing-the-ground-the-colonial-geological-archives)
