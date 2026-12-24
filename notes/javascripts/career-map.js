@@ -80,7 +80,7 @@
   ].forEach(function (h) {
     PLACES.push({ id: "hub-" + h[0].toLowerCase().replace(/ /g, "-"), type: "hub", lat: h[3], lng: h[4],
       when: "planned for " + h[2], title: h[0] + " hub", org: h[1],
-      text: "Restoring land after mining, with the people who live on it. Starts online, once its language has been checked.",
+      text: "Restoring land after mining, with the people who live on it. Starts online, once its language has been checked. Please state which hubs you'd like to join in the form.",
       link: "https://survey123.arcgis.com/share/e14da8e282d2461d86913d0a850c6344?field:what_would_you_like=Collaborate",
       linkText: "Join this hub" });
   });
