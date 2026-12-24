@@ -569,3 +569,4 @@ Append-only record of all operations.
 - 2026-12-24 (what-nature-teaches): **655455c**: Support page: hubs on the map now have a visible outline; stylesheet link versioned (?v=20261224), because browsers with the older copy could not click the map.
 - 2026-12-24 (what-nature-teaches): **88bd7e1**: Support page, all seven languages: the hub map moved to the top of the page, after the introduction.
 - 2026-12-24 (what-nature-teaches): **ed3de5b**: home page, all seven languages: the clickable hub map added under the first paragraph of "Work with me" (also still at the top of the Support page).
+- 2026-12-24 (what-nature-teaches): **f6ac886**: home page, all seven languages: the 15-minute talk video and its caption moved from the top of the page to just below the hub map.
