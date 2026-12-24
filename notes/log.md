@@ -556,3 +556,4 @@ Append-only record of all operations.
 - 2026-12-24: career map: hubs red, now and experience blue, education and volunteering green; overlapping points mix their colours. CV timeline dots in news.md use the same colours (site-teal.css).
 - 2026-12-24: career map: "Join this hub" opens the Survey123 form with "Collaborate" selected.
 - 2026-12-24: career map: filter button and hub popups now say "Join the EMP hub" instead of "Where I want to work".
+- 2026-12-24: career map: filter button and popup link now say "Volunteer for a hub or a spoke" (replaces "Join the EMP hub" and "Join this hub").
