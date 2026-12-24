@@ -568,3 +568,4 @@ Append-only record of all operations.
 - 2026-12-24 (what-nature-teaches, at Linda's request): **ff2e048**: Support page, all seven languages: map of the 20 planned hubs with opening years; each hub, on the map and in the list, links to the Survey123 form ("Collaborate"), and the caption asks people to type the hub's name in the message box. Translations are AI drafts.
 - 2026-12-24 (what-nature-teaches): **655455c**: Support page: hubs on the map now have a visible outline; stylesheet link versioned (?v=20261224), because browsers with the older copy could not click the map.
 - 2026-12-24 (what-nature-teaches): **88bd7e1**: Support page, all seven languages: the hub map moved to the top of the page, after the introduction.
+- 2026-12-24 (what-nature-teaches): **ed3de5b**: home page, all seven languages: the clickable hub map added under the first paragraph of "Work with me" (also still at the top of the Support page).
