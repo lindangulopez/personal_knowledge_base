@@ -40,7 +40,7 @@ Click a pin, or filter the map. The red points are where I want to work next: 20
 <button type="button" data-filter="experience" aria-pressed="false"><span class="dot" style="background:#1f5bff"></span>Experience</button>
 <button type="button" data-filter="education" aria-pressed="false"><span class="dot" style="background:#00963f"></span>Education</button>
 <button type="button" data-filter="volunteer" aria-pressed="false"><span class="dot" style="background:#5fcf3a"></span>Volunteering and mentoring</button>
-<button type="button" data-filter="hub" aria-pressed="false"><span class="dot" style="background:#f0142f"></span>Volunteer for a hub or a spoke</button>
+<button type="button" data-filter="hub" aria-pressed="false"><span class="dot" style="background:#f0142f"></span>Planned hubs</button>
 </div>
 
 <div id="career-map" aria-label="Map of the places where Linda has studied and worked, and of the 20 planned hubs across Africa where she wants to work"></div>

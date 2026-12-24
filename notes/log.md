@@ -558,3 +558,4 @@ Append-only record of all operations.
 - 2026-12-24: career map: filter button and hub popups now say "Join the EMP hub" instead of "Where I want to work".
 - 2026-12-24: career map: filter button and popup link now say "Volunteer for a hub or a spoke" (replaces "Join the EMP hub" and "Join this hub").
 - 2026-12-24: career map: popup link back to "Join this hub"; the filter button keeps "Volunteer for a hub or a spoke".
+- 2026-12-24: career map: filter button now says "Planned hubs".
