@@ -6,9 +6,9 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
+- [[Decolonial_Ecology]]: Can Indigenous knowledge reshape AI? Mongabay hears both sides, including the charge that borrowing these values is digital colonialism.
 - [[Conservation]]: IUCN on using AI to support restoration with communities, as a bridge between kinds of knowledge and only with consent.
 - [[Open_Source]]: The FOSDEM 2027 programme on archives, libraries and digital memory, 30 January in Brussels, with my lightning talk at 16:37.
-- [[Remote_Sensing]]: RCMRD's December newsletter: river gauges placed to give communities in Malawi time to act, and a conference in March 2027.
 
 ## CV
 
