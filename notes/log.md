@@ -563,3 +563,4 @@ Append-only record of all operations.
 - 2026-12-24: **index.md**: "Next: decolonising technology" moved up, after the map, as "Passion project: decolonising technology, work with me" (the #next-decolonising-technology link still works); "More recent work" rewritten as "Work done in 2026", newest first, in the past tense with months.
 - 2026-12-24: **index.md**: "What nature teaches" added as the first card of "Work done in 2026" (image from the what-nature-teaches repo); old #more-recent-work link works again.
 - 2026-12-24: **index.md**: CodeMeta 4.0 moved below "Work done in 2026".
+- 2026-12-24: **index.md**: passion project section cut to one image, one paragraph and one button, both linking to what-nature-teaches (video, prices and the other buttons removed from the home page; they are on that site).

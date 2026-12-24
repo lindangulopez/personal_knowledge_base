@@ -51,54 +51,18 @@ Click a pin, or filter the map. The red points are where I want to work next: 20
 
 <div class="sidecar" markdown>
 <figure>
-<video controls preload="none" playsinline crossorigin="anonymous" poster="https://lindangulopez.github.io/what-nature-teaches/media/decolonising-technology-poster.jpg" aria-label="Whose knowledge do our digital infrastructures keep? A 90-second video">
-<source src="https://lindangulopez.github.io/what-nature-teaches/media/decolonising-technology.mp4" type="video/mp4">
-<track kind="captions" src="https://lindangulopez.github.io/what-nature-teaches/media/decolonising-technology.en.vtt" srclang="en" label="English" default>
-<a href="https://lindangulopez.github.io/what-nature-teaches/media/decolonising-technology.mp4">Download the video</a>
-</video>
-<figcaption>90 seconds. The tender is invented. Narration in my voice, partly generated with AI. Maps by the author; data from Natural Earth.</figcaption>
+<a href="https://lindangulopez.github.io/what-nature-teaches/"><img src="assets/img/africa-true-size.png" alt="Africa at its true size: a world map on the Equal Earth equal-area projection, centred on Africa, with Africa in gold. Decolonising technology. Whose knowledge do our digital infrastructures keep?" loading="lazy"></a>
 </figure>
 <div class="sidecar-text" markdown>
 
 **Whose knowledge do our digital infrastructures keep?**
 
-Who reads the ground first, whose archives hold the data, who is credited and who is left out? In a talk, a workshop or a reading group, your team maps its own infrastructure and finds one thing to change.
+Who reads the ground first, whose archives hold the data, who is credited and who is left out? I work on these questions through talks, workshops and two free tools for restoring land after mining. I am looking for collaborators, let's talk.
 
-**What I offer your team**
-
-- **Talk**, one hour: €120, free for community and student groups
-- **Workshop**, half a day: €480. Your team leaves with one written change
-- **Reading group**, four sessions: €240
-- **Ground Truth session**, 2.5 hours: €300. We play the game, then discuss the choices
-- **Tender check** for mine rehabilitation bids: €300
-
-Not sure where to start? A one-hour scoping call is €50.
+[Work with me: What nature teaches](https://lindangulopez.github.io/what-nature-teaches/){ .md-button .md-button--primary }
 
 </div>
 </div>
-
-[See the offer and book](https://lindangulopez.github.io/what-nature-teaches/decolonising-technology/){ .md-button .md-button--primary }
-[Play Ground Truth, free](https://lindangulopez.github.io/what-nature-teaches/game/){ .md-button }
-[Try Tender Desk, free](https://lindangulopez.github.io/what-nature-teaches/tender-desk/){ .md-button }
-[All offers and fees](https://lindangulopez.github.io/what-nature-teaches/#book){ .md-button }
-
-<div class="sidecar" markdown>
-<figure>
-<a href="Decolonising_Technology/"><img src="assets/img/africa-true-size.png" alt="Africa at its true size: a world map on the Equal Earth equal-area projection, centred on Africa, with Africa in gold. Decolonising technology. Whose knowledge do our digital infrastructures keep?" loading="lazy"></a>
-</figure>
-<div class="sidecar-text" markdown>
-
-**The global commons, environmental and digital. Decolonising technology, build with us.**
-
-Land, oceans, climate, data and code are all part of the global commons, and the technologies we use to know them, from satellites and maps to software and the cloud, shape whose knowledge counts. I would like to work on three questions: knowledge, whose ways of knowing our technologies make visible and whose they leave out; dependence, who owns the tools, the data and the infrastructure the rest of the world relies on; and practice, how communities and institutions keep, share and govern global environmental and digital knowledge. I am looking for collaborators, let's talk.
-
-</div>
-</div>
-
-[Follow the story in thirteen maps](Decolonising_Technology.md){ .md-button }
-
-[Work with me on this](https://www.linkedin.com/in/lindangulopez/){ .md-button .md-button--primary }
-[My reading notes](Decolonial_Ecology.md){ .md-button }
 
 ## What I bring
 
