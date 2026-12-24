@@ -561,3 +561,4 @@ Append-only record of all operations.
 - 2026-12-24: career map: filter button now says "Planned hubs".
 - 2026-12-24: career map: hub popups ask people to state in the form which hubs they would like to join.
 - 2026-12-24: **index.md**: "Next: decolonising technology" moved up, after the map, as "Passion project: decolonising technology, work with me" (the #next-decolonising-technology link still works); "More recent work" rewritten as "Work done in 2026", newest first, in the past tense with months.
+- 2026-12-24: **index.md**: "What nature teaches" added as the first card of "Work done in 2026" (image from the what-nature-teaches repo); old #more-recent-work link works again.

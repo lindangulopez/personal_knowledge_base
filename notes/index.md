@@ -146,11 +146,14 @@ Version 4.0 was released on 29 September 2026, coordinated by the SciCodes CodeM
 [See the release](https://github.com/codemeta/codemeta/releases/tag/4.0){ .md-button .md-button--primary }
 [Read the 4.0 terms](https://w3id.org/codemeta/4){ .md-button }
 
+<span id="more-recent-work"></span>
+
 ### Work done in 2026
 
-Four projects I finished or published this year, newest first.
+Five projects I finished or published this year, newest first.
 
 <div class="gallery" markdown>
+<figure><a href="https://lindangulopez.github.io/what-nature-teaches/"><img src="assets/img/ground-truth-game.jpg" alt="The Ground Truth game board: park, wetland, river, villages and bare mined ground" loading="lazy" style="object-position: 4% 50%"></a><figcaption><strong>What nature teaches, December</strong>I published a site on restoring land after mining, in seven languages, with two free tools, Ground Truth and Tender Desk, and archived version 1.0.0 on Zenodo.</figcaption></figure>
 <figure><a href="https://lindangulopez.github.io/odp-academy-2026/"><img src="assets/img/wild-coast-seafloor.jpg" alt="Map of South Africa's seafloor from the Ocean Data Platform: a narrow shelf off the Wild Coast cut by submarine canyons, with seamounts far offshore" loading="lazy"></a><figcaption><strong>GeoAI on ocean data, November</strong>I mapped the Wild Coast seafloor from open data, with an AI agent driving QGIS and a notebook, and published the layers.</figcaption></figure>
 <figure><a href="https://lindangulopez.github.io/djangonaut-session7/accessibility-track/#update-19-november-2026-merged"><img src="assets/img/pr2924_merged.png" alt="Commit 95960825 on django/djangoproject.com: the contact form's E-mail field becomes an EmailInput, with autocomplete on Name and E-mail" loading="lazy"></a><figcaption><strong>An accessible contact form, November</strong>I made the djangoproject.com contact form easier to fill in: my first merged pull request there, in Djangonaut Space.</figcaption></figure>
 <figure><a href="blog/citing-and-preserving-research-code/"><img src="assets/img/paris.jpg" alt="Paris skyline with the Eiffel Tower" loading="lazy"></a><figcaption><strong>Citing research code, September and October</strong>I gave four talks on SWHID and CodeMeta, to research software engineers, bioinformaticians, biodiversity scientists and research-support staff.</figcaption></figure>
