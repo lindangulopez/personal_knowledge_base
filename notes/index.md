@@ -132,20 +132,6 @@ Land, oceans, climate, data and code are all part of the global commons, and the
 
 ## Recent work
 
-### CodeMeta 4.0, an international standard
-
-<figure class="featured" markdown>
-<a href="https://github.com/codemeta/codemeta/releases/tag/4.0"><img src="assets/img/codemeta-v4-hub.png" alt="From n × n (six schemas, 30 mappings) to n × 1 (6 crosswalks) to hub and spoke: CodeMeta v4.0 at the centre with one crosswalk each to twelve schemas; GitLab, Zenodo and code.json new or updated in v4.0"></a>
-<figcaption>From n × n mappings to one crosswalk per schema, with CodeMeta 4.0 as the hub.</figcaption>
-</figure>
-
-[CodeMeta](https://codemeta.github.io/) is the international metadata standard for research software. Built on Schema.org and JSON-LD, it lets a project describe itself in one `codemeta.json` file: what the software is, who made it, how it is licensed and funded, how to cite it. Archives, repositories and catalogues read that file instead of asking authors to type the same information into every form.
-
-Version 4.0 was released on 29 September 2026, coordinated by the SciCodes CodeMeta task force. I am one of its 30 named authors and one of five first-time contributors to this release. It adds terms for citation, documentation and related software. One new term, `archivedAt`, lets authors record in their software's metadata where a copy of the code is archived, for example in Software Heritage. If the code is deleted from GitHub or GitLab, people can still find it there.
-
-[See the release](https://github.com/codemeta/codemeta/releases/tag/4.0){ .md-button .md-button--primary }
-[Read the 4.0 terms](https://w3id.org/codemeta/4){ .md-button }
-
 <span id="more-recent-work"></span>
 
 ### Work done in 2026
@@ -159,6 +145,20 @@ Five projects I finished or published this year, newest first.
 <figure><a href="blog/citing-and-preserving-research-code/"><img src="assets/img/paris.jpg" alt="Paris skyline with the Eiffel Tower" loading="lazy"></a><figcaption><strong>Citing research code, September and October</strong>I gave four talks on SWHID and CodeMeta, to research software engineers, bioinformaticians, biodiversity scientists and research-support staff.</figcaption></figure>
 <figure><a href="blog/a-connectivity-model-you-can-read/"><img src="assets/img/map-connection.jpg" alt="Map of multispecies connectivity across the Côa catchment" loading="lazy"></a><figcaption><strong>A model you can read, September</strong>I published an open connectivity workflow for the Côa Valley.</figcaption></figure>
 </div>
+
+### CodeMeta 4.0, an international standard
+
+<figure class="featured" markdown>
+<a href="https://github.com/codemeta/codemeta/releases/tag/4.0"><img src="assets/img/codemeta-v4-hub.png" alt="From n × n (six schemas, 30 mappings) to n × 1 (6 crosswalks) to hub and spoke: CodeMeta v4.0 at the centre with one crosswalk each to twelve schemas; GitLab, Zenodo and code.json new or updated in v4.0"></a>
+<figcaption>From n × n mappings to one crosswalk per schema, with CodeMeta 4.0 as the hub.</figcaption>
+</figure>
+
+[CodeMeta](https://codemeta.github.io/) is the international metadata standard for research software. Built on Schema.org and JSON-LD, it lets a project describe itself in one `codemeta.json` file: what the software is, who made it, how it is licensed and funded, how to cite it. Archives, repositories and catalogues read that file instead of asking authors to type the same information into every form.
+
+Version 4.0 was released on 29 September 2026, coordinated by the SciCodes CodeMeta task force. I am one of its 30 named authors and one of five first-time contributors to this release. It adds terms for citation, documentation and related software. One new term, `archivedAt`, lets authors record in their software's metadata where a copy of the code is archived, for example in Software Heritage. If the code is deleted from GitHub or GitLab, people can still find it there.
+
+[See the release](https://github.com/codemeta/codemeta/releases/tag/4.0){ .md-button .md-button--primary }
+[Read the 4.0 terms](https://w3id.org/codemeta/4){ .md-button }
 
 ## Now: Software Heritage
 
