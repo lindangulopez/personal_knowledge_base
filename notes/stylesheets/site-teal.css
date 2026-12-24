@@ -317,3 +317,7 @@
    (red + green = gold, red + blue = pink, blue + green = cyan) */
 .career-pin.hub { background: #f0142f; }
 #career-map .leaflet-marker-icon { opacity: .6; mix-blend-mode: screen; }
+
+/* Home page work cards: two rows of three on wide screens */
+.md-typeset .gallery.thirds { grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
+.md-typeset .gallery.thirds img { aspect-ratio: 4 / 3; }
