@@ -552,3 +552,4 @@ Append-only record of all operations.
 - 2026-12-24 ("add EMP hubs ... as where I want to work"): **index.md** career map: the 20 planned what-nature-teaches hubs added as gold diamonds with their opening years, a "Where I want to work" filter, and the section title extended (the #where-i-have-worked link still works). Code in javascripts/career-map.js, style in site-teal.css.
 - 2026-12-24: career map: hub diamonds made smaller (22 to 12 px) and drawn above the round pins.
 - 2026-12-24: mkdocs.yml: version number (?v=) on career-map.js and site-teal.css, so browsers load the new map straight away; raise it after each change to either file.
+- 2026-12-24: career map: hubs are now gold circles like the other points, and every point is at 60% opacity so overlaps show.

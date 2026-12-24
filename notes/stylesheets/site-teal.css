@@ -313,6 +313,6 @@
 .md-typeset .headerlink { position: absolute; left: -0.9rem; width: 0.8rem; margin: 0; font-size: 0.8rem; text-align: center; }
 [dir="rtl"] .md-typeset .headerlink { left: auto; right: -0.9rem; }
 
-/* Career map: planned hubs, gold diamonds */
-.career-pin.hub { width: 12px; height: 12px; border-radius: 0; border: 0; box-shadow: none; background: #d99a1c; clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); }
-.map-controls .dot.diamond { border-radius: 0; transform: rotate(45deg) scale(.85); }
+/* Career map: planned hubs in gold; every point at 60% opacity so overlaps show */
+.career-pin.hub { background: #d99a1c; }
+.career-pin { opacity: .6; }
