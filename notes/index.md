@@ -32,7 +32,7 @@ I grew up in Port Shepstone, South Africa, and I live in Fontainebleau. I work a
 
 ## Where I have worked, and where I want to work { #where-i-have-worked }
 
-Click a pin, or filter the map. The red points are where I want to work next: 20 planned hubs across Africa for [restoring land after mining](https://lindangulopez.github.io/what-nature-teaches/support/#hubs-and-spokes-across-africa), two a year from 2027 to 2036.
+Click a pin, or filter the map. The red points are where I want to work next: 21 planned hubs, 20 across Africa and one in the Caribbean, for [restoring land after mining](https://lindangulopez.github.io/what-nature-teaches/support/#hubs-and-spokes-across-africa), from 2027 to 2037.
 
 <div class="map-controls" role="group" aria-label="Filter the map">
 <button type="button" data-filter="all" aria-pressed="true">All</button>
@@ -43,7 +43,7 @@ Click a pin, or filter the map. The red points are where I want to work next: 20
 <button type="button" data-filter="hub" aria-pressed="false"><span class="dot" style="background:#f0142f"></span>Planned hubs</button>
 </div>
 
-<div id="career-map" aria-label="Map of the places where Linda has studied and worked, and of the 20 planned hubs across Africa where she wants to work"></div>
+<div id="career-map" aria-label="Map of the places where Linda has studied and worked, and of the 21 planned hubs in Africa and the Caribbean where she wants to work"></div>
 
 [Read my full CV: experience and education](news.md#cv){ .md-button }
 

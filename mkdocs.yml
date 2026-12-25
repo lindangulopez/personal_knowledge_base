@@ -62,7 +62,7 @@ extra_css:
 
 extra_javascript:
   - https://unpkg.com/leaflet@1.9.4/dist/leaflet.js
-  - javascripts/career-map.js?v=20261224g
+  - javascripts/career-map.js?v=20261225a
 
 extra:
   social:
