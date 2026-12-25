@@ -588,3 +588,4 @@ Append-only record of all operations.
 - 2026-12-25 (what-nature-teaches): **1fc6895**: Linda's avatar added to her profile.
 - 2026-12-25 (what-nature-teaches): **64cd12e**: Linda shown as Leader above the hub list on the Open positions page.
 - 2026-12-25 (what-nature-teaches, at Linda's request): **57751a6**: a click on a blank profile opens the GitHub request form with the role, topic and hub filled in.
+- 2026-12-25 (what-nature-teaches, at Linda's request): **f72a8cc**: blog post "How to volunteer for a hub, step by step" (GitHub account and request form), English and French, linked from the Open positions page.
