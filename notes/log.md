@@ -597,3 +597,4 @@ Append-only record of all operations.
 - 2026-12-25 (what-nature-teaches, at Linda's request): **ddd7564**: Mohamed's avatar changed to the version with curls and a smile.
 - 2026-12-25 (what-nature-teaches, at Linda's request): **2a1e466**: Mohamed Ahmed Marei thanked on the Cairo hub page, in Arabic and English, with his avatar.
 - 2026-12-25 (what-nature-teaches, at Linda's request): **a826a5d**: blog post "Thank you, Mohamed: Arabic tenders are now read better", English and French.
+- 2026-12-25 (evening, "ingest new notes"): 7 files from the private folder, routed to private notes. No new public note, so Latest Finds is unchanged.
