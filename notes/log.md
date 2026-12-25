@@ -584,3 +584,4 @@ Append-only record of all operations.
 - 2026-12-25 (what-nature-teaches, Linda's decision): **7e8b086**: up to three co-leaders per hub, 63 in all (governance and About pages in seven languages, people page, issue #14).
 - 2026-12-25 (what-nature-teaches, Linda's decision): **9846409**: up to three leaders and ten volunteers per spoke (topic) of each hub, 315 and 1,050 in all (governance and About pages in seven languages, people page, issue #14).
 - 2026-12-25 (what-nature-teaches, Linda's decision): **29a6403**: up to two co-leaders per hub, 42 in all (replaces three).
+- 2026-12-25 (what-nature-teaches, at Linda's request): **aa52a18**: "Open positions" page with a blank profile for each of the 1,407 free places in the 21 hubs, linked from the People page, every hub page and issue #14; hubs and topics are now lists in the request form.
