@@ -583,3 +583,4 @@ Append-only record of all operations.
 - 2026-12-25 (what-nature-teaches, at Linda's request): **efff3a4**: avatar maker for profiles (drawn from a short code, no photo); each profile or role request on GitHub is checked automatically, pings Linda, and can only be published once she adds the label "approved".
 - 2026-12-25 (what-nature-teaches, Linda's decision): **7e8b086**: up to three co-leaders per hub, 63 in all (governance and About pages in seven languages, people page, issue #14).
 - 2026-12-25 (what-nature-teaches, Linda's decision): **9846409**: up to three leaders and ten volunteers per spoke (topic) of each hub, 315 and 1,050 in all (governance and About pages in seven languages, people page, issue #14).
+- 2026-12-25 (what-nature-teaches, Linda's decision): **29a6403**: up to two co-leaders per hub, 42 in all (replaces three).
