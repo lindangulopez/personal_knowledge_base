@@ -599,3 +599,4 @@ Append-only record of all operations.
 - 2026-12-25 (what-nature-teaches, at Linda's request): **a826a5d**: blog post "Thank you, Mohamed: Arabic tenders are now read better", English and French.
 - 2026-12-25 (evening, "ingest new notes"): 7 files from the private folder, routed to private notes. No new public note, so Latest Finds is unchanged.
 - 2026-12-25 (what-nature-teaches, at Linda's request): **1bafd31**: hub dates now say they apply if Linda leads the hub, and can be earlier if someone else commits to leading it (support pages in seven languages, hub pages, hub list, open positions, issue #14, and the map text on this site's landing page). New Portuguese, Swahili, isiZulu, Arabic and Amharic sentences are unchecked AI drafts.
+- 2026-12-25 (what-nature-teaches, at Linda's request): **03a10a4**: the same note on hub years added below the home page map, in seven languages. PR #17 (Arabic hamza spellings) reviewed locally; reply drafted, nothing posted.
