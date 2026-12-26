@@ -622,3 +622,4 @@ Append-only record of all operations.
 - 2026-12-26 (what-nature-teaches, at Linda's request): GitHub topics: added `vocational-training` and `oceans`, removed `serious-game` (`serious-games` stays) and `restoration` (`ecological-restoration` stays).
 - 2026-12-26 (what-nature-teaches, at Linda's request): **b09fd64**: keyword "oceans" added to codemeta.json, CITATION.cff and .zenodo.json.
 - 2026-12-26 (what-nature-teaches, at Linda's request): **d39fee5**, release **v1.1.0** published on GitHub (vocational training, 2027 plan, Arabic in Tender Desk). Citation points to the all-versions DOI 10.5281/zenodo.25578077 until Linda uploads v1.1.0 to Zenodo by hand, as for v1.0.0; then the new DOI goes in the metadata, READMEs and News page.
+- 2026-12-26 (what-nature-teaches): v1.1.0 published on Zenodo by Linda, DOI 10.5281/zenodo.25664073, record checked; **262b0ba**: DOI added to codemeta.json, CITATION.cff, both READMEs and the News pages (EN, FR).
