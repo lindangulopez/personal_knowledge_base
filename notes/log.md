@@ -637,3 +637,4 @@ Append-only record of all operations.
 - 2026-12-26 (what-nature-teaches, at Linda's request): **e0a05e7**: first call dates removed from the last slide of the volunteer video on the home page.
 - 2026-12-26 (what-nature-teaches, at Linda's request): **88d0384**: link to the volunteer video on YouTube (https://youtu.be/WgoYROmTAgY) under the video on the home page, in seven languages.
 - 2026-12-26 (what-nature-teaches, at Linda's request): **24d61d6**: first call dates removed from the news post on the stages of mining (EN, FR); the monthly rule stays.
+- 2026-12-26 (what-nature-teaches, at Linda's request): first call dates removed from GitHub discussion #19 (table and title); the monthly rule stays.
