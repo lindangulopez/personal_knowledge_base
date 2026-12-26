@@ -636,3 +636,4 @@ Append-only record of all operations.
 - 2026-12-26 (what-nature-teaches, at Linda's request): **c80036c**: new 110-second video on the home page, "134 volunteer places are open in Accra and Johannesburg", with English captions and two buttons (form, GitHub), in seven languages. The 23 December talk stays on News and blog. The pt, sw, zu, ar and am texts are not yet checked by speakers.
 - 2026-12-26 (what-nature-teaches, at Linda's request): **e0a05e7**: first call dates removed from the last slide of the volunteer video on the home page.
 - 2026-12-26 (what-nature-teaches, at Linda's request): **88d0384**: link to the volunteer video on YouTube (https://youtu.be/WgoYROmTAgY) under the video on the home page, in seven languages.
+- 2026-12-26 (what-nature-teaches, at Linda's request): **24d61d6**: first call dates removed from the news post on the stages of mining (EN, FR); the monthly rule stays.
