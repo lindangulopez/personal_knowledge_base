@@ -647,3 +647,4 @@ Append-only record of all operations.
 - 2026-12-27 (what-nature-teaches, at Linda's request): **543a39e**: news post "What comes back, and to whom?" (EN, FR), on the return for communities, volunteers, mining companies and sponsors, with an image made around the site's icon.
 - 2026-12-27 (reading list, at Linda's request): **Decolonial_Ecology.md**, "Ubuntu and the universal": new entry, Sylvia Tamale, *Decolonization and Afro-Feminism* (Daraja Press, 2020), from the publisher's page and reviews, the book not read. **news.md**: Latest Finds updated.
 - 2026-12-27 (what-nature-teaches, at Linda's request): **c160741**: Olusoji Ajao credited by name in the news post "What comes back, and to whom?" (EN, FR).
+- 2026-12-27 (what-nature-teaches, at Linda's request): **5112240**: link preview of the news page (EN, FR) now shows "What comes back, and to whom?" and its image.
