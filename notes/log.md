@@ -649,3 +649,4 @@ Append-only record of all operations.
 - 2026-12-27 (what-nature-teaches, at Linda's request): **c160741**: Olusoji Ajao credited by name in the news post "What comes back, and to whom?" (EN, FR).
 - 2026-12-27 (what-nature-teaches, at Linda's request): **5112240**: link preview of the news page (EN, FR) now shows "What comes back, and to whom?" and its image.
 - 2026-12-27 (what-nature-teaches, at Linda's request): **acad67d**: news post "What comes back, and to whom?" (EN, FR): links to Olusoji Ajao's LinkedIn profile and to the post with his comment.
+- 2026-12-27 (what-nature-teaches, at Linda's request): **8fbf1ba**: news post "What comes back, and to whom?" (EN, FR): the project was born during the Business Diplomacy Certification Course, Batch 2 (Afrocentric Connect, December 2026).
