@@ -651,3 +651,4 @@ Append-only record of all operations.
 - 2026-12-27 (what-nature-teaches, at Linda's request): **acad67d**: news post "What comes back, and to whom?" (EN, FR): links to Olusoji Ajao's LinkedIn profile and to the post with his comment.
 - 2026-12-27 (what-nature-teaches, at Linda's request): **8fbf1ba**: news post "What comes back, and to whom?" (EN, FR): the project was born during the Business Diplomacy Certification Course, Batch 2 (Afrocentric Connect, December 2026).
 - 2026-12-27 (what-nature-teaches, at Linda's request): **2a470af**: About page, seven languages: current work taken out of the introduction, a sentence on why she does this added, new section "How this project started". The pt, sw, zu, ar and am texts are AI translations, not yet checked by speakers.
+- 2026-12-27 (what-nature-teaches, at Linda's request): **fa7b87f**: About page, seven languages: "Where I work" photo of Paris put back, linking to the home page of this site.
