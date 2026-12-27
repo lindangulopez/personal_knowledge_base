@@ -654,3 +654,4 @@ Append-only record of all operations.
 - 2026-12-27 (what-nature-teaches, at Linda's request): **fa7b87f**: About page, seven languages: "Where I work" photo of Paris put back, linking to the home page of this site.
 - 2026-12-27 (what-nature-teaches, at Linda's request): **c157f7e**: About page, seven languages: warmer introduction, starting with a question and ending with an invitation. The pt, sw, zu, ar and am texts are AI translations, not yet checked by speakers.
 - 2026-12-27 (site edit, at Linda's request): **index.md**: new introduction, starting with a question and inviting people to get in touch; current employer and work taken out of the introduction and the tagline shortened to "Functional ecologist". The "Now: Software Heritage" section is unchanged.
+- 2026-12-27 (site edit, at Linda's request): **index.md**, "Let's talk": button "Write to me" added, linking to the contact form.
