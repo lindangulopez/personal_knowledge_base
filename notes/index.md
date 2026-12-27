@@ -8,9 +8,11 @@ hide:
 
 # Linda Angulo Lopez
 
-<p class="tagline">Functional ecologist working in open science</p>
+<p class="tagline">Functional ecologist</p>
 
-I grew up in Port Shepstone, South Africa, and I live in Fontainebleau. I work at Software Heritage in Paris, helping research institutions archive, cite and describe the source code behind their science, and I am one of the authors of CodeMeta 4.0, the international metadata standard for research software. I also mentor people who use satellite data and GIS in Africa and the Caribbean.
+What does the land remember, and who gets to tell its story? That question has followed me from the copper and platinum mines of South Africa to open science in Europe. Along the way I have learnt that good answers rarely come from one person. They come when people who seldom meet share a table: communities and scientists, old knowledge and new tools, Africa, the Caribbean and Europe.
+
+Perhaps you look after a piece of land, teach, write code, or have a question that won't leave you alone. I would love to hear about it. [Let's talk](#lets-talk).
 
 <span class="readtime">4 min read</span>
 
