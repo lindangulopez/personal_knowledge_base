@@ -644,3 +644,4 @@ Append-only record of all operations.
 - 2026-12-27 (what-nature-teaches, at Linda's request): **5941e7c**: two wordings in the Arabic table (native plants, what the land was used for) changed to match Mohamed's corrections in the lessons; Cairo, Algiers and Rabat PDFs remade.
 - 2026-12-27 (what-nature-teaches, at Linda's request): comment on GitHub discussion #19: January has one call only, Thursday 14 January 2027, 16:30 Paris time, with the Google Meet link.
 - 2026-12-27 (what-nature-teaches, at Linda's request): **04629b8**: news post "First call: Thursday 14 January 2027" (EN, FR), one call only in January, with the Google Meet link.
+- 2026-12-27 (what-nature-teaches, at Linda's request): **543a39e**: news post "What comes back, and to whom?" (EN, FR), on the return for communities, volunteers, mining companies and sponsors, with an image made around the site's icon.
