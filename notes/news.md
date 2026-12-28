@@ -6,9 +6,9 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
-- [[Decolonial_Ecology]]: Sylvia Tamale's *Decolonization and Afro-Feminism*, on Ubuntu, African customary law and Afro-ecofeminism, joins the reading list.
-- [[Environmental_Justice]]: South Africa opens its first Skills Development Zone in coal country, and its minister asks what "just" must mean in practice.
-- [[Political_Ecology]]: Olusoji Ajao asks whether Africa needs more industrialists alongside its activists, and what strategic engagement would look like.
+- [[Conservation]]: iNaturalist passes 600,000 species, about a quarter of those described, and recycled glass becomes sand for restoring coasts.
+- [[Open_Source]]: git-bug keeps a project's bug discussions inside Git, so they can travel with the code.
+- [[Remote_Sensing]]: a model flagged 167 changes in aerial photos of Ulsan; some were only buildings leaning at another angle.
 
 ## CV
 
