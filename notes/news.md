@@ -6,7 +6,7 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
-- [[Conservation]]: iNaturalist passes 600,000 species, about a quarter of those described, and recycled glass becomes sand for restoring coasts.
+- [[Conservation]]: AI for ecological meta-analysis, a seminar on 13 January, and a course on combining surveys and opportunistic records to map species.
 - [[Open_Source]]: git-bug keeps a project's bug discussions inside Git, so they can travel with the code.
 - [[Remote_Sensing]]: a model flagged 167 changes in aerial photos of Ulsan; some were only buildings leaning at another angle.
 
