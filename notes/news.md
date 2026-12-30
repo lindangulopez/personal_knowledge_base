@@ -6,9 +6,9 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
+- [[Climate_Change]]: a joint research call on the Arctic and Antarctica is being prepared for 2027, with Indigenous Peoples taking part.
+- [[Remote_Sensing]]: a paid course on deep learning for drone and satellite images, in 20 chapters.
 - [[Conservation]]: bottom trawling and line fishing share the same waters off Mossel Bay, and what a 2023 assessment proposes.
-- [[Decolonial_Ecology]]: nine African scientists of the year, from bats in Nigeria to small AI models made in Nairobi and Barbados.
-- [[Climate_Change]]: the French course on frugal AI closes on 31 December; a second session may follow in autumn 2027.
 
 ## CV
 
