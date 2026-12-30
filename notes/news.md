@@ -6,9 +6,9 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
-- [[Conservation]]: AI for ecological meta-analysis, a seminar on 13 January, and a course on combining surveys and opportunistic records to map species.
+- [[Political_Ecology]]: a campaign asks for Table Mountain to be recognised as a being with rights.
+- [[Conservation]]: tiger sharks eat almost anything, a lesson in bringing different kinds of knowledge together.
 - [[Open_Source]]: git-bug keeps a project's bug discussions inside Git, so they can travel with the code.
-- [[Remote_Sensing]]: a model flagged 167 changes in aerial photos of Ulsan; some were only buildings leaning at another angle.
 
 ## CV
 
