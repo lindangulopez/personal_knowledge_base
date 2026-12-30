@@ -6,9 +6,9 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
+- [[Remote_Sensing]]: a way for Earth observation models to say "I don't know", and a test on tailings dams where they missed the most dangerous ones.
 - [[Political_Ecology]]: a campaign asks for Table Mountain to be recognised as a being with rights.
 - [[Conservation]]: tiger sharks eat almost anything, a lesson in bringing different kinds of knowledge together.
-- [[Open_Source]]: git-bug keeps a project's bug discussions inside Git, so they can travel with the code.
 
 ## CV
 
