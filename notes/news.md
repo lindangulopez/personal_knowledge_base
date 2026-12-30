@@ -6,9 +6,9 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
-- [[Remote_Sensing]]: a way for Earth observation models to say "I don't know", and a test on tailings dams where they missed the most dangerous ones.
-- [[Political_Ecology]]: a campaign asks for Table Mountain to be recognised as a being with rights.
-- [[Conservation]]: tiger sharks eat almost anything, a lesson in bringing different kinds of knowledge together.
+- [[Conservation]]: bottom trawling and line fishing share the same waters off Mossel Bay, and what a 2023 assessment proposes.
+- [[Decolonial_Ecology]]: nine African scientists of the year, from bats in Nigeria to small AI models made in Nairobi and Barbados.
+- [[Climate_Change]]: the French course on frugal AI closes on 31 December; a second session may follow in autumn 2027.
 
 ## CV
 
