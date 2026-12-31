@@ -68,11 +68,11 @@
   // Order and years: https://lindangulopez.github.io/what-nature-teaches/support/#the-20-hubs
   [
     ["Johannesburg", "South Africa", 2027, -26.204, 28.047], ["Accra", "Ghana", 2027, 5.604, -0.187],
-    ["Kinshasa", "Democratic Republic of the Congo", 2028, -4.325, 15.322], ["Nairobi", "Kenya", 2028, -1.286, 36.817],
-    ["Gaborone", "Botswana", 2029, -24.654, 25.909], ["Kingston", "Jamaica", 2029, 17.971, -76.793],
-    ["Dakar", "Senegal", 2030, 14.693, -17.447], ["Addis Ababa", "Ethiopia", 2030, 9.030, 38.740],
-    ["Antananarivo", "Madagascar", 2031, -18.879, 47.508], ["Abuja", "Nigeria", 2031, 9.058, 7.495],
-    ["Lusaka", "Zambia", 2032, -15.387, 28.323], ["Windhoek", "Namibia", 2032, -22.560, 17.066],
+    ["Kinshasa", "Democratic Republic of the Congo", 2029, -4.325, 15.322], ["Nairobi", "Kenya", 2029, -1.286, 36.817],
+    ["Gaborone", "Botswana", 2030, -24.654, 25.909], ["Kingston", "Jamaica", 2028, 17.971, -76.793],
+    ["Dakar", "Senegal", 2030, 14.693, -17.447], ["Addis Ababa", "Ethiopia", 2031, 9.030, 38.740],
+    ["Antananarivo", "Madagascar", 2031, -18.879, 47.508], ["Abuja", "Nigeria", 2032, 9.058, 7.495],
+    ["Lusaka", "Zambia", 2028, -15.387, 28.323], ["Windhoek", "Namibia", 2032, -22.560, 17.066],
     ["Harare", "Zimbabwe", 2033, -17.825, 31.034], ["Kigali", "Rwanda", 2033, -1.944, 30.062],
     ["Abidjan", "Côte d'Ivoire", 2034, 5.360, -4.008], ["Conakry", "Guinea", 2034, 9.641, -13.578],
     ["Rabat", "Morocco", 2035, 34.021, -6.842], ["Algiers", "Algeria", 2035, 36.754, 3.059],
