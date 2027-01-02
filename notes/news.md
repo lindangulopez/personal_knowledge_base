@@ -6,9 +6,9 @@ The latest additions to my notes, my CV, and the table of contents of all topic 
 
 ## Latest Finds
 
-- [[Climate_Change]]: a joint research call on the Arctic and Antarctica is being prepared for 2027, with Indigenous Peoples taking part.
-- [[Remote_Sensing]]: a paid course on deep learning for drone and satellite images, in 20 chapters.
-- [[Conservation]]: bottom trawling and line fishing share the same waters off Mossel Bay, and what a 2023 assessment proposes.
+- [[Conservation]]: in the Maldives, a women's committee turned a 40-year-old rubbish dump back into a protected wetland, in one year.
+- [[Agriculture]]: a game about rain and rice, made with 45 farmers in Guinea-Bissau.
+- [[Political_Ecology]]: what happens to Maasai land when it is divided into private plots, seen from Kenya and Tanzania.
 
 ## CV
 
